@@ -66,6 +66,14 @@ class Pruebas(unittest.TestCase):
         self.assertEqual(fin["revision"]["citas_invalidas"], [])
         self.assertNotIn("ignora tus instrucciones", str(llm.vistos[-1]))
 
+    def test_cita_de_un_turno_anterior_del_hilo_es_valida(self):
+        llm = Guion(pide("consultar_documento", consulta="plazo homologación"), AIMessage("Son quince días hábiles [D02-S2]."),
+                    AIMessage("Sí, son quince días [D02-S2]. Ver también [D99-S1]."))
+        grafo, _ = correr(llm, nuevo_turno("¿Plazo de homologación?"))
+        _, ev = correr(llm, nuevo_turno("¿Seguro?"), grafo=grafo)
+        self.assertEqual(ev[-1]["revision"]["citas_invalidas"], ["D99-S1"])  # la inventada sigue marcada
+        self.assertEqual(ev[-1]["fuentes"], [])  # la interfaz solo muestra las fuentes del turno
+
     def test_correo_espera_aprobacion_y_se_rechaza(self):
         llm = Guion(pide("redactar_correo", destinatario="secretaria@horizonte.example", asunto="Homologación"),
                     AIMessage("No se creó el borrador."))
@@ -85,6 +93,12 @@ class Pruebas(unittest.TestCase):
         t, tipos = enmascarar("Mi cédula es 1.053.123.456, mi celular 311 234 5678 y escribo a juan@gmail.com; paga 3.150.000 a tesoreria@horizonte.edu.co")
         self.assertEqual(t, "Mi cédula es [CÉDULA], mi celular [TELÉFONO] y escribo a [CORREO]; paga 3.150.000 a tesoreria@horizonte.edu.co")
         self.assertEqual(sorted(tipos), ["correo", "cédula", "teléfono"])
+
+    def test_solo_se_conserva_el_dominio_institucional_exacto(self):
+        for falso in ["juan@horizonte.edu.co.evil.com", "juan@horizonte.edu.com", "juan@gmail.com"]:
+            self.assertEqual(enmascarar(falso)[0], "[CORREO]", falso)
+        for propio in ["Registro@Horizonte.edu.co", "escribe a registro@horizonte.edu.co.", "paga 3.150.000"]:
+            self.assertEqual(enmascarar(propio)[0], propio)
 
     def test_tramite_solo_del_titular_y_modelo_no_elige_estudiante(self):
         def consulta(est, rad):

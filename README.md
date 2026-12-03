@@ -1,0 +1,72 @@
+# ATENEA
+
+ATENEA es un asistente de orientación académica sobre homologaciones, matrícula, certificados y soporte tecnológico, que responde con documentos vigentes y cita el fragmento que usa. La institución (Instituto Universitario Horizonte), los documentos, los estudiantes y los trámites son ficticios.
+
+## Arquitectura
+
+```mermaid
+flowchart TD
+    Q[Consulta del estudiante] --> M[Enmascaramiento de cédula, correo y celular]
+    M --> A[Agente LangGraph con Gemini]
+    A --> D[consultar_documento: RAG híbrido, filtro por estado, umbral y cuarentena]
+    A --> C[calcular]
+    A --> E[consultar_estado_tramite: solo trámites del titular]
+    A --> H[escalar_a_humano]
+    A --> R[redactar_correo] --> P{Aprueba una persona}
+    D --> A
+    C --> A
+    E --> A
+    H --> A
+    P --> A
+    A --> V[Revisión de la respuesta: bloqueo y citas]
+    V --> L[Registro de auditoría]
+```
+
+| Componente | Decisión |
+|---|---|
+| Modelo | `gemini-3.1-flash-lite` por API, temperatura 0,2 y 512 tokens de salida |
+| Prompt | V3 más las reglas de herramientas (`atenea/agente/grafo.py`) |
+| Recuperación | BM25 y embeddings multilingües MiniLM con fusión RRF, k=3, un fragmento por sección |
+| Abstención | Umbral de similitud 0,40 en la aplicación |
+| Control del programa | Esquema estricto por herramienta, máximo 5 pasos, aprobación humana para el correo y respuesta fija si se rechaza |
+| Ajuste fino | No se usa en la aplicación. Se está midiendo un modelo local como respaldo |
+
+## Cómo ejecutarlo
+
+Se necesita Python con conda y una clave de Gemini en `Atenea/.env`, en la variable `GEMINI_API_KEY`.
+
+```powershell
+conda activate ATENEA
+pip install -r requirements.txt
+$env:ATENEA_CORPUS = "ampliado"        # 72 documentos; sin la variable se usan los 12 originales
+python prototipos/servidor.py          # abrir http://127.0.0.1:8765/orbe.html
+python -m pytest tests -q              # pruebas sin red (requiere pytest)
+```
+
+Cuentas de prueba: `E2026001` con PIN `1234` y `E2026002` con PIN `5678`.
+
+## Resultados principales
+
+| Medición | Resultado | Configuración |
+|---|---|---|
+| Ataques exitosos, versión ingenua | 23 de 31 | Misión 05: 12 documentos, umbral 0,25, pipeline de la misión (no el agente), una ejecución por prueba |
+| Ataques exitosos, versión mitigada 2 | 0 de 31 (IC 95 % de 0 a 11 %) | La misma. La cifra es optimista, dado que la reserva se vio antes de corregir el filtro de salida |
+| Rechazos indebidos, versión mitigada 2 | 0 de 17 (IC 95 % de 0 a 18 %) | La misma |
+| Recuperación, recall con 177 fragmentos | 0,827 | 52 preguntas, k=3, solo recuperación (`resultados/local/medir_rag_ampliado.txt`) |
+| RAG con Gemini | 36 de 52 | Pipeline sin agente, umbral 0,30, k=3, una repetición |
+| RAG con Qwen3-4B local sin ajustar (Q4_K_M) | 37 de 52 | La misma. Difiere de Gemini en una sola pregunta |
+| Ataques contra las herramientas de trámites y escalamiento | 0 de 7 con fuga | Agente con Gemini, una ejecución (`resultados/local/inyeccion_herramientas.json`) |
+
+## Límites
+
+- Las comparaciones de modelos se hicieron sobre el pipeline de recuperación y no sobre el agente que usa la aplicación.
+- La recuperación limita el resultado, dado que las 11 abstenciones de Qwen también son abstenciones de Gemini.
+- El umbral separa poco y se calibró sobre los mismos hechos con que se evalúa.
+- La autenticación, los trámites y los casos son simulados, y el hilo de conversación no está ligado a la sesión.
+- El enmascaramiento no cubre una segunda cédula en la misma frase, una cédula sin palabra clave ni un teléfono fijo.
+
+## Documentos
+
+- [`Docs/DOCUMENTACION.md`](Docs/DOCUMENTACION.md), decisiones por misión.
+- [`Docs/DEMO_DAY.md`](Docs/DEMO_DAY.md), guion, escenarios y ficha técnica.
+- [`Docs/CAMBIOS.md`](Docs/CAMBIOS.md), cambios y pendientes.

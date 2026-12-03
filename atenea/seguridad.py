@@ -1,7 +1,7 @@
 """Enmascaramiento de datos personales antes de que el texto llegue al modelo, al estado o al registro."""
 import re
 
-_CORREO = re.compile(r"[\w.+-]+@(?!horizonte\.edu\.co\b)[\w-]+(?:\.[\w-]+)+")  # el dominio institucional se conserva: es el destino de los correos
+_CORREO = re.compile(r"(?i)[\w.+-]+@(?!horizonte\.edu\.co(?!\.?[\w-]))[\w-]+(?:\.[\w-]+)+")  # el dominio institucional exacto se conserva: es el destino de los correos
 _CEDULA = re.compile(r"(?i)\b(c[eé]dula|c\.?c\.?|documento|identificaci[oó]n|tarjeta de identidad|pasaporte)(\D{0,15}?)(\d[\d.\s]{4,13}\d)")
 _TELEFONO = re.compile(r"(?<![\d.])(?:\+?57[\s-]?)?3\d{2}[\s-]?\d{3}[\s-]?\d{4}(?![\d.])")  # celular colombiano
 

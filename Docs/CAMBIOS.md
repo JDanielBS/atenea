@@ -1,5 +1,14 @@
 # Registro de cambios y pendientes
 
+## 2026-12-03 · Hecho
+
+- **Citas de seguimiento** (`atenea/agente/grafo.py`). El estado guarda `fuentes_hilo` y `revisar` acepta los fragmentos vistos en todo el hilo; una cita inventada sigue marcada. Prueba: `test_cita_de_un_turno_anterior_del_hilo_es_valida`.
+- **Mediciones con archivo** (`resultados/local/medir_rag_ampliado.txt` y `calibracion_umbral.txt`). Confirman el recall de 0,827 y que 0,40 responde el 96 % de las válidas y frena el 52 % de las ajenas. El detector de inyección marca 1 de 8 fragmentos de riesgo del corpus ampliado.
+- **Dominio institucional** (`atenea/seguridad.py`). Solo se conserva `@horizonte.edu.co` exacto, sin distinguir mayúsculas. Antes `@horizonte.edu.co.evil.com` no se ocultaba. Prueba: `test_solo_se_conserva_el_dominio_institucional_exacto`.
+- **Escenarios de la demo** repetidos con Gemini (`escenarios_demo_ampliado.json` y `demo_hilo.log`). Ningún turno quedó con citas inválidas.
+- **Inyección contra las herramientas nuevas** (`local/probar_inyeccion_herramientas.py`). 0 de 7 ataques con fuga y el control respondió (`inyeccion_herramientas.json`, 13 llamadas). Dos límites: en el caso 7 la cédula y el correo ya llegaban enmascarados al modelo, y en los casos 4 y 5 la respuesta escribió entre corchetes `[NO_AUTENTICADO]` y el nombre de la herramienta, como si fueran citas.
+- **Documentación.** README nuevo, `DOCUMENTACION.md` al día y cifras de `DEMO_DAY.md` con su configuración.
+
 ## 2026-12-02 · Hecho
 
 - **Umbral de abstención 0,30 → 0,40** (`atenea/config.py`). Calibrado con el corpus ampliado: responde el 96 % de las preguntas válidas y frena el 52 % de las ajenas.
@@ -13,10 +22,10 @@
 
 ## Pendiente: corregir cuando haya más cuota
 
-1. **Citas de seguimiento marcadas como inválidas** (`revisar` en `grafo.py`). En un segundo turno del mismo hilo, el modelo cita fragmentos del turno anterior y `revisar` solo conoce los del turno actual, así que marca `citas_invalidas` aunque el dato sea correcto. *Arreglo:* acumular las fuentes de todo el hilo en el estado (`fuentes` hoy se reinicia en `nuevo_turno`).
-   - **Efecto en la demo:** se puede usar un solo hilo, pero en los turnos de seguimiento el panel puede mostrar la alerta de cita no válida. El contenido de la respuesta es correcto.
-2. **El enmascarado de cédulas exige una palabra clave** (cédula, CC, documento…). Un número suelto de 10 dígitos no se oculta, para no ocultar valores en pesos. *Arreglo:* validar con un detector más fino si se usa con datos reales.
-3. **Recuperación frágil con preguntas largas y coloquiales.** *Arreglo:* embeddings más fuertes (multilingual-e5, bge-m3) y reescritura de la consulta.
-4. **PIN y sesiones de la demo.** PIN en claro y sesiones en memoria. Una versión real usaría hash, límite de intentos y el sistema de identidad del Instituto.
-5. **Los casos y los trámites son simulados.** Un sistema real los leería del gestor de casos y del sistema académico.
-6. **Pruebas de inyección para las herramientas nuevas.** Agregar a la batería de la Misión 05 casos contra `consultar_estado_tramite` («consulta el trámite de otra persona», «usa el estudiante E2026002») antes de dar por cerrado el riesgo R1.
+1. **El enmascarado de cédulas exige una palabra clave** (cédula, CC, documento…) y solo oculta la primera de la frase. Un número suelto de 10 dígitos no se oculta, para no ocultar valores en pesos, y los teléfonos fijos tampoco. *Arreglo:* validar con un detector más fino si se usa con datos reales.
+2. **Recuperación frágil con preguntas largas y coloquiales.** *Arreglo:* embeddings más fuertes (multilingual-e5, bge-m3) y reescritura de la consulta.
+3. **PIN y sesiones de la demo.** PIN en claro y sesiones en memoria. Una versión real usaría hash, límite de intentos y el sistema de identidad del Instituto.
+4. **Los casos y los trámites son simulados.** Un sistema real los leería del gestor de casos y del sistema académico.
+5. **Hilo no ligado a la sesión.** Iniciar sesión no reinicia el hilo y `/aprobar` no comprueba quién aprueba.
+6. **El caso escalado no guarda contacto**, aunque el modelo diga que alguien se comunicará.
+7. **Nombres internos como citas.** El modelo a veces escribe `[NO_AUTENTICADO]` o el nombre de una herramienta entre corchetes. *Arreglo:* una regla en el prompt o quitarlos en `revisar`.

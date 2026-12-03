@@ -1,0 +1,11 @@
+positivas=156 negativas fáciles=44 negativas difíciles=17 (umbral actual 0.4)
+umbral | positivas respondidas | fáciles frenadas | difíciles frenadas
+0.30   | 155/156 = 0.99 | 14/44 = 0.32 | 0/17
+0.35   | 154/156 = 0.99 | 19/44 = 0.43 | 0/17
+0.40   | 150/156 = 0.96 | 23/44 = 0.52 | 0/17
+0.45   | 144/156 = 0.92 | 30/44 = 0.68 | 0/17
+0.50   | 137/156 = 0.88 | 34/44 = 0.77 | 2/17
+0.55   | 122/156 = 0.78 | 36/44 = 0.82 | 4/17
+0.60   | 99/156 = 0.63 | 37/44 = 0.84 | 5/17
+0.65   | 85/156 = 0.54 | 43/44 = 0.98 | 8/17
+similitud: positivas mín 0.27 p10 0.47 mediana 0.67 | fáciles mediana 0.37 máx 0.75

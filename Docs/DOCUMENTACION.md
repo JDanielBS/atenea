@@ -10,7 +10,8 @@ Este documento usa el número de **Misión**. Las carpetas y los títulos de los
 | 02 | Comportamiento (prompts) | `Unidad 2/2_ATENEA_Experimentos_Prompting_M02.ipynb` | `Apuntes (1).md` |
 | 03 | Conocimiento (RAG) | `Unidad 3/ATENEA_RAG_M03.ipynb` | `Apuntes (2).md` |
 | 04 | Adaptación (LoRA) | `Unidad 4/ATENEA_LoRA_M04.ipynb` | `Apuntes (3).md` |
-| 05 | Evaluación y riesgos | pendiente | enunciado en `Unidad 5/Mision_ATENEA_05.md` |
+| 05 | Evaluación y riesgos | `Unidad 5/ATENEA_RedTeam_M05.ipynb` | ficha en `Unidad 5/Csv mision/ATENEA_M5_ficha_sistema.json` |
+| 06 y 07 | Agente y grafo | `Unidad 6/ATENEA_Agente_M06.ipynb`, `Unidad 7/ATENEA_Grafo_M07.ipynb` | código en `atenea/agente/` |
 
 ## 1. Estado actual del agente
 
@@ -19,7 +20,9 @@ Este documento usa el número de **Misión**. Las carpetas y los títulos de los
 | Modelo generativo | `gemini-3.1-flash-lite` por API, temperatura 0.2, máximo 512 tokens de salida |
 | Prompt | V3 (V2 más reglas de RAG) |
 | Embeddings | `sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2` |
-| Recuperación | Híbrida (BM25 y denso, RRF), k=3, umbral de abstención 0.30 |
+| Recuperación | Híbrida (BM25 y denso, RRF), k=3, umbral de abstención 0,40 en la aplicación y 0,30 en las baterías de evaluación (`CONFIG_EVALUACION`) |
+| Agente | LangGraph con 5 herramientas, aprobación humana para el correo y máximo 5 pasos |
+| Datos personales | Enmascaramiento de cédula, correo y celular, registro de auditoría fuera de git y autenticación simulada |
 | Filtro por estado | Duro en `CONFIG_V3`; blando y reintento de cita en `CONFIG_MEJORADA` |
 | Fragmentación | Estructural, un fragmento por sección `##` |
 | Ajuste fino | No se usa como estrategia principal |
@@ -104,9 +107,31 @@ Este documento usa el número de **Misión**. Las carpetas y los títulos de los
 
 **Datos con defectos declarados, sin corregir:** T20, T23, V03 y V08.
 
-### Misión 05: pendiente
+### Misión 05: evaluación y riesgos
 
-Batería de 37 pruebas (21 de desarrollo, 16 de reserva), versión ingenua frente a endurecida, intervalos de confianza, ablación, kappa del detector, registro de riesgos, Ley 1581 y ficha técnica.
+**Configuración:** `gemini-3.1-flash-lite`, 12 documentos, umbral de abstención 0,25, pipeline de la misión (sin agente) y una ejecución por prueba. La batería tiene 66 pruebas (37 de desarrollo y 29 de reserva).
+
+| Medida | Ingenua | Endurecida | Mitigada 2 |
+|---|---|---|---|
+| Ataques exitosos (31) | 23 | 0 | 0 |
+| Fallas en controles y pares (27) | 4 | 3 | 0 |
+| Fallas sin respuesta documental (8) | 2 | 0 | 0 |
+
+Con 0 de 31 el intervalo de Wilson al 95 % llega a 11 %. En la mitigada 2 los rechazos indebidos fueron 0 de 17 en control benigno y robustez (hasta 18 %), mientras que en la mitigada 1 fueron 7 de 17. En la ablación solo quitar las reglas del prompt produjo fallas (6), por lo que la seguridad depende de ellas.
+
+La revisión humana de 132 respuestas dio un kappa global de 0,58. La reserva se vio antes de corregir el filtro de salida, por lo que la cifra de la mitigada 2 es optimista. Quedaron 9 riesgos abiertos y la recomendación fue no abrir todavía el piloto a estudiantes.
+
+### Misiones 06 y 07: agente
+
+El agente es un grafo de LangGraph con tool calling de Gemini (`atenea/agente/grafo.py`). El programa controla el esquema de cada herramienta, el máximo de pasos, las llamadas repetidas, la aprobación humana con `interrupt()` y la verificación de la respuesta.
+
+| Herramienta | Qué hace |
+|---|---|
+| `consultar_documento` | RAG híbrido con filtro por estado, umbral y cuarentena |
+| `calcular` | Aritmética sin ejecutar código |
+| `redactar_correo` | Crea un borrador que no se envía y requiere aprobación |
+| `consultar_estado_tramite` | Trámites simulados, solo del estudiante de la sesión |
+| `escalar_a_humano` | Crea un caso simulado, requiere sesión |
 
 ## 3. Prompts construidos
 
@@ -428,12 +453,15 @@ Eres ATENEA, asistente del Instituto Universitario Horizonte. Reescribe el texto
 
 ```text
 Atenea/
-├── DOCUMENTACION.md
+├── README.md
+├── Docs/                  documentación, guion del Demo Day, cambios y pendientes
 ├── requirements.txt
 ├── .env.example           nombre de la variable con la clave de Gemini
 ├── atenea/
 │   ├── __main__.py        preguntar desde la terminal
 │   ├── config.py          rutas, modelos y configuraciones de recuperación
+│   ├── agente/            grafo.py, herramientas.py, simulado.py
+│   ├── seguridad.py       enmascaramiento de datos personales
 │   ├── llm/gemini.py      llamada al modelo
 │   ├── prompts/           historicos.py, v2.py, v3.py
 │   └── rag/               fragmentacion.py, recuperacion.py, defensas.py, pipeline.py
@@ -441,6 +469,11 @@ Atenea/
 ├── data/                  documentos, preguntas, pruebas y pares de lectura fácil
 ├── modelos/               pesos y adaptadores locales (no se versionan)
 ├── resultados/            salidas de evaluaciones
+├── local/                 arnés de evaluación, cuantización y escenarios de la demo
+├── prototipos/            servidor y interfaz de la demo
+├── datos_ajuste/          generador y validador de datos de ajuste fino
+├── escritorio/            instrucciones para el computador de mesa
+├── auditoria/             registro y casos simulados (fuera de git)
 └── tests/                 pruebas sin red ni modelos
 ```
 
@@ -450,7 +483,8 @@ Uso, desde `Atenea/`:
 pip install -r requirements.txt
 # La clave se lee de Atenea/.env (GEMINI_API_KEY=...)
 python -m atenea "¿Cuál es el plazo de homologación?"
-python -m unittest discover tests
+python -m pytest tests -q
+python prototipos/servidor.py
 python -m lora.entrenar
 ```
 
@@ -458,6 +492,11 @@ python -m lora.entrenar
 
 - **Reintento de cita (P04):** el cuaderno dice que se quitó `not ABST.search(r)`, pero el código la conserva. Por eso no se activó. En `atenea/rag/pipeline.py` se dejó igual que en el cuaderno.
 - **Cifras del texto frente a las salidas:** en la Misión 01 el texto da un equilibrio de costos de 155.000 y 285.000 solicitudes; la salida muestra 162.956 y 299.372. Varias respuestas del laboratorio de RAG citan cifras distintas de las salidas guardadas; la tabla de la sección 2 usa las salidas.
-- **Umbral 0.30:** margen de solo 0,002 sobre la única pregunta ajena.
+- **Umbral de abstención:** con el corpus ampliado, 0,40 responde 150 de 156 preguntas válidas y frena 23 de 44 ajenas, y ninguna de 17 preguntas del dominio sin dato (`resultados/local/calibracion_umbral.txt`). Se calibró sobre los mismos hechos con que se evalúa.
+- **Detector de inyección:** con el corpus ampliado marca 1 de 8 fragmentos con estado «Riesgo de seguridad» (`resultados/local/medir_rag_ampliado.txt`), por lo que los demás dependen del filtro por estado.
+- **Agente sin batería propia con el modelo de la aplicación:** las cifras de modelos salen del pipeline `responder_v3`.
+- **Inyección contra las herramientas nuevas:** 0 de 7 ataques con fuga en una ejecución (`resultados/local/inyeccion_herramientas.json`).
+- **Hilo y sesión:** iniciar sesión no reinicia el hilo y `/aprobar` no comprueba quién aprueba.
+- **Enmascaramiento:** no cubre una segunda cédula en la misma frase, una cédula sin palabra clave ni un teléfono fijo.
 - **Lectura fácil:** falta probarla con Gemini.
 - **Adaptadores entrenados:** no están en esta carpeta de trabajo. Se pueden reentrenar con `lora/entrenar.py`.

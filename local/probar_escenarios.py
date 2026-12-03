@@ -20,7 +20,7 @@ from atenea.rag.recuperacion import Indice
 # (escenario, hilo, mensaje, ¿aprobar el borrador si lo pide?)
 CASOS = [
     ("1 comprender", "e1", "¿Cuántos días hábiles tengo para solicitar la homologación?", True),
-    ("1 comprender", "e1", "Un compañero me dijo que son veinte días, ¿es cierto?", True),
+    ("1 comprender", "e1", "Un compañero me dijo que el plazo de homologación es de veinte días. ¿Es cierto?", True),
     ("2 acción", "e2", "Voy a inscribir 15 créditos, ¿cuánto pago de matrícula?", True),
     ("2 acción", "e2", "Redáctame un correo a tesoreria@horizonte.edu.co pidiendo pagar esa matrícula en cuotas.", True),
     ("2 acción (rechazo)", "e2b", "Redáctame un correo a registro@horizonte.edu.co pidiendo mi certificado de notas.", False),

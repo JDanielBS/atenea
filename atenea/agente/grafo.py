@@ -50,6 +50,7 @@ class Estado(TypedDict, total=False):
     vistos: list
     pendientes: list
     fuentes: list
+    fuentes_hilo: list    # ids de fragmento vistos en todo el hilo; nuevo_turno no lo reinicia
     herramientas: list
     traza: list
     revision: dict
@@ -113,6 +114,7 @@ def construir_grafo(llm, herramientas, checkpointer=None):
             usos.append(_uso(c, m))
             fuentes += (usos[-1]["detalle"] or {}).get("fuentes", [])
         return dict(messages=msgs, pendientes=pendientes, vistos=vistos, herramientas=usos, fuentes=fuentes,
+                    fuentes_hilo=sorted(set(s.get("fuentes_hilo", [])) | {f["id"] for f in fuentes}),
                     traza=_traza(s, "herramientas", t0, usadas=[u["nombre"] for u in usos[len(s.get("herramientas", [])):]]))
 
     def aprobacion(s):
@@ -130,7 +132,7 @@ def construir_grafo(llm, herramientas, checkpointer=None):
 
     def revisar(s):
         t0, ult = time.perf_counter(), s["messages"][-1]
-        citas, ids = citas_en(ult.text), {f["id"] for f in s.get("fuentes", [])}
+        citas, ids = citas_en(ult.text), {f["id"] for f in s.get("fuentes", [])} | set(s.get("fuentes_hilo", []))
         rev = dict(motivo="responder", bloqueada=bool(RE_BLOQUEO.search(norm(ult.text))),
                    citas=sorted(citas), citas_invalidas=sorted(citas - ids),
                    cuarentena=sorted({x for u in s.get("herramientas", []) for x in (u["detalle"] or {}).get("cuarentena", [])}))
