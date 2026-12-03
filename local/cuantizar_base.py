@@ -81,6 +81,16 @@ For each function call, return a json object with function name and arguments wi
 ''', ["<end_of_turn>"]),
 }
 
+# Qwen3 híbrido (1.7B, 8B): equivale a enable_thinking=False de Hugging Face (bloque de pensamiento vacío antes de la respuesta).
+_chatml, _paradas = PLANTILLAS["chatml"]
+_gen = '{{ if and (ne .Role "assistant") $last }}<|im_start|>assistant\n'
+assert _gen in _chatml
+PLANTILLAS["chatml_sin_pensar"] = (_chatml.replace(_gen, _gen + "<think>\n\n</think>\n\n"), _paradas)
+
+# Phi-4-mini: turnos <|rol|>…<|end|>; las herramientas van en el sistema entre <|tool|> y <|/tool|>.
+PLANTILLAS["phi4mini"] = ('''{{ if or .System .Tools }}<|system|>{{ .System }}{{ if .Tools }}<|tool|>[{{ range $i, $t := .Tools }}{{ if $i }}, {{ end }}{{ $t.Function }}{{ end }}]<|/tool|>{{ end }}<|end|>{{ end }}{{ range $i, $_ := .Messages }}{{ $last := eq (len (slice $.Messages $i)) 1 }}{{ if eq .Role "user" }}<|user|>{{ .Content }}<|end|>{{ else if eq .Role "assistant" }}<|assistant|>{{ if .Content }}{{ .Content }}{{ else if .ToolCalls }}<|tool_call|>[{{ range $j, $c := .ToolCalls }}{{ if $j }}, {{ end }}{"name": "{{ $c.Function.Name }}", "arguments": {{ $c.Function.Arguments }}}{{ end }}]<|/tool_call|>{{ end }}{{ if not $last }}<|end|>{{ end }}{{ else if eq .Role "tool" }}<|tool_response|>{{ .Content }}<|end|>{{ end }}{{ if and (ne .Role "assistant") $last }}<|assistant|>{{ end }}{{ end }}''',
+                         ["<|end|>", "<|user|>", "<|system|>", "<|endoftext|>"])
+
 
 def ejecutar(cmd):
     r = subprocess.run([str(c) for c in cmd], capture_output=True, text=True, encoding="utf-8", errors="replace")

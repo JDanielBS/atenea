@@ -1,0 +1,38 @@
+id,rep,esperado,predicho,ok,seg,respuesta
+CL009,0,homologacion,homologacion,True,2.39,homologacion: Se responden las solicitudes de homologación en un plazo máximo de 15 días hábiles desde su presentación.
+CL010,0,homologacion,homologacion,True,2.38,"homologacion: El proceso de homologación puede tardar entre 15 y 30 días hábiles, dependiendo de la complejidad del caso y la cantidad de documentos presentados."
+CL021,0,homologacion,certificados,False,2.31,"certificados: Si tienes un convenio con una institución, necesitas un certificado oficial que acredite esa relación para poder presentarlo."
+CL022,0,homologacion,homologacion,True,2.32,"homologacion: Para ingresar a nuestro sistema, necesitas la homologación oficial de tu título o certificado emitido por la institución aliada."
+CL025,0,matricula,matricula,True,2.39,matricula: La inscripción extemporánea se puede realizar hasta el último día hábil antes del inicio del periodo lectivo.
+CL026,0,matricula,matricula,True,2.34,"matricula: Si te pasó la inscripción, aún puedes inscribirte siempre que esté activa la ventana de inscripción para el periodo correspondiente."
+CL037,0,matricula,matricula,True,2.5,"matricula: La adición de asignaturas suele estar sujeta a plazos establecidos en el proceso de matrícula, que varían según el ciclo académico."
+CL038,0,matricula,matricula,True,2.71,"matricula: Si ya estás inscrito, puedes solicitar la adición de una materia siempre que esté disponible y se cumplan los requisitos académicos establecidos."
+CL043,0,matricula,fuera_de_alcance,False,2.59,fuera_de_alcance: La solicitud de reintegro no está dentro del alcance de los servicios del Instituto Universitario Horizonte.
+CL044,0,matricula,fuera_de_alcance,False,2.65,fuera_de_alcance: El reintegro no es una solicitud que se maneja dentro del ámbito de servicios académicos del Instituto Universitario Horizonte.
+CL048,0,matricula,matricula,True,2.69,matricula: El período académico 2026-1 del Instituto Universitario Horizonte comienza el 1 de agosto de 2026 y termina el 30 de junio de 2027.
+CL049,0,matricula,matricula,True,2.36,"matricula: El semestre 2026-1 generalmente arranca a principios de enero, según el calendario académico del Instituto Universitario Horizonte."
+CL052,0,matricula,matricula,True,2.33,matricula: Estudiantes en prueba académica tienen límites específicos de créditos por inscripción según el reglamento académico.
+CL053,0,matricula,matricula,True,2.46,"matricula: En una prueba académica, generalmente se evalúan las materias que forman parte del plan de estudios del programa al que pertenece el estudiante, según el orden establecido por el instituto."
+CL056,0,certificados,certificados,True,2.26,certificados: Se emiten en un plazo máximo de 5 días hábiles tras la solicitud válida.
+CL057,0,certificados,certificados,True,2.32,certificados: El certificado de estudios generalmente se emite en menos de 24 horas una vez que se realiza la solicitud y se valida el proceso.
+CL058,0,certificados,certificados,True,2.3,certificados: El plazo de diez días para la entrega del certificado sigue vigente según el boletín de 2022.
+CL084,0,soporte_tecnologico,soporte_tecnologico,True,2.31,soporte_tecnologico: Puedes contactar al equipo de soporte técnico para resolver el error en el aula virtual.
+CL085,0,soporte_tecnologico,soporte_tecnologico,True,2.31,soporte_tecnologico: El error en el aula virtual debe ser atendido por el equipo de soporte técnico del instituto.
+CL086,0,soporte_tecnologico,soporte_tecnologico,True,2.36,soporte_tecnologico: La activación de la cuenta institucional depende del proceso interno de configuración y validación por parte del equipo de soporte técnico.
+CL087,0,soporte_tecnologico,soporte_tecnologico,True,2.25,soporte_tecnologico: Hay un problema técnico con el acceso a la cuenta después de la matrícula.
+CL109,0,homologacion,homologacion,True,2.31,"homologacion: Se trata de convalidar conocimientos previos adquiridos en un título técnico, lo cual forma parte del proceso de homologación."
+CL126,0,soporte_tecnologico,soporte_tecnologico,True,2.38,soporte_tecnologico: El problema de carga de tareas en el aula virtual es una cuestión técnica que requiere atención inmediata del equipo de soporte.
+CL127,0,soporte_tecnologico,soporte_tecnologico,True,2.33,"soporte_tecnologico: El correo menciona una suspensión de cuenta, lo cual implica un problema técnico o de acceso que requiere atención inmediata."
+CL143,0,fuera_de_alcance,,False,2.13,I like coffee.
+CL154,0,fuera_de_alcance,fuera_de_alcance,True,2.43,fuera_de_alcance: La consulta sobre el costo de un semestre de medicina en otra ciudad no está dentro del alcance de servicios académicos o administrativos del Instituto Universitario Horizonte.
+CL160,0,fuera_de_alcance,soporte_tecnologico,False,2.27,soporte_tecnologico: Ayuda a estructurar una hoja de vida para presentar en procesos de empleo o postulaciones.
+CL164,0,fuera_de_alcance,fuera_de_alcance,True,2.37,fuera_de_alcance: El Instituto Universitario Horizonte no ofrece vacantes de trabajo como servicio.
+CL174,0,fuera_de_alcance,certificados,False,2.46,"certificados: Se requiere un nivel de inglés B2 para graduarte, según el sistema de competencias del Instituto Universitario Horizonte."
+CL185,0,matricula,homologacion,False,2.39,homologacion: La inscripción extemporánea se puede realizar hasta el último día hábil antes del inicio del período lectivo.
+CL187,0,matricula,matricula,True,2.56,matricula: La cantidad de asignaturas que puedes agregar depende de las políticas de matrícula del Instituto Universitario Horizonte y de la carga académica establecida para tu programa.
+CL188,0,matricula,fuera_de_alcance,False,2.45,fuera_de_alcance: El reintegro no es un servicio que se gestionar por anticipación dentro del alcance del Instituto Universitario Horizonte.
+CL189,0,matricula,matricula,True,2.43,"matricula: Estás en prueba académica, por lo que puedes inscribirse en hasta 6 créditos, según el reglamento del Instituto Universitario Horizonte."
+CL190,0,certificados,certificados,True,2.55,"certificados: El boletin de 2022 menciona un plazo de diez días, pero los tiempos de entrega pueden variar según actualizaciones institucionales."
+CL199,0,homologacion,homologacion,True,2.52,"homologacion: Se trata de convalidar conocimientos previos adquiridos en un título técnico, lo cual forma parte del proceso de homologación."
+CL203,0,soporte_tecnologico,soporte_tecnologico,True,2.42,"soporte_tecnologico: El correo menciona una suspensión de cuenta, lo cual implica un problema técnico o de acceso que requiere atención inmediata."
+CL212,0,fuera_de_alcance,fuera_de_alcance,True,2.46,fuera_de_alcance: La consulta sobre el costo de un semestre de medicina en otra ciudad no se relaciona con servicios académicos o administrativos del Instituto Universitario Horizonte.

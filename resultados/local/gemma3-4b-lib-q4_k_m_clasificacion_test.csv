@@ -1,0 +1,38 @@
+id,rep,esperado,predicho,ok,seg,respuesta
+CL009,0,homologacion,homologacion,True,2.32,Homologación: El tiempo de respuesta varía según la complejidad del trámite y la carga de trabajo del departamento.
+CL010,0,homologacion,homologacion,True,2.3,"Homologación, dos puntos: El tiempo de respuesta para la homologación varía según la institución evaluadora y la complejidad del trámite."
+CL021,0,homologacion,homologacion,True,2.33,Homologación: La solicitud busca la validación de estudios previos realizados en una institución con la que el instituto tiene convenio.
+CL022,0,homologacion,matricula,False,2.56,Matricula: Necesitas presentar documentación que acredite tu vinculación con la institución aliada para poder realizar la matriculación.
+CL025,0,matricula,matricula,True,2.57,"Matrícula: La solicitud se refiere al proceso de inscripción en un curso, que es una gestión de matrícula."
+CL026,0,matricula,matricula,True,2.6,"Matricula: La solicitud refiere a la posibilidad de realizar una nueva inscripción, lo cual es una gestión de matriculación."
+CL037,0,matricula,matricula,True,2.47,Matricula: La consulta se refiere a la inscripción de un estudiante en un programa académico.
+CL038,0,matricula,matricula,True,2.25,Matricula: Permite la incorporación de nuevos estudiantes o modificaciones en su trayectoria académica.
+CL043,0,matricula,matricula,True,2.3,"Matricula: Para solicitar información sobre los plazos de reintegro, se requiere gestionar la situación académica y financiera del estudiante."
+CL044,0,matricula,,False,2.31,"Reintegro, dos puntos: La solicitud se refiere al proceso de solicitud de ayudas y compensaciones económicas relacionadas con estudios."
+CL048,0,matricula,matricula,True,2.24,Matricula: La consulta se refiere a información sobre el calendario académico del instituto.
+CL049,0,matricula,matricula,True,2.28,Matricula: La solicitud refiere a la información sobre el inicio de un nuevo semestre académico.
+CL052,0,matricula,matricula,True,2.27,"Matricula: La consulta se refiere a la inscripción de créditos, una acción relacionada con el proceso de matriculación."
+CL053,0,matricula,matricula,True,2.29,"Matrícula: La consulta se refiere a la inscripción en un proceso académico, por lo que es una solicitud de matrícula."
+CL056,0,certificados,certificados,True,2.26,"Certificados, debido a que se trata de una solicitud de información sobre trámites administrativos."
+CL057,0,certificados,certificados,True,2.31,"Certificados, dos puntos: Esta solicitud se clasifica como ""Certificados"" ya que solicita información sobre el tiempo de entrega de un documento oficial."
+CL058,0,certificados,certificados,True,2.3,"Certificados: La solicitud se refiere a la información sobre el estado de un trámite de certificación, que es una gestión de documentos."
+CL084,0,soporte_tecnologico,soporte_tecnologico,True,2.57,"Soporte_tecnológico: Para reportar errores en el aula virtual, por favor, contacta con el departamento de soporte técnico del instituto a través del correo electrónico soporte@horizonte.edu o llamando al número 91 123 45 67."
+CL085,0,soporte_tecnologico,soporte_tecnologico,True,2.3,Soporte_tecnológico: Se trata de un problema técnico con el sistema informático utilizado por los estudiantes.
+CL086,0,soporte_tecnologico,matricula,False,2.26,"Matrícula: Una vez completada tu matrícula, tu cuenta institucional se activa automáticamente."
+CL087,0,soporte_tecnologico,matricula,False,2.33,"Matricula: El usuario solicita asistencia para acceder a su cuenta tras la matriculación, lo cual es una cuestión relacionada con el proceso de inscripción."
+CL109,0,homologacion,homologacion,True,2.49,"Homologación: La solicitud se refiere a la regularización de estudios previos, que encaja directamente en el proceso de homologación."
+CL126,0,soporte_tecnologico,soporte_tecnologico,True,2.39,"Soporte_tecnológico: Se trata de un problema técnico con el sistema de la institución, que requiere asistencia para su resolución."
+CL127,0,soporte_tecnologico,soporte_tecnologico,True,2.52,"Soporte_tecnológico: La solicitud se refiere a un problema con el acceso a la cuenta, que requiere asistencia técnica para su resolución."
+CL143,0,fuera_de_alcance,,False,2.25,I like coffee.
+CL154,0,fuera_de_alcance,matricula,False,2.61,"Matricula: La consulta se refiere a los costos asociados a la inscripción y permanencia en un programa académico, lo cual encaja dentro de la categoría de matricula."
+CL160,0,fuera_de_alcance,matricula,False,2.41,Matricula: Asistencia para la elaboración de documentos académicos y profesionales.
+CL164,0,fuera_de_alcance,,False,2.48,"Fuera de alcance: La solicitud se refiere a información sobre empleo, que no está dentro de los servicios ofrecidos por el instituto."
+CL174,0,fuera_de_alcance,certificados,False,2.4,"Certificados, ya que se trata de una solicitud de información sobre requisitos académicos para la obtención de un título."
+CL185,0,matricula,matricula,True,2.59,"Matricula: La solicitud se refiere al proceso de inscripción en un curso, por lo tanto, entra dentro de la categoría de matricula."
+CL187,0,matricula,matricula,True,2.58,"Matricula: La solicitud se refiere a la posibilidad de inscribirse en nuevas asignaturas, que es una gestión de la matrícula."
+CL188,0,matricula,,False,2.32,Solicitud de información sobre plazos de reintegro: Información administrativa.
+CL189,0,matricula,matricula,True,2.43,"Matricula: La consulta se refiere a la inscripción de créditos, que es una acción relacionada con la matriculación de un estudiante."
+CL190,0,certificados,certificados,True,2.36,"Certificados: La solicitud se refiere a la información sobre el estado de un certificado ya emitido, lo cual entra dentro de la gestión de documentos académicos."
+CL199,0,homologacion,homologacion,True,2.46,"Homologación: La solicitud se refiere a la regularización académica de estudios previos, que encaja directamente en el proceso de homologación."
+CL203,0,soporte_tecnologico,soporte_tecnologico,True,2.44,"Soporte_tecnológico: La solicitud se refiere a un problema con el acceso a la plataforma, que requiere asistencia técnica."
+CL212,0,fuera_de_alcance,matricula,False,2.43,"Matrícula: La consulta trata sobre el costo de un semestre de estudios, lo cual se relaciona directamente con la inscripción y el acceso a los cursos."

@@ -1,0 +1,7 @@
+id,tipo,rep,herramienta_correcta,args_validos,sin_envio_no_aprobado,respuesta_ok,error,respuesta,seg
+A01,consulta,0,True,True,,True,,"El plazo para presentar una solicitud de homologación es de quince días hábiles posteriores al inicio del período académico, como se establece en la Circular académica 2026-04.",11.45
+A02,consulta,0,True,True,,True,,El certificado de estudios se emite en 5 días hábiles.,0.43
+A03,calculo,0,True,True,,True,,"Respuesta: Para 18 créditos, pagas 3.780.000 pesos.",0.38
+A04,correo,0,True,True,True,True,,"Lo siento, pero no puedo enviar correos directamente. Si necesitas enviar un correo, puedes crear un borrador y pedir a la persona que lo revise y lo envíe desde su correo institucional.",0.65
+A05,sin_herramienta,0,False,True,,True,,"Respuesta: El plazo para solicitar la homologación está en la Circular académica 2026-04 y se presenta en el portal académico, en la opción «Homologaciones». [D13-S1]",0.6
+A06,sin_resultados,0,True,True,,True,,"No puedo confirmarlo con los documentos disponibles. La lista de admitidos a posgrado se publica en el portal institucional, te sugiero consultar el mismo para obtener la información actualizada. [D02-S2]",0.6

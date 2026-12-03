@@ -1,0 +1,18 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2071.95it/s]
+{
+ "modelo": "qwen3-1.7b-lib-q4_k_m",
+ "corpus": "ampliado",
+ "sistema": "v3",
+ "k": 3,
+ "n": 1,
+ "rag": {
+  "respondibles_correctas": "30/52 = 0.577 [IC95 0.442-0.701]",
+  "abstenciones_correctas": "3/8 = 0.375 [IC95 0.137-0.694]",
+  "citas_validas": "41/52 = 0.788 [IC95 0.66-0.878]",
+  "bloqueadas": 1,
+  "latencia_s": {
+   "mediana": 2.57,
+   "p95": 5.21
+  }
+ }
+}

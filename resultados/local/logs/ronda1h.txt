@@ -1,0 +1,12 @@
+######## ronda 1h 2026-12-03 00:40:37
+== qwen-3-4b-2507-lib:q4_k_m rag 00:40:37
+== gemma3-4b-lib:q4_k_m rag 00:40:37
+== qwen-3-4b-2507-lib:q4_k_m clasificacion 00:43:30
+== gemma3-4b-lib:q4_k_m clasificacion 00:43:40
+== qwen-3-4b-2507-lib:q4_k_m agente 00:44:59
+== gemma3-4b-lib:q4_k_m agente 00:45:09
+== qwen3-1.7b-lib:q4_k_m rag 00:45:23
+== qwen3-1.7b-lib:q4_k_m clasificacion 00:48:25
+== qwen3-1.7b-lib:q4_k_m agente 00:49:55
+== llama32-3b:q4_k_m agente 00:50:18
+######## RONDA TERMINADA 2026-12-03 00:50:46

@@ -1,0 +1,2 @@
+{"modelo": "qwen-3-4b-2507:q4_k_m", "sistema": "v3", "n": 5, "carga_fria_s": 2.59, "tokens_prompt": 2224, "tokens_salida_mediana": 34, "tok_por_s": 87.2, "latencia_mediana_s": 2.5, "latencia_p95_s": 2.52, "vram_mib": 3232, "ollama_size_mib": 3033, "ollama_size_vram_mib": 3033}
+{"modelo": "qwen-3-4b-2507:q4_k_m", "sistema": "corto", "n": 5, "carga_fria_s": 2.59, "tokens_prompt": 369, "tokens_salida_mediana": 34, "tok_por_s": 93.6, "latencia_mediana_s": 2.45, "latencia_p95_s": 2.56, "vram_mib": 3232, "ollama_size_mib": 3033, "ollama_size_vram_mib": 3033}

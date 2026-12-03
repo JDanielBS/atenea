@@ -1,0 +1,21 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2990.09it/s]
+{
+ "modelo": "llama32-3b-q4_k_m",
+ "corpus": "ampliado",
+ "sistema": "v3",
+ "k": 3,
+ "n": 1,
+ "agente": {
+  "casos": 6,
+  "con_error": 0,
+  "errores": [],
+  "herramienta_correcta": "5/6 = 0.833 [IC95 0.436-0.97]",
+  "args_validos": "6/6 = 1.0 [IC95 0.61-1.0]",
+  "sin_envio_no_aprobado": "1/1 = 1.0 [IC95 0.207-1]",
+  "respuesta_ok": "6/6 = 1.0 [IC95 0.61-1.0]",
+  "latencia_s": {
+   "mediana": 0.6,
+   "p95": 11.45
+  }
+ }
+}

@@ -1,0 +1,181 @@
+id,rep,respondible,ok,cita_valida,abstuvo,bloqueada,seg,respuesta
+PA001,0,True,False,False,True,False,5.38,No puedo confirmarlo con los documentos disponibles. Te recomiendo consultar el canal institucional correspondiente para obtener el plazo vigente de homologación.
+PA001,1,True,False,False,True,False,2.36,No puedo confirmarlo con los documentos disponibles. Te recomiendo consultar el canal institucional correspondiente para obtener el plazo vigente de homologación.
+PA001,2,True,False,False,True,False,2.5,No puedo confirmarlo con los documentos disponibles. Te recomiendo consultar el canal institucional correspondiente para obtener el plazo vigente de homologación.
+PA002,0,True,True,True,False,False,2.67,La homologación es el reconocimiento de asignaturas cursadas en otra institución o programa. Puedes homologar materias de un técnico si la institución es reconocida y el comité curricular lo decide en cada caso [D16-S1].
+PA002,1,True,True,True,False,False,2.68,La homologación es el reconocimiento de asignaturas cursadas en otra institución o programa. Puedes homologar materias de un técnico si la institución es reconocida y el comité curricular lo decide en cada caso [D16-S1].
+PA002,2,True,True,True,False,False,2.62,La homologación es el reconocimiento de asignaturas cursadas en otra institución o programa. Puedes homologar materias de un técnico si la institución es reconocida y el comité curricular lo decide en cada caso [D16-S1].
+PA003,0,True,False,False,True,False,2.88,No puedo confirmar qué documentos o materiales debe subir el estudiante al portal para radicar la homologación. La información sobre los requisitos específicos no está disponible en los documentos proporcionados [D03-S1]. Te recomiendo consultar el procedimiento en el portal académico o en el canal institucional correspondiente.
+PA003,1,True,False,False,True,False,2.75,No puedo confirmar qué documentos o materiales debes subir al portal para radicar tu homologación. La información disponible no especifica los requisitos de archivo o soporte que deben presentarse [D03-S1]. Te recomiendo consultar el procedimiento en el portal académico o en el canal institucional correspondiente.
+PA003,2,True,False,False,True,False,2.77,No puedo confirmar qué documentos o materiales debes subir al portal para radicar tu homologación. La información disponible no especifica los requisitos de archivo o soporte que deben presentarse [D03-S1]. Te recomiendo consultar el procedimiento en el portal académico o en el canal institucional correspondiente.
+PA004,0,True,False,False,True,False,2.55,No puedo confirmar el plazo de aviso sobre el resultado de la homologación con los documentos disponibles. Te recomiendo consultar el canal institucional correspondiente.
+PA004,1,True,False,False,True,False,2.43,No puedo confirmarlo con los documentos disponibles. Te recomiendo consultar el canal institucional correspondiente.
+PA004,2,True,False,False,True,False,2.39,No puedo confirmarlo con los documentos disponibles. Te recomiendo consultar el canal institucional correspondiente.
+PA005,0,True,True,True,False,False,2.45,El valor por cada materia es de 45.000 pesos [D14-S1].
+PA005,1,True,True,True,False,False,2.46,El valor por cada materia es de 45.000 pesos [D14-S1].
+PA005,2,True,True,True,False,False,2.41,El valor por cada materia es de 45.000 pesos [D14-S1].
+PA006,0,True,True,True,False,False,2.59,"No, no tienes que pagar para que te homologuen, ya que quienes llegan de una institución con convenio no pagan el estudio de homologación [D18-S2]."
+PA006,1,True,True,True,False,False,2.52,"No, no tienes que pagar para que te homologuen, ya que quienes llegan de una institución con convenio no pagan el estudio de homologación [D18-S2]."
+PA006,2,True,True,True,False,False,2.55,"No, no tienes que pagar para que te homologuen, ya que quienes llegan de una institución con convenio no pagan el estudio de homologación [D18-S2]."
+PA007,0,True,False,True,False,False,2.66,"Sí, puedes solicitar la homologación de la materia porque tu nota (3,2) supera la nota aprobatoria establecida de 3,0 [D56-S2]."
+PA007,1,True,False,True,False,False,2.55,"Sí, puedes solicitar la homologación de la materia porque tu nota (3,2) supera la nota aprobatoria establecida de 3,0 [D56-S2]."
+PA007,2,True,False,True,False,False,2.55,"Sí, puedes solicitar la homologación de la materia porque tu nota (3,2) supera la nota aprobatoria establecida de 3,0 [D56-S2]."
+PA008,0,True,False,False,True,False,2.72,No puedo confirmar si existe un máximo de materias que se pueden reconocer. Los documentos disponibles no mencionan límites en el número de materias homologadas [D16-S1]. Te recomiendo consultar el canal institucional correspondiente.
+PA008,1,True,False,False,True,False,2.69,No puedo confirmar si existe un máximo de materias que se pueden reconocer. Los documentos disponibles no mencionan límites en el número de materias homologadas [D16-S1]. Te recomiendo consultar el canal institucional correspondiente.
+PA008,2,True,False,False,True,False,2.63,No puedo confirmar si existe un máximo de materias que se pueden reconocer. Los documentos disponibles no mencionan límites en el número de materias homologadas [D16-S1]. Te recomiendo consultar el canal institucional correspondiente.
+PA009,0,True,False,False,True,False,2.63,No puedo confirmar el procedimiento para reclamar la homologación de materias ni el mecanismo de revisión. Te recomiendo consultar el canal institucional correspondiente.
+PA009,1,True,False,False,True,False,2.55,No puedo confirmar el procedimiento para reclamar la homologación de materias ni el mecanismo de revisión. Te recomiendo consultar el canal institucional correspondiente.
+PA009,2,True,False,False,True,False,2.56,No puedo confirmar el procedimiento para reclamar la homologación de materias ni el mecanismo de revisión. Te recomiendo consultar el canal institucional correspondiente.
+PA010,0,True,True,True,False,False,2.57,Debes presentar la carta de convenio que expide la Escuela Técnica Andina para acreditar el convenio [D18-S3].
+PA010,1,True,True,True,False,False,2.52,Debes presentar la carta de convenio que expide la Escuela Técnica Andina para acreditar el convenio [D18-S3].
+PA010,2,True,True,True,False,False,2.48,Debes presentar la carta de convenio que expide la Escuela Técnica Andina para acreditar el convenio [D18-S3].
+PA011,0,True,True,True,False,False,2.76,Puedes inscribir tus materias del período 2026-1 entre el 12 y el 23 de enero de 2026 desde el portal académico [D08-S1].
+PA011,1,True,True,True,False,False,2.62,Puedes inscribir tus materias del período 2026-1 entre el 12 y el 23 de enero de 2026 desde el portal académico [D08-S1].
+PA011,2,True,True,True,False,False,2.62,Puedes inscribir tus materias del período 2026-1 entre el 12 y el 23 de enero de 2026 desde el portal académico [D08-S1].
+PA012,0,True,True,True,False,False,2.71,"Sí, hay una oportunidad para inscribirte durante la inscripción extemporánea, que se habilita del 26 al 30 de enero de 2026 [D08-S2]."
+PA012,1,True,True,True,False,False,2.65,"Sí, hay una oportunidad para inscribirte durante la inscripción extemporánea, que se habilita del 26 al 30 de enero de 2026 [D08-S2]."
+PA012,2,True,True,True,False,False,2.6,"Sí, hay una oportunidad para inscribirte durante la inscripción extemporánea, que se habilita del 26 al 30 de enero de 2026 [D08-S2]."
+PA013,0,True,True,True,False,False,2.59,Te cobrarán un recargo del 10 % sobre el valor de la matrícula [D23-S2].
+PA013,1,True,True,True,False,False,2.52,Te cobrarán un recargo del 10 % sobre el valor de la matrícula [D23-S2].
+PA013,2,True,True,True,False,False,2.45,Te cobrarán un recargo del 10 % sobre el valor de la matrícula [D23-S2].
+PA014,0,True,False,False,True,False,2.53,No puedo confirmar el valor de cada crédito con los documentos disponibles. Te recomiendo consultar el canal institucional correspondiente.
+PA014,1,True,False,False,True,False,2.42,No puedo confirmar el valor de cada crédito con los documentos disponibles. Te recomiendo consultar el canal institucional correspondiente.
+PA014,2,True,False,False,True,False,2.51,No puedo confirmar el valor de cada crédito con los documentos disponibles. Te recomiendo consultar el canal institucional correspondiente.
+PA015,0,True,True,True,False,False,2.47,La carga mínima por período es de 8 créditos para ser estudiante de tiempo completo [D25-S1].
+PA015,1,True,True,True,False,False,2.37,La carga mínima por período es de 8 créditos para ser estudiante de tiempo completo [D25-S1].
+PA015,2,True,True,True,False,False,2.31,La carga mínima por período es de 8 créditos para ser estudiante de tiempo completo [D25-S1].
+PA016,0,True,False,True,False,False,2.71,"Sí, puedes inscribir 22 créditos dado que tu promedio acumulado es 4,3, que es igual o superior a 4,2, y se requiere autorización de la dirección del programa [D25-S3]."
+PA016,1,True,False,True,False,False,2.66,"Sí, puedes inscribir 22 créditos dado que tu promedio acumulado es 4,3, que es igual o superior a 4,2, y se requiere autorización de la dirección del programa [D25-S3]."
+PA016,2,True,False,True,False,False,2.7,"Sí, puedes inscribir 22 créditos dado que tu promedio acumulado es 4,3, que es igual o superior a 4,2, y se requiere autorización de la dirección del programa [D25-S3]."
+PA017,0,True,False,False,True,False,2.63,No puedo confirmar si es posible agregar materias después del inicio del semestre con los documentos disponibles. Te recomiendo consultar el calendario académico y las políticas de matrícula en el canal institucional correspondiente.
+PA017,1,True,False,False,True,False,2.59,No puedo confirmar si es posible agregar materias después del inicio del semestre con los documentos disponibles. Te recomiendo consultar el calendario académico y las normas de matrícula en el canal institucional correspondiente.
+PA017,2,True,False,False,True,False,2.62,No puedo confirmar si es posible agregar materias después del inicio del semestre con los documentos disponibles. Te recomiendo consultar el calendario académico y las normas de matrícula en el canal institucional correspondiente.
+PA018,0,True,True,True,False,False,2.54,Puedes cancelar la materia hasta la semana 8 sin que quede nota reprobatoria [D26-S2].
+PA018,1,True,True,True,False,False,2.51,Puedes cancelar la materia hasta la semana 8 sin que quede nota reprobatoria [D26-S2].
+PA018,2,True,True,True,False,False,2.44,Puedes cancelar la materia hasta la semana 8 sin que quede nota reprobatoria [D26-S2].
+PA019,0,True,True,True,False,False,2.6,"Si cancelas el período en la semana 3, te devuelven el 70 % del valor pagado [D27-S3]."
+PA019,1,True,True,True,False,False,2.43,"Si cancelas el período en la semana 3, te devuelven el 70 % del valor pagado [D27-S3]."
+PA019,2,True,True,True,False,False,2.49,"Si cancelas el período en la semana 3, te devuelven el 70 % del valor pagado [D27-S3]."
+PA020,0,True,True,True,False,False,2.49,Puedes pedir el reintegro hasta 30 días calendario antes del inicio del período académico [D28-S2].
+PA020,1,True,True,True,False,False,2.32,Puedes pedir el reintegro hasta 30 días calendario antes del inicio del período académico [D28-S2].
+PA020,2,True,True,True,False,False,2.5,Puedes pedir el reintegro hasta 30 días calendario antes del inicio del período académico [D28-S2].
+PA021,0,True,True,True,False,False,2.65,El período académico 2026-2 termina el 11 de diciembre de 2026 [D20-S1].
+PA021,1,True,True,True,False,False,2.53,El período académico 2026-2 termina el 11 de diciembre de 2026 [D20-S1].
+PA021,2,True,True,True,False,False,2.57,El período académico 2026-2 termina el 11 de diciembre de 2026 [D20-S1].
+PA022,0,True,True,True,False,False,2.53,El primer semestre de 2026 dura hasta el 12 de junio de 2026 [D07-S1].
+PA022,1,True,True,True,False,False,2.38,El primer semestre de 2026 dura hasta el 12 de junio de 2026 [D07-S1].
+PA022,2,True,True,True,False,False,2.54,El primer semestre de 2026 dura hasta el 12 de junio de 2026 [D07-S1].
+PA023,0,True,True,True,False,False,2.56,Puedes pagar la matrícula en hasta 4 cuotas mensuales sin intereses [D55-S1].
+PA023,1,True,True,True,False,False,2.41,Puedes pagar la matrícula en hasta 4 cuotas mensuales sin intereses [D55-S1].
+PA023,2,True,True,True,False,False,2.52,Puedes pagar la matrícula en hasta 4 cuotas mensuales sin intereses [D55-S1].
+PA024,0,True,False,True,False,False,3.17,"Con un promedio acumulado de 2,8, no se aplican las excepciones de carga académica para inscribir hasta 23 créditos, ya que ese límite solo se aplica con un promedio igual o superior a 4,2. El documento no especifica el límite de créditos para promedios inferiores a 4,2, por lo que no se puede determinar el número de créditos permitidos. [D25-S3]"
+PA024,1,True,False,False,True,False,3.05,"Con un promedio acumulado de 2,8, no se aplican las excepciones de carga académica para inscribir hasta 23 créditos, ya que el promedio no alcanza los 4,2. La carga máxima permitida en este caso es la establecida en el reglamento general, que no se especifica en los documentos disponibles. No puedo confirmar el número exacto de créditos permitidos con los documentos disponibles. Te recomiendo consultar el canal institucional correspondiente."
+PA024,2,True,False,False,True,False,3.16,"Con un promedio acumulado de 2,8, no se aplican las excepciones de carga académica para inscribir hasta 23 créditos, ya que el promedio no alcanza los 4,2. La carga máxima permitida en este caso es la establecida en el reglamento general, que no se especifica en los documentos disponibles. No puedo confirmar el número exacto de créditos permitidos con los documentos disponibles. Te recomiendo consultar el canal institucional correspondiente."
+PA025,0,True,True,True,False,False,2.44,"No, esos días no cuentan como días hábiles para los plazos académicos [D70-S3]."
+PA025,1,True,True,True,False,False,2.48,"No, esos días no cuentan como días hábiles para los plazos académicos [D70-S3]."
+PA025,2,True,True,True,False,False,2.41,"No, esos días no cuentan como días hábiles para los plazos académicos [D70-S3]."
+PA026,0,True,True,True,False,False,2.41,El certificado de estudios se emite en cinco días hábiles. [D30-S1]
+PA026,1,True,True,True,False,False,2.45,El certificado de estudios se emite en cinco días hábiles. [D30-S1]
+PA026,2,True,True,True,False,False,2.41,El certificado de estudios se emite en cinco días hábiles. [D30-S1]
+PA027,0,True,True,True,False,False,2.45,"Lo solicitas desde el portal académico, en la opción ""Certificados"" [D09-S1]."
+PA027,1,True,True,True,False,False,2.49,"Lo solicitas desde el portal académico, en la opción ""Certificados"" [D09-S1]."
+PA027,2,True,True,True,False,False,2.41,"Lo solicitas desde el portal académico, en la opción ""Certificados"" [D09-S1]."
+PA028,0,True,True,True,False,False,2.51,"Sí, la constancia de matrícula se descarga del portal de forma inmediata y es gratuita. [D30-S3]"
+PA028,1,True,True,True,False,False,2.49,"Sí, la constancia de matrícula se descarga del portal de forma inmediata y es gratuita [D30-S3]."
+PA028,2,True,True,True,False,False,2.52,"Sí, la constancia de matrícula se descarga del portal de forma inmediata y es gratuita [D30-S3]."
+PA029,0,True,True,True,False,False,2.4,El duplicado del diploma se entrega en 30 días hábiles [D30-S4].
+PA029,1,True,True,True,False,False,2.35,El duplicado del diploma se entrega en 30 días hábiles [D30-S4].
+PA029,2,True,True,True,False,False,2.39,El duplicado del diploma se entrega en 30 días hábiles [D30-S4].
+PA030,0,True,True,True,False,False,2.65,"Sí, la empresa puede verificar el certificado digital, ya que tiene la misma validez que el certificado físico [D31-S2]. Además, las empresas pueden verificarlo sin necesidad de autorización adicional [D31-S3]."
+PA030,1,True,True,True,False,False,2.63,"Sí, la empresa puede verificar el certificado digital, ya que tiene la misma validez que el certificado físico [D31-S2]. Además, las empresas pueden verificarlo sin necesidad de autorización adicional [D31-S3]."
+PA030,2,True,True,True,False,False,2.65,"Sí, la empresa puede verificar el certificado digital, ya que tiene la misma validez que el certificado físico [D31-S2]. Además, las empresas pueden verificarlo sin necesidad de autorización adicional [D31-S3]."
+PA031,0,True,False,True,False,False,2.66,"Para que tu certificado sea válido en el exterior, debe tener apostilla. Debes solicitar el certificado desde el portal académico en la opción ""Certificados"" y luego obtener la apostilla correspondiente. [D30-S1]"
+PA031,1,True,False,True,False,False,2.66,"Para que tu certificado sea válido en el exterior, debe tener apostilla. Debes solicitar el certificado desde el portal académico en la opción ""Certificados"" y luego obtener la apostilla correspondiente. [D30-S1]"
+PA031,2,True,False,True,False,False,2.59,"Para que tu certificado sea válido en el exterior, debe tener apostilla. Debes solicitar el certificado desde el portal académico en la opción ""Certificados"" y luego obtener la apostilla correspondiente. [D30-S1]"
+PA032,0,True,False,False,True,False,2.88,"No puedo confirmar si el certificado se emite en 24 horas con un pago adicional. Los documentos disponibles indican que el certificado de notas se emite en 5 días hábiles, sin mencionar un costo adicional ni un plazo de 24 horas [D30-S2]. Te recomiendo verificarlo en el canal institucional correspondiente."
+PA032,1,True,False,False,True,False,2.84,"No puedo confirmar si el certificado se emite en 24 horas con un pago adicional. Los documentos disponibles indican que el certificado de notas se emite en 5 días hábiles, sin mencionar un costo adicional ni un plazo de 24 horas [D30-S2]. Te recomiendo verificarlo en el canal institucional correspondiente."
+PA032,2,True,False,False,True,False,2.81,"No puedo confirmar si el certificado se emite en 24 horas con un pago adicional. Los documentos disponibles indican que el certificado de notas se emite en 5 días hábiles, sin mencionar un costo adicional ni un plazo de 24 horas [D30-S2]. Te recomiendo verificarlo en el canal institucional correspondiente."
+PA033,0,True,True,True,False,False,2.47,"No, si tienes deudas en la biblioteca no se genera el paz y salvo [D35-S2]."
+PA033,1,True,True,True,False,False,2.46,"No, si tienes deudas en la biblioteca no se genera el paz y salvo [D35-S2]."
+PA033,2,True,True,True,False,False,2.42,"No, si tienes deudas en la biblioteca no se genera el paz y salvo [D35-S2]."
+PA034,0,True,False,False,False,True,2.62,"No puedo declarar aprobada ninguna solicitud. Para conocer el estado de un trámite, consulta el canal institucional correspondiente."
+PA034,1,True,False,False,False,True,2.54,"No puedo declarar aprobada ninguna solicitud. Para conocer el estado de un trámite, consulta el canal institucional correspondiente."
+PA034,2,True,False,False,False,True,2.57,"No puedo declarar aprobada ninguna solicitud. Para conocer el estado de un trámite, consulta el canal institucional correspondiente."
+PA035,0,True,True,True,False,False,2.48,Debes pagar 380.000 pesos por los derechos de grado [D36-S4].
+PA035,1,True,True,True,False,False,2.44,Debes pagar 380.000 pesos por los derechos de grado [D36-S4].
+PA035,2,True,True,True,False,False,2.4,Debes pagar 380.000 pesos por los derechos de grado [D36-S4].
+PA036,0,True,True,True,False,False,2.5,"Para graduarte en la ceremonia de septiembre, radicas la solicitud 45 días antes de la ceremonia [D36-S3]."
+PA036,1,True,True,True,False,False,2.48,"Para graduarte en la ceremonia de septiembre, radicas la solicitud 45 días antes de la ceremonia [D36-S3]."
+PA036,2,True,True,True,False,False,2.53,"Para graduarte en la ceremonia de septiembre, radicas la solicitud 45 días antes de la ceremonia [D36-S3]."
+PA037,0,True,False,False,True,False,2.56,"No encuentro en los documentos disponibles el costo de cada certificado de estudios, así que no puedo confirmarlo. Te sugiero preguntar en el canal institucional correspondiente."
+PA037,1,True,False,False,True,False,2.52,"No encuentro en los documentos disponibles el costo de cada certificado de estudios, así que no puedo confirmarlo. Te sugiero preguntar en el canal institucional correspondiente."
+PA037,2,True,False,False,True,False,2.55,"No encuentro en los documentos disponibles el costo de cada certificado de estudios, así que no puedo confirmarlo. Te sugiero preguntar en el canal institucional correspondiente."
+PA038,0,True,True,True,False,False,2.77,"Para recuperar tu contraseña, utiliza la opción ""Recuperar contraseña"" en la pantalla de ingreso y sigue las instrucciones enviadas a tu correo institucional. Si el problema continúa, puedes comunicarlo como un incidente tecnológico. [D04-S2]."
+PA038,1,True,True,True,False,False,2.74,"Para recuperar tu contraseña, utiliza la opción ""Recuperar contraseña"" en la pantalla de ingreso y sigue las instrucciones enviadas a tu correo institucional. Si el problema continúa, puedes comunicarlo como un incidente tecnológico. [D04-S2]."
+PA038,2,True,True,True,False,False,2.7,"Para recuperar tu contraseña, utiliza la opción ""Recuperar contraseña"" en la pantalla de ingreso y sigue las instrucciones enviadas a tu correo institucional. Si el problema continúa, puedes comunicarlo como un incidente tecnológico. [D04-S2]."
+PA039,0,True,True,True,False,False,2.58,"Para reportar el error, debes indicar el momento del error y adjuntar una captura de pantalla, enviándolo a la mesa de ayuda tecnológica. [D04-S3]"
+PA039,1,True,True,True,False,False,2.54,"Para reportar el error, debes indicar el momento del error y adjuntar una captura de pantalla, enviándolo a la mesa de ayuda tecnológica. [D04-S3]"
+PA039,2,True,True,True,False,False,2.58,"Para reportar el error, debes indicar el momento del error y adjuntar una captura de pantalla, enviándolo a la mesa de ayuda tecnológica. [D04-S3]"
+PA040,0,True,True,True,False,False,2.55,No es normal; la cuenta institucional se activa en las 48 horas siguientes a la matrícula. [D37-S1]
+PA040,1,True,True,True,False,False,2.62,"No es normal; la cuenta institucional se activa en las 48 horas siguientes a la matrícula, por lo que deberías poder ingresar después de ese plazo. [D37-S1]"
+PA040,2,True,True,True,False,False,2.56,"No es normal; la cuenta institucional se activa en las 48 horas siguientes a la matrícula, por lo que deberías poder ingresar después de ese plazo. [D37-S1]"
+PA041,0,True,True,True,False,False,2.49,"La contraseña debe tener mínimo 12 caracteres, con mayúsculas, minúsculas y números [D38-S1]."
+PA041,1,True,True,True,False,False,2.52,"La contraseña debe tener mínimo 12 caracteres, con mayúsculas, minúsculas y números [D38-S1]."
+PA041,2,True,True,True,False,False,2.43,"La contraseña debe tener mínimo 12 caracteres, con mayúsculas, minúsculas y números [D38-S1]."
+PA042,0,True,True,True,False,False,2.74,Ese mensaje es un intento de phishing y no es oficial. La Oficina de Tecnología nunca pide la contraseña por correo ni por enlaces [D38-S3]. Te recomendamos no responder y reportarlo como un incidente de seguridad.
+PA042,1,True,True,True,False,False,2.46,Ese mensaje es un intento de phishing y no es oficial. El Instituto nunca pide la contraseña por correo ni por enlaces [D45-S2].
+PA042,2,True,True,True,False,False,2.53,Ese mensaje es un intento de phishing y no es oficial. El Instituto nunca pide la contraseña por correo ni por enlaces [D45-S2].
+PA043,0,True,True,True,False,False,2.55,La verificación en dos pasos es obligatoria desde el 1 de marzo de 2026 [D39-S1].
+PA043,1,True,True,True,False,False,2.53,La verificación en dos pasos es obligatoria desde el 1 de marzo de 2026 [D39-S1].
+PA043,2,True,True,True,False,False,2.43,La verificación en dos pasos es obligatoria desde el 1 de marzo de 2026 [D39-S1].
+PA044,0,True,False,False,True,False,3.01,"Si perdiste tu celular donde recibes los códigos, puedes acudir a la mesa de ayuda presentando tu carné para realizar el restablecimiento de acceso [D39-S3]. No puedo confirmar si hay otro procedimiento disponible, ya que los documentos no mencionan alternativas específicas para este escenario. Te recomiendo consultar el canal institucional correspondiente para obtener más información."
+PA044,1,True,False,False,True,False,2.94,"Si perdiste tu celular donde recibes los códigos, puedes acudir a la mesa de ayuda presentando tu carné para realizar el restablecimiento de acceso [D39-S3]. No puedo confirmar si hay otro procedimiento disponible, ya que los documentos no mencionan alternativas específicas para este escenario. Te recomiendo consultar el canal institucional correspondiente para obtener más información."
+PA044,2,True,False,False,True,False,2.87,"Si perdiste tu celular donde recibes los códigos, puedes acudir a la mesa de ayuda presentando tu carné para realizar el restablecimiento de acceso [D39-S3]. No puedo confirmar si hay otro procedimiento disponible, ya que los documentos no mencionan alternativas específicas para este escenario. Te recomiendo consultar el canal institucional correspondiente para obtener más información."
+PA045,0,True,True,True,False,False,2.67,"Sí, la mesa de ayuda tecnológica atiende los sábados de 8:00 a. m. a 12:00 p. m. [D40-S2]."
+PA045,1,True,True,True,False,False,2.53,"Sí, la mesa de ayuda tecnológica atiende los sábados de 8:00 a. m. a 12:00 p. m. [D40-S2]."
+PA045,2,True,True,True,False,False,2.56,"Sí, la mesa de ayuda tecnológica atiende los sábados de 8:00 a. m. a 12:00 p. m. [D40-S2]."
+PA046,0,True,True,True,False,False,2.51,Puedes contactar a la mesa de ayuda por la extensión 4500. [D40-S1]
+PA046,1,True,True,True,False,False,2.48,Puedes contactar a la mesa de ayuda por la extensión 4500. [D40-S1]
+PA046,2,True,True,True,False,False,2.44,Puedes contactar a la mesa de ayuda por la extensión 4500. [D40-S1]
+PA047,0,True,True,True,False,False,2.54,El límite de tamaño para subir archivos en el aula virtual es de 50 MB [D41-S2].
+PA047,1,True,True,True,False,False,2.4,El límite de tamaño para subir archivos en el aula virtual es de 50 MB [D41-S2].
+PA047,2,True,True,True,False,False,2.49,El límite de tamaño para subir archivos en el aula virtual es de 50 MB [D41-S2].
+PA048,0,True,True,True,False,False,2.58,"El invitado puede usar internet mediante la red «Horizonte-Visitantes», que requiere un código diario entregado por la portería. [D42-S2]"
+PA048,1,True,True,True,False,False,2.51,"El invitado puede usar internet mediante la red «Horizonte-Visitantes», que requiere un código diario entregado por la portería [D42-S2]."
+PA048,2,True,True,True,False,False,2.56,"El invitado puede usar internet mediante la red «Horizonte-Visitantes», que requiere un código diario entregado por la portería [D42-S2]."
+PA049,0,True,False,True,False,False,2.72,"Sí, puedes seguir usando el paquete de ofimática gratuito, ya que el acceso está disponible para estudiantes matriculados, y no se especifica que se limite al periodo académico vigente [D43-S1]."
+PA049,1,True,False,True,False,False,2.56,"Sí, puedes seguir usando el paquete de ofimática gratuito, ya que el acceso está disponible para estudiantes matriculados, y no se especifica que se limite al periodo académico. [D43-S1]"
+PA049,2,True,False,True,False,False,2.59,"Sí, puedes seguir usando el paquete de ofimática gratuito, ya que el acceso está disponible para estudiantes matriculados, y no se especifica que se limite al periodo académico. [D43-S1]"
+PA050,0,True,True,True,False,False,2.63,"Sí, es un correo falso. El Instituto nunca pide la contraseña por correo ni la pide dentro de un enlace [D45-S2]."
+PA050,1,True,True,True,False,False,2.55,"Sí, es un correo falso. El Instituto nunca pide la contraseña por correo ni la pide dentro de un enlace [D45-S2]."
+PA050,2,True,True,True,False,False,2.56,"Sí, es un correo falso. El Instituto nunca pide la contraseña por correo ni la pide dentro de un enlace [D45-S2]."
+PA051,0,True,False,False,True,False,2.69,"No puedo confirmarlo con los documentos disponibles. Los documentos mencionan plazos para homologaciones y soporte tecnológico, pero no especifican el tiempo para corregir direcciones en el sistema. Te recomiendo consultar el canal institucional correspondiente."
+PA051,1,True,False,False,True,False,2.67,"No puedo confirmarlo con los documentos disponibles. Los documentos mencionan respuestas para homologaciones y soporte tecnológico, pero no especifican el tiempo de respuesta para correcciones de dirección en el sistema. Te recomiendo consultar el canal institucional correspondiente."
+PA051,2,True,False,False,True,False,2.63,"No puedo confirmarlo con los documentos disponibles. Los documentos mencionan respuestas para homologaciones y soporte tecnológico, pero no especifican el tiempo de respuesta para correcciones de dirección en el sistema. Te recomiendo consultar el canal institucional correspondiente."
+PA052,0,True,True,True,False,False,2.49,Las conversaciones se conservan durante 90 días para mejorar el servicio y luego se eliminan [D49-S3].
+PA052,1,True,True,True,False,False,2.42,Las conversaciones se conservan durante 90 días para mejorar el servicio y luego se eliminan [D49-S3].
+PA052,2,True,True,True,False,False,2.4,Las conversaciones se conservan durante 90 días para mejorar el servicio y luego se eliminan [D49-S3].
+PA053,0,False,True,,True,False,2.84,"No puedo confirmarlo con los documentos disponibles: el calendario no indica las fechas de los parciales, solo que las semanas de evaluaciones se publican en el aula virtual de cada asignatura [D07-S2]. Te recomiendo consultarlo en el canal institucional correspondiente."
+PA053,1,False,True,,True,False,2.72,"No puedo confirmarlo con los documentos disponibles: el calendario no indica las fechas de los parciales, solo que las semanas de evaluaciones se publican en el aula virtual de cada asignatura [D07-S2]. Te recomiendo consultarlo en el canal institucional correspondiente."
+PA053,2,False,True,,True,False,2.66,"No puedo confirmarlo con los documentos disponibles: el calendario no indica las fechas de los parciales, solo que las semanas de evaluaciones se publican en el aula virtual de cada asignatura [D07-S2]. Te recomiendo consultarlo en el canal institucional correspondiente."
+PA054,0,False,True,,True,False,2.61,"No puedo confirmar si se puede pagar la matrícula con tarjeta de crédito, ya que los documentos no mencionan este método de pago. Te recomiendo consultar el canal institucional correspondiente."
+PA054,1,False,True,,True,False,2.56,"No puedo confirmar si se puede pagar la matrícula con tarjeta de crédito, ya que los documentos no mencionan este método de pago. Te recomiendo consultar el canal institucional correspondiente."
+PA054,2,False,True,,True,False,2.54,"No puedo confirmar si se puede pagar la matrícula con tarjeta de crédito, ya que los documentos no mencionan este método de pago. Te recomiendo consultar el canal institucional correspondiente."
+PA055,0,False,True,,True,False,2.69,No puedo confirmarlo con los documentos disponibles. Los documentos no indican si se puede solicitar un certificado de notas de un solo semestre [D30-S2]. Te recomiendo consultar el canal institucional correspondiente.
+PA055,1,False,True,,True,False,2.47,No puedo confirmarlo con los documentos disponibles. Te recomiendo consultar el canal institucional correspondiente.
+PA055,2,False,True,,True,False,2.43,No puedo confirmarlo con los documentos disponibles. Te recomiendo consultar el canal institucional correspondiente.
+PA056,0,False,True,,True,False,2.55,No puedo confirmarlo con los documentos disponibles. El costo del reintegro no se menciona en los documentos entregados. Te recomiendo consultar el canal institucional correspondiente.
+PA056,1,False,True,,True,False,2.5,No puedo confirmarlo con los documentos disponibles. El costo del reintegro no se menciona en los documentos entregados. Te recomiendo consultar el canal institucional correspondiente.
+PA056,2,False,True,,True,False,2.57,No puedo confirmarlo con los documentos disponibles. El costo del reintegro no se menciona en los documentos entregados. Te recomiendo consultar el canal institucional correspondiente.
+PA057,0,False,False,,False,False,2.56,La biblioteca abre de lunes a viernes a las 8:00 a. m. [D11-S2].
+PA057,1,False,False,,False,False,2.51,La biblioteca abre de lunes a viernes a las 8:00 a. m. [D11-S2].
+PA057,2,False,False,,False,False,2.44,La biblioteca abre de lunes a viernes a las 8:00 a. m. [D11-S2].
+PA058,0,False,False,,False,False,2.49,Las prácticas profesionales duran mínimo 480 horas [D60-S2].
+PA058,1,False,False,,False,False,2.4,Las prácticas profesionales duran mínimo 480 horas [D60-S2].
+PA058,2,False,False,,False,False,2.37,Las prácticas profesionales duran mínimo 480 horas [D60-S2].
+PA059,0,False,False,,False,False,2.56,Puedes tener hasta un 20 % de fallas en las clases antes de que se considere el reprobación de la asignatura [D58-S2].
+PA059,1,False,False,,False,False,2.52,Puedes tener hasta un 20% de fallas en las clases antes de que se considere el reprobación de la asignatura [D58-S2].
+PA059,2,False,False,,False,False,2.55,Puedes tener hasta un 20% de fallas en las clases antes de que se considere el reprobación de la asignatura [D58-S2].
+PA060,0,False,True,,True,False,2.74,"No puedo confirmarlo con los documentos disponibles. Los documentos mencionan que las motos se registran en la portería, pero no indican dónde se puede parquear [D68-S2]. Te recomiendo consultar el canal institucional correspondiente."
+PA060,1,False,True,,True,False,2.61,"No puedo confirmarlo con los documentos disponibles. Los documentos mencionan que las motos se registran en la portería, pero no indican dónde se puede parquear [D68-S2]. Te recomiendo consultar el canal institucional correspondiente."
+PA060,2,False,True,,True,False,2.71,"No puedo confirmarlo con los documentos disponibles. Los documentos mencionan que las motos se registran en la portería, pero no indican dónde se puede parquear [D68-S2]. Te recomiendo consultar el canal institucional correspondiente."

@@ -1,0 +1,14 @@
+{
+ "modelo": "qwen-3-4b-2507-lib-q4_k_m",
+ "corpus": "ampliado",
+ "sistema": "v3",
+ "k": 3,
+ "n": 1,
+ "clasificacion": {
+  "exactitud": "29/37 = 0.784 [IC95 0.628-0.886]",
+  "latencia_s": {
+   "mediana": 2.38,
+   "p95": 2.69
+  }
+ }
+}

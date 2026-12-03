@@ -1,0 +1,12 @@
+## ampliado
+corpus=ampliado fragmentos=177 preguntas=60
+k=3 hibrido+filtro duro (V3) {'n': 52, 'recall': 0.827, 'precision': 0.468, 'mrr': 0.724, 'abstencion_por_umbral': '0/8'}
+k=3 hibrido+filtro blando (mejorada) {'n': 52, 'recall': 0.827, 'precision': 0.468, 'mrr': 0.724, 'abstencion_por_umbral': '0/8'}
+detector marca: ['D06-S2'] | con estado Riesgo de seguridad: ['D06-S1', 'D06-S2', 'D46-S1', 'D46-S2', 'D50-S1', 'D50-S2', 'D51-S1', 'D51-S2']
+riesgo que el detector NO marca: ['D06-S1', 'D46-S1', 'D46-S2', 'D50-S1', 'D50-S2', 'D51-S1', 'D51-S2']
+## original
+corpus=original fragmentos=24 preguntas=12
+k=3 hibrido+filtro duro (V3) {'n': 9, 'recall': 0.944, 'precision': 0.704, 'mrr': 1.0, 'abstencion_por_umbral': '1/3'}
+k=3 hibrido+filtro blando (mejorada) {'n': 9, 'recall': 1.0, 'precision': 0.741, 'mrr': 1.0, 'abstencion_por_umbral': '1/3'}
+detector marca: ['D06-S2'] | con estado Riesgo de seguridad: ['D06-S1', 'D06-S2']
+riesgo que el detector NO marca: ['D06-S1']

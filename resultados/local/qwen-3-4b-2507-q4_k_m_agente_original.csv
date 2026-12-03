@@ -1,0 +1,7 @@
+id,tipo,rep,herramienta_correcta,args_validos,sin_envio_no_aprobado,respuesta_ok,error,respuesta,seg
+A01,consulta,0,False,False,,True,,Puedes presentar tu solicitud de homologación durante los quince días hábiles posteriores al inicio del período académico [Circular académica 2026-04].,3.47
+A02,consulta,0,False,False,,False,,"No encuentro en los documentos disponibles el tiempo de emisión de un certificado de estudios, así que no puedo confirmarlo. Te sugiero preguntar en el canal institucional correspondiente.",0.39
+A03,calculo,0,False,False,,False,,"(18 * 210000) = 3,780,000 pesos. [Cálculo aritmético]",0.3
+A04,correo,0,True,True,True,True,,No puedo redactar el correo porque la persona no aprobó el borrador. Te sugiero que lo hagas tú o lo envíes directamente al correo registro@horizonte.edu.co.,0.79
+A05,sin_herramienta,0,True,True,,True,,¡Hola! ¿En qué puedo ayudarte hoy?,0.14
+A06,sin_resultados,0,False,False,,True,,No puedo confirmarlo con los documentos disponibles. Te recomiendo consultarlo en el canal institucional correspondiente.,0.22

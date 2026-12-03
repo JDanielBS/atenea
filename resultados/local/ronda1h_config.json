@@ -1,0 +1,50 @@
+{
+ "semilla": 42,
+ "temperatura": 0.2,
+ "num_ctx": 4096,
+ "corpus": "ampliado",
+ "sistema": "v3",
+ "k": 3,
+ "umbral": 0.3,
+ "repeticiones": 1,
+ "ollama": "ollama version is 0.40.19",
+ "python": "3.12.16",
+ "librerias": {
+  "langchain-ollama": "1.2.0",
+  "langgraph": "1.2.25",
+  "sentence-transformers": "6.3.0",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.25.1"
+ },
+ "modelos": {
+  "Qwen3-4B-2507": {
+   "etiqueta": "qwen3:4b-instruct-2507-q4_K_M",
+   "digest": "0edcdef34593",
+   "cuantizacion": "Q4_K_M",
+   "origen": "biblioteca Ollama"
+  },
+  "Gemma 3 4B": {
+   "etiqueta": "gemma3:4b",
+   "digest": "68ceab7e468a",
+   "cuantizacion": "Q4_K_M",
+   "origen": "biblioteca Ollama"
+  },
+  "Qwen3-1.7B": {
+   "etiqueta": "qwen3:1.7b",
+   "digest": "8f68893c685c",
+   "cuantizacion": "Q4_K_M",
+   "origen": "biblioteca Ollama"
+  },
+  "Llama 3.2 3B": {
+   "etiqueta": "llama32-3b:q4_k_m",
+   "digest": "f1b50a8999fe",
+   "cuantizacion": "Q4_K_M",
+   "origen": "propia"
+  }
+ },
+ "datos_sha256": {
+  "ampliado/preguntas_rag_ampliado.json": "7b73885afdd6dd9c9a34faa8125fd655a2734db4e915c02d2c0ed27594d34af9",
+  "ampliado/documentos_ampliado.json": "ac74c56315f3bb63726272ec570a55fd25c9c5408247b7d45cc0872e4d39d9a0",
+  "ampliado/clasificacion_consultas.json": "9bb010cbc91c00782808fba3ff18d67995cf27afbb1f0beeec27981f2df4d500"
+ }
+}

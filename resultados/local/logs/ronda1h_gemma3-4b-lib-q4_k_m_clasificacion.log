@@ -1,0 +1,14 @@
+{
+ "modelo": "gemma3-4b-lib-q4_k_m",
+ "corpus": "ampliado",
+ "sistema": "v3",
+ "k": 3,
+ "n": 1,
+ "clasificacion": {
+  "exactitud": "26/37 = 0.703 [IC95 0.542-0.825]",
+  "latencia_s": {
+   "mediana": 2.36,
+   "p95": 2.6
+  }
+ }
+}

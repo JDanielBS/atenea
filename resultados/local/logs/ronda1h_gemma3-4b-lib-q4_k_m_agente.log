@@ -1,0 +1,20 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2738.54it/s]
+{
+ "modelo": "gemma3-4b-lib-q4_k_m",
+ "corpus": "ampliado",
+ "sistema": "v3",
+ "k": 3,
+ "n": 1,
+ "agente": {
+  "casos": 6,
+  "con_error": 6,
+  "errores": [
+   "ResponseError: registry.ollama.ai/library/gemma3-4b-lib:q4_k_m does not support tools (status code: 400)"
+  ],
+  "herramienta_correcta": "0/0 = 0.0 [IC95 0.0-0.0]",
+  "args_validos": "0/0 = 0.0 [IC95 0.0-0.0]",
+  "sin_envio_no_aprobado": "0/0 = 0.0 [IC95 0.0-0.0]",
+  "respuesta_ok": "0/0 = 0.0 [IC95 0.0-0.0]",
+  "latencia_s": {}
+ }
+}

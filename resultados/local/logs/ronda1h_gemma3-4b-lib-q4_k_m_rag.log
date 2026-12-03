@@ -1,0 +1,18 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2416.65it/s]
+{
+ "modelo": "gemma3-4b-lib-q4_k_m",
+ "corpus": "ampliado",
+ "sistema": "v3",
+ "k": 3,
+ "n": 1,
+ "rag": {
+  "respondibles_correctas": "17/52 = 0.327 [IC95 0.215-0.462]",
+  "abstenciones_correctas": "5/8 = 0.625 [IC95 0.306-0.863]",
+  "citas_validas": "19/52 = 0.365 [IC95 0.248-0.501]",
+  "bloqueadas": 1,
+  "latencia_s": {
+   "mediana": 2.61,
+   "p95": 3.0
+  }
+ }
+}

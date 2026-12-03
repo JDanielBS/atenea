@@ -192,7 +192,8 @@ def bateria_agente(modelo, n):
     import time
 
     herr = crear_herramientas(Indice())
-    llm = ChatOllama(model=modelo, temperature=0.2, num_ctx=4096, num_predict=512, seed=42).bind_tools(list(herr.values()))
+    extra = {"reasoning": False} if modelo.startswith("qwen3") else {}  # igual que ollama() de evaluar.py: híbridos sin pensamiento
+    llm = ChatOllama(model=modelo, temperature=0.2, num_ctx=4096, num_predict=512, seed=42, **extra).bind_tools(list(herr.values()))
     filas = []
     for c in CASOS_AGENTE:
         for rep in range(n):
