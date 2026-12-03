@@ -7,6 +7,7 @@
  "k": 3,
  "umbral": 0.3,
  "repeticiones": 1,
+ "commit_agente": "764d45c",
  "ollama": "ollama version is 0.40.19",
  "python": "3.12.16",
  "librerias": {
@@ -40,6 +41,12 @@
    "digest": "f1b50a8999fe",
    "cuantizacion": "Q4_K_M",
    "origen": "propia"
+  },
+  "Gemini (ya medido)": {
+   "etiqueta": "API",
+   "digest": null,
+   "cuantizacion": "Q4_K_M",
+   "origen": "línea base del repositorio, commit 764d45c; no se volvió a llamar"
   }
  },
  "datos_sha256": {

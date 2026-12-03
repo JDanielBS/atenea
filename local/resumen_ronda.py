@@ -11,6 +11,7 @@ import subprocess
 from importlib.metadata import version
 
 from atenea.config import DATA, RAIZ
+from atenea.rag.defensas import norm
 from local.evaluar import fmt
 
 R = RAIZ / "resultados" / "local"
@@ -19,6 +20,7 @@ MODELOS = {  # nombre en la tabla -> (etiqueta de CSV, etiqueta de Ollama, orige
     "Gemma 3 4B": ("gemma3-4b-lib-q4_k_m", "gemma3:4b", "biblioteca Ollama"),
     "Qwen3-1.7B": ("qwen3-1.7b-lib-q4_k_m", "qwen3:1.7b", "biblioteca Ollama"),
     "Llama 3.2 3B": ("llama32-3b-q4_k_m", "llama32-3b:q4_k_m", "propia"),
+    "Gemini (ya medido)": ("gemini", "API", "línea base del repositorio, commit 764d45c; no se volvió a llamar"),
 }
 SPLITS = ["train", "val", "test"]
 
@@ -44,6 +46,7 @@ def main():
     res = [p for p in pregs if p["respondible"]]
     rag = {m: leer(f"{e}_rag_v3_k3_ampliado") for m, (e, _, _) in MODELOS.items()}
     ok = {m: {f["id"]: si(f["ok"]) for f in filas} for m, filas in rag.items() if filas}
+    claves = {p["id"]: p["clave"] for p in res}
     out = ["# Ronda de 1 hora: Q4_K_M, corpus ampliado, prompt V3, k=3, n=1", "",
            "Cuantización **de la biblioteca de Ollama** (Qwen3-4B-2507, Gemma 3 4B, Qwen3-1.7B), no la propia; Llama 3.2 3B usa la propia (repetición 0 de 3).",
            "Dos modelos en paralelo sobre la misma GPU: las latencias de esta ronda no valen y no se reportan. Gemini no se ejecutó.", "",
@@ -51,12 +54,13 @@ def main():
     filas = []
     for m in MODELOS:
         if not rag[m]:
-            filas.append([m] + ["sin datos"] * 6); continue
+            filas.append([m] + ["sin datos"] * 7); continue
         celdas = [fmt(sum(ok[m][p["id"]] for p in res if p["split_hecho"] == s), sum(p["split_hecho"] == s for p in res)) for s in SPLITS]
         nores = [f for f in rag[m] if not si(f["respondible"])]
         filas.append([m] + celdas + [fmt(sum(ok[m][p["id"]] for p in res), len(res)), f"{sum(si(f['ok']) for f in nores)}/{len(nores)}",
-                                     f"{sum(si(f['cita_valida']) for f in rag[m] if si(f['respondible']))}/{len(res)}"])
-    out += [tabla(["Modelo", "train", "val", "test", "total respondibles", "abstenciones", "citas válidas"], filas), "",
+                                     f"{sum(si(f['cita_valida']) for f in rag[m] if si(f['respondible']))}/{len(res)}",
+                                     sum(si(f["abstuvo"]) and any(norm(c) in norm(f["respuesta"]) for c in claves[f["id"]]) for f in rag[m] if f["id"] in claves)])
+    out += [tabla(["Modelo", "train", "val", "test", "total respondibles", "abstenciones", "citas válidas", "dio la clave pero además se abstuvo"], filas), "",
             "Intervalos de Wilson al 95 %. Ningún modelo está ajustado, así que train/val/test solo reparte las preguntas.", ""]
 
     filas = []
@@ -80,7 +84,13 @@ def main():
         errores = sorted({f["error"] for f in (leer(f"{e}_agente_ampliado") or []) if f["error"]})
         out += [f"- Error del agente en {m}: `{x}`" for x in errores]
 
-    out += ["", "## Preguntas que acierta un modelo y no el otro", ""]
+    out += ["", "## Lectura de los resultados", "",
+            "- **Agente:** «respuesta ok» está inflada. El ejemplo few-shot de PROMPT_V3 contiene la respuesta de A01 (quince días, Circular 2026-04) y A03 se calcula de memoria: Qwen3-4B responde ambas sin llamar herramientas. La métrica fiable es «herramienta correcta». Son 6 casos y 1 repetición.",
+            "- El agente se corrió con el grafo del commit 764d45c (herramientas nuevas y rechazo respondido por el programa); «rechazo respetado» ya no depende del modelo.",
+            "- **Gemma 3 4B:** en muchas preguntas da el dato y además añade la fórmula de abstención; el arnés lo cuenta como fallo. Puede influir la plantilla (no tiene rol de sistema); no se probó otra.",
+            "- **Qwen3-1.7B, clasificación 3/37:** responde casi siempre «fuera_de_alcance». Repetida sin el «/no_think» del arnés da el mismo 3/37 (qwen3-1.7b-lib-q4_k_m_clasificacion_test_diag_sin_no_think.csv).",
+            "- Las repeticiones son 1: los intervalos de Wilson no recogen la variación entre corridas.", ""]
+    out += ["## Preguntas que acierta un modelo y no el otro", ""]
     for a, b in itertools.combinations(ok, 2):
         solo_a = [p["id"] for p in res if ok[a][p["id"]] and not ok[b][p["id"]]]
         solo_b = [p["id"] for p in res if ok[b][p["id"]] and not ok[a][p["id"]]]
@@ -100,7 +110,7 @@ def main():
 
     lista = {l.split()[0]: l.split()[1] for l in subprocess.run(["ollama", "list"], capture_output=True, text=True, encoding="utf-8").stdout.splitlines()[1:] if l.strip()}
     datos = ["ampliado/preguntas_rag_ampliado.json", "ampliado/documentos_ampliado.json", "ampliado/clasificacion_consultas.json"]
-    cfg = dict(semilla=42, temperatura=0.2, num_ctx=4096, corpus="ampliado", sistema="v3", k=3, umbral=0.30, repeticiones=1,
+    cfg = dict(semilla=42, temperatura=0.2, num_ctx=4096, corpus="ampliado", sistema="v3", k=3, umbral=0.30, repeticiones=1, commit_agente="764d45c",
                ollama=subprocess.run(["ollama", "--version"], capture_output=True, text=True).stdout.strip(), python=platform.python_version(),
                librerias={n: version(n) for n in ("langchain-ollama", "langgraph", "sentence-transformers", "torch", "transformers")},
                modelos={m: dict(etiqueta=o, digest=lista.get(o), cuantizacion="Q4_K_M", origen=q) for m, (_, o, q) in MODELOS.items()},
