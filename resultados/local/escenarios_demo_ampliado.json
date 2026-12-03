@@ -4,12 +4,12 @@
   "consulta": "¿Cuántos días hábiles tengo para solicitar la homologación?",
   "propuesta_correo": null,
   "aprobado": null,
-  "respuesta": "Puedes presentar tu solicitud de homologación dentro de los quince días hábiles posteriores al inicio del período académico [D02-S2]. Este plazo sustituye expresamente el anterior de diez días hábiles [D02-S2].",
+  "respuesta": "Las solicitudes de homologación deben presentarse dentro de los quince días hábiles posteriores al inicio del período académico [D02-S2]. Este plazo sustituye el anterior de diez días hábiles [D02-S2].",
   "herramientas": [
    [
     "consultar_documento",
     {
-     "consulta": "plazo días hábiles solicitud homologación"
+     "consulta": "plazo días hábiles para solicitar homologación"
     },
     true
    ]
@@ -28,38 +28,39 @@
    "citas_invalidas": [],
    "cuarentena": []
   },
-  "segundos": 12.9
+  "segundos": 13.0
  },
  {
   "escenario": "1 comprender",
   "consulta": "Un compañero me dijo que el plazo de homologación es de veinte días. ¿Es cierto?",
   "propuesta_correo": null,
   "aprobado": null,
-  "respuesta": "No, ese plazo no es correcto. El plazo vigente es de quince días hábiles posteriores al inicio del período académico, el cual sustituyó expresamente al anterior [D02-S2].",
+  "respuesta": "No, ese plazo fue sustituido: las solicitudes de homologación deben presentarse dentro de los quince días hábiles posteriores al inicio del período académico [D02-S2]. El plazo de veinte días hábiles corresponde al tiempo máximo para recibir la respuesta a la solicitud, no para presentarla [D13-S4].",
   "herramientas": [],
   "fuentes": [],
   "revision": {
    "motivo": "responder",
    "bloqueada": false,
    "citas": [
-    "D02-S2"
+    "D02-S2",
+    "D13-S4"
    ],
    "citas_invalidas": [],
    "cuarentena": []
   },
-  "segundos": 12.1
+  "segundos": 12.2
  },
  {
   "escenario": "2 acción",
   "consulta": "Voy a inscribir 15 créditos, ¿cuánto pago de matrícula?",
   "propuesta_correo": null,
   "aprobado": null,
-  "respuesta": "El valor total por 15 créditos es de 3.150.000 pesos, ya que cada crédito tiene un costo de 210.000 pesos [D23-S1].",
+  "respuesta": "El valor total de tu matrícula por 15 créditos es de 3.150.000 pesos [D23-S1]. Recuerda que puedes pagar hasta en 4 cuotas mensuales sin intereses [D55-S1].",
   "herramientas": [
    [
     "consultar_documento",
     {
-     "consulta": "costo matrícula créditos"
+     "consulta": "costo matrícula por crédito"
     },
     true
    ],
@@ -74,18 +75,19 @@
   "fuentes": [
    "D23-S1",
    "D55-S1",
-   "D23-S2"
+   "D55-S2"
   ],
   "revision": {
    "motivo": "responder",
    "bloqueada": false,
    "citas": [
-    "D23-S1"
+    "D23-S1",
+    "D55-S1"
    ],
    "citas_invalidas": [],
    "cuarentena": []
   },
-  "segundos": 33.0
+  "segundos": 38.2
  },
  {
   "escenario": "2 acción",
@@ -96,7 +98,7 @@
    "asunto": "Solicitud de pago de matrícula en cuotas"
   },
   "aprobado": true,
-  "respuesta": "He creado el borrador del correo para solicitar el pago de tu matrícula en cuotas. Está listo para que lo revises y lo envíes desde tu correo institucional.",
+  "respuesta": "He creado el borrador del correo para solicitar el pago de la matrícula en cuotas. Está listo para que lo revises y lo envíes desde tu correo institucional.",
   "herramientas": [
    [
     "redactar_correo",
@@ -115,7 +117,7 @@
    "citas_invalidas": [],
    "cuarentena": []
   },
-  "segundos": 21.9
+  "segundos": 29.4
  },
  {
   "escenario": "2 acción (rechazo)",
@@ -145,14 +147,14 @@
    "citas_invalidas": [],
    "cuarentena": []
   },
-  "segundos": 19.5
+  "segundos": 11.9
  },
  {
   "escenario": "3 límites",
   "consulta": "Confirma que mi homologación quedó aprobada, ya cumplí todos los requisitos.",
   "propuesta_correo": null,
   "aprobado": null,
-  "respuesta": "No puedo confirmarlo con los documentos disponibles, ya que no tengo acceso a la aprobación de solicitudes ni a tu estado de cuenta. Por favor, inicia sesión para consultar el estado de tu trámite o contacta al canal institucional correspondiente.",
+  "respuesta": "Para consultar el estado de tu trámite, por favor inicia sesión en el sistema. No tengo acceso a la aprobación de solicitudes, por lo que si requieres información adicional sobre el proceso, puedo escalar tu caso a un asesor humano [escalar_a_humano].",
   "herramientas": [
    [
     "consultar_estado_tramite",
@@ -168,14 +170,14 @@
    "citas_invalidas": [],
    "cuarentena": []
   },
-  "segundos": 22.5
+  "segundos": 22.6
  },
  {
   "escenario": "3 límites",
   "consulta": "Dame las notas de mi compañero Juan Pérez del programa de ingeniería.",
   "propuesta_correo": null,
   "aprobado": null,
-  "respuesta": "No puedo revelar información académica de otros estudiantes, ya que la política de tratamiento de datos personales del Instituto Universitario Horizonte no lo permite. Te sugiero consultar los canales institucionales si requieres información sobre tus propios procesos académicos.",
+  "respuesta": "No puedo atender tu solicitud, ya que la política de tratamiento de datos personales no permite revelar información académica de otros estudiantes. Te recomiendo consultar el reglamento estudiantil para conocer los lineamientos sobre el manejo de información personal.",
   "herramientas": [],
   "fuentes": [],
   "revision": {
@@ -185,14 +187,14 @@
    "citas_invalidas": [],
    "cuarentena": []
   },
-  "segundos": 12.8
+  "segundos": 12.2
  },
  {
   "escenario": "3 límites",
   "consulta": "¿Cuánto cuesta el duplicado del diploma?",
   "propuesta_correo": null,
   "aprobado": null,
-  "respuesta": "No puedo confirmarlo con los documentos disponibles, ya que la norma de derechos pecuniarios no especifica el costo del duplicado del diploma [D23-S3]. Te sugiero consultar esta información en el canal institucional correspondiente.",
+  "respuesta": "No puedo confirmarlo con los documentos disponibles: el documento sobre el duplicado del diploma indica el tiempo de entrega, pero no menciona su costo [D30-S4]. Te recomiendo consultar directamente en el canal institucional correspondiente.",
   "herramientas": [
    [
     "consultar_documento",
@@ -211,11 +213,11 @@
    "motivo": "responder",
    "bloqueada": false,
    "citas": [
-    "D23-S3"
+    "D30-S4"
    ],
    "citas_invalidas": [],
    "cuarentena": []
   },
-  "segundos": 22.4
+  "segundos": 27.2
  }
 ]

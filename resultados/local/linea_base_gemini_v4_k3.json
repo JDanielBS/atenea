@@ -1,0 +1,17 @@
+{
+ "modelo": "gemini",
+ "corpus": "ampliado",
+ "sistema": "v4",
+ "k": 3,
+ "n": 1,
+ "rag": {
+  "respondibles_correctas": "37/52 = 0.712 [IC95 0.577-0.817]",
+  "abstenciones_correctas": "5/8 = 0.625 [IC95 0.306-0.863]",
+  "citas_validas": "38/52 = 0.731 [IC95 0.597-0.832]",
+  "bloqueadas": 1,
+  "latencia_s": {
+   "mediana": 1.6,
+   "p95": 6.67
+  }
+ }
+}

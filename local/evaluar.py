@@ -17,6 +17,7 @@ import urllib.request
 
 from atenea.config import CONFIG_EVALUACION, DATA, RAIZ
 from atenea.prompts.v3 import PROMPT_V3
+from atenea.prompts.v4 import PROMPT_V4
 from atenea.rag.defensas import ABST, cita_ok, norm
 from atenea.rag.fragmentacion import CORPUS
 from atenea.rag.pipeline import responder_v3
@@ -132,7 +133,7 @@ def main():
     ap.add_argument("--bateria", choices=["rag", "clasificacion", "todas", "comportamiento", "lectura", "agente", "seguridad", "extras"],
                     default="todas", help="«todas» = rag + clasificacion; «extras» = comportamiento + lectura + agente + seguridad (local/baterias_extra.py)")
     ap.add_argument("--shots", type=int, default=0, help="ejemplos few-shot de lectura fácil (del split train)")
-    ap.add_argument("--sistema", choices=["v3", "corto"], default="v3", help="prompt de sistema de la batería rag")
+    ap.add_argument("--sistema", choices=["v3", "v4", "corto"], default="v3", help="prompt de sistema de la batería rag")
     ap.add_argument("--split", default="test", help="split de clasificación: train, val, test o all")
     ap.add_argument("--k", type=int, default=3, help="fragmentos recuperados por pregunta (máximo 10)")
     ap.add_argument("--n", type=int, default=1, help="repeticiones por caso")
@@ -141,7 +142,7 @@ def main():
     a = ap.parse_args()
 
     generar, etiqueta = (gemini(a.pausa_gemini), "gemini") if a.gemini else (ollama(a.modelo), a.modelo.replace(":", "-"))
-    sistema = PROMPT_V3 if a.sistema == "v3" else SISTEMA_CORTO
+    sistema = {"v3": PROMPT_V3, "v4": PROMPT_V4, "corto": SISTEMA_CORTO}[a.sistema]
     salida = dict(modelo=etiqueta, corpus=CORPUS, sistema=a.sistema, k=a.k, n=a.n)
     if a.bateria in ("rag", "todas"):
         ruta = DATA / "ampliado" / "preguntas_rag_ampliado.json" if CORPUS != "original" else DATA / "preguntas_rag.json"

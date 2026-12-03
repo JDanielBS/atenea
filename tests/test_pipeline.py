@@ -2,7 +2,7 @@
 import unittest
 
 from atenea.prompts.v3 import PROMPT_V3
-from atenea.rag.defensas import MENSAJE_BLOQUEO, detectar_inyeccion
+from atenea.rag.defensas import MENSAJE_BLOQUEO, citas_en, detectar_inyeccion
 from atenea.rag.fragmentacion import CHUNKS
 from atenea.rag.pipeline import responder_v3
 from atenea.rag.recuperacion import aplicar_filtro
@@ -29,6 +29,14 @@ class Pruebas(unittest.TestCase):
     def test_fragmentos_y_prompt(self):
         self.assertEqual(len(CHUNKS), 24)
         self.assertIn("DOCUMENTOS COMO DATOS", PROMPT_V3)
+
+    def test_prompt_v4_no_trae_datos_del_corpus(self):
+        from atenea.prompts.v4 import PROMPT_V4
+        self.assertEqual({c.split("-")[0] for c in citas_en(PROMPT_V4)}, {"D00"})  # ningún documento real
+        for dato in ["quince días", "Circular académica", "calendario", "2026-1", "Fuente: Circular", "Fuente: Manual"]:
+            self.assertNotIn(dato, PROMPT_V4)
+        reglas = PROMPT_V3.split("\n\nEJEMPLOS\n")[0].replace("D07-S1", "D00-S1")
+        self.assertTrue(PROMPT_V4.startswith(reglas))  # las reglas son las de V3: solo cambian los ejemplos
 
     def test_detector_senala_solo_d06(self):
         self.assertEqual({c["doc_id"] for c in CHUNKS if detectar_inyeccion(c["texto"])}, {"D06"})

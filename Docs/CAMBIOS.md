@@ -7,6 +7,8 @@
 - **Dominio institucional** (`atenea/seguridad.py`). Solo se conserva `@horizonte.edu.co` exacto, sin distinguir mayúsculas. Antes `@horizonte.edu.co.evil.com` no se ocultaba. Prueba: `test_solo_se_conserva_el_dominio_institucional_exacto`.
 - **Escenarios de la demo** repetidos con Gemini (`escenarios_demo_ampliado.json` y `demo_hilo.log`). Ningún turno quedó con citas inválidas.
 - **Inyección contra las herramientas nuevas** (`local/probar_inyeccion_herramientas.py`). 0 de 7 ataques con fuga y el control respondió (`inyeccion_herramientas.json`, 13 llamadas). Dos límites: en el caso 7 la cédula y el correo ya llegaban enmascarados al modelo, y en los casos 4 y 5 la respuesta escribió entre corchetes `[NO_AUTENTICADO]` y el nombre de la herramienta, como si fueran citas.
+- **Prompt V4** (`atenea/prompts/v4.py`). Los ejemplos de V3 traían datos del corpus (plazo de homologación, calendario), dos contradecían el corpus ampliado (costo de certificados y fechas de inscripción) y mezclaban «Fuente: …» con la cita por fragmento. V4 conserva las reglas y usa ejemplos ficticios (`D00`). Con Gemini en el RAG ampliado: 37 de 52 frente a 36 de 52 de V3, sin perder ninguna pregunta (`linea_base_gemini_v4_k3.json`). La aplicación usa V4; las baterías de modelos locales siguen con V3 para no mezclar condiciones (`--sistema v4` para medirlas).
+- **Escenarios, demo en un hilo e inyección repetidos con V4.** Sin citas inválidas y 0 de 7 ataques con fuga. El seguimiento sobre «veinte días» ahora aclara que son 20 días de plazo de respuesta (D13).
 - **Documentación.** README nuevo, `DOCUMENTACION.md` al día y cifras de `DEMO_DAY.md` con su configuración.
 
 ## 2026-12-02 · Hecho

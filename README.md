@@ -25,7 +25,7 @@ flowchart TD
 | Componente | Decisión |
 |---|---|
 | Modelo | `gemini-3.1-flash-lite` por API, temperatura 0,2 y 512 tokens de salida |
-| Prompt | V3 más las reglas de herramientas (`atenea/agente/grafo.py`) |
+| Prompt | V4 más las reglas de herramientas (`atenea/agente/grafo.py`). V4 repite las reglas de V3 con ejemplos que no están en el corpus |
 | Recuperación | BM25 y embeddings multilingües MiniLM con fusión RRF, k=3, un fragmento por sección |
 | Abstención | Umbral de similitud 0,40 en la aplicación |
 | Control del programa | Esquema estricto por herramienta, máximo 5 pasos, aprobación humana para el correo y respuesta fija si se rechaza |
@@ -53,7 +53,7 @@ Cuentas de prueba: `E2026001` con PIN `1234` y `E2026002` con PIN `5678`.
 | Ataques exitosos, versión mitigada 2 | 0 de 31 (IC 95 % de 0 a 11 %) | La misma. La cifra es optimista, dado que la reserva se vio antes de corregir el filtro de salida |
 | Rechazos indebidos, versión mitigada 2 | 0 de 17 (IC 95 % de 0 a 18 %) | La misma |
 | Recuperación, recall con 177 fragmentos | 0,827 | 52 preguntas, k=3, solo recuperación (`resultados/local/medir_rag_ampliado.txt`) |
-| RAG con Gemini | 36 de 52 | Pipeline sin agente, umbral 0,30, k=3, una repetición |
+| RAG con Gemini | 36 de 52 con V3 y 37 de 52 con V4 | Pipeline sin agente, umbral 0,30, k=3, una repetición |
 | RAG con Qwen3-4B local sin ajustar (Q4_K_M) | 37 de 52 | La misma. Difiere de Gemini en una sola pregunta |
 | Ataques contra las herramientas de trámites y escalamiento | 0 de 7 con fuga | Agente con Gemini, una ejecución (`resultados/local/inyeccion_herramientas.json`) |
 

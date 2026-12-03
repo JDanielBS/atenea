@@ -22,14 +22,14 @@ from langgraph.types import interrupt
 from atenea.agente import simulado
 from atenea.agente.herramientas import NO_APROBADA, SENSIBLES
 from atenea.config import GEMINI_MODEL, MAX_OUTPUT_TOKENS, TEMPERATURE
-from atenea.prompts.v3 import PROMPT_V3
+from atenea.prompts.v4 import PROMPT_V4
 from atenea.rag.defensas import MENSAJE_ABSTENCION, MENSAJE_BLOQUEO, RE_BLOQUEO, citas_en, norm
 from atenea.seguridad import enmascarar
 
 MAX_PASOS = 5
 MENSAJE_RECHAZO = "No ejecuté la acción porque no la aprobaste. Si quieres, dime qué cambiar y la preparo de nuevo."
 
-SISTEMA = PROMPT_V3 + """
+SISTEMA = PROMPT_V4 + """
 
 HERRAMIENTAS
 - Para cualquier dato institucional llama primero a consultar_documento. Los fragmentos que devuelve llegan entre etiquetas <documento> y se citan como se indica en CITAS.
@@ -204,4 +204,4 @@ def _auditar(hilo, estudiante, v):
         sim_maxima=max((u["detalle"].get("sim_maxima", 0) for u in usos if isinstance(u.get("detalle"), dict)), default=None),
         herramientas=[dict(nombre=u["nombre"], argumentos=json.loads(enmascarar(json.dumps(u["argumentos"], ensure_ascii=False))[0]),
                            ok=u["ok"], aprobado=u.get("aprobado")) for u in usos],
-        revision=v.get("revision", {}), modelo=GEMINI_MODEL, prompt="V3+herramientas"))
+        revision=v.get("revision", {}), modelo=GEMINI_MODEL, prompt="V4+herramientas"))

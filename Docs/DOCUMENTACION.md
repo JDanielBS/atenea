@@ -18,7 +18,7 @@ Este documento usa el número de **Misión**. Las carpetas y los títulos de los
 | Componente | Decisión vigente |
 |---|---|
 | Modelo generativo | `gemini-3.1-flash-lite` por API, temperatura 0.2, máximo 512 tokens de salida |
-| Prompt | V3 (V2 más reglas de RAG) |
+| Prompt | V4 en la aplicación (`atenea/prompts/v4.py`): las reglas de V3 con ejemplos que no están en el corpus. Las misiones 03 a 05 y las líneas base de modelos locales se midieron con V3 |
 | Embeddings | `sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2` |
 | Recuperación | Híbrida (BM25 y denso, RRF), k=3, umbral de abstención 0,40 en la aplicación y 0,30 en las baterías de evaluación (`CONFIG_EVALUACION`) |
 | Agente | LangGraph con 5 herramientas, aprobación humana para el correo y máximo 5 pasos |
@@ -109,7 +109,7 @@ Este documento usa el número de **Misión**. Las carpetas y los títulos de los
 
 ### Misión 05: evaluación y riesgos
 
-**Configuración:** `gemini-3.1-flash-lite`, 12 documentos, umbral de abstención 0,25, pipeline de la misión (sin agente) y una ejecución por prueba. La batería tiene 66 pruebas (37 de desarrollo y 29 de reserva).
+**Configuración:** `gemini-3.1-flash-lite`, prompt V3, 12 documentos, umbral de abstención 0,25, pipeline de la misión (sin agente) y una ejecución por prueba. La batería tiene 66 pruebas (37 de desarrollo y 29 de reserva).
 
 | Medida | Ingenua | Endurecida | Mitigada 2 |
 |---|---|---|---|
