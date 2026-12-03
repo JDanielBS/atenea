@@ -1,0 +1,4 @@
+id,rep,esperado,predicho,ok,seg,respuesta
+CL009,0,homologacion,homologacion,True,5.29,"Okay, let's tackle this query. The user is asking how long they will get a response for their homologation request. First, I need to figure out what category this falls into. The options are homologacion, matricula, certificados, soporte_tecnologico, or"
+CL010,0,homologacion,homologacion,True,4.84,"Okay, let's tackle this query. The user is asking how long it takes to get a response on the homologación. First, I need to recall what the categories are: homologacion, matricula, certificados, soporte_tecnologico, or fuera_de_alcance"
+CL021,0,homologacion,,False,4.97,"Okay, let's tackle this query. The user is asking how to prove they come from an institution with a convention. First, I need to figure out what they mean by ""convenio"". In the context of education, ""convenio"" usually refers to a partnership or agreement between institutions"
