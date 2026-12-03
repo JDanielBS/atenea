@@ -1,4 +1,4 @@
-FROM ./qwen-3-4b-2507-lora-Q4_K_M.gguf
+FROM ../modelos/qwen-3-4b-2507-lora-Q4_K_M.gguf
 TEMPLATE """{{ if or .System .Tools }}<|im_start|>system
 {{ if .System }}{{ .System }}{{ end }}{{ if .Tools }}
 
