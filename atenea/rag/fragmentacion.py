@@ -2,12 +2,17 @@
 
 Código copiado sin cambios del cuaderno correspondiente."""
 import json
+import os
 import re
 import unicodedata
+from pathlib import Path
 
 from atenea.config import DATA
 
-DOCS = json.loads((DATA / "documentos.json").read_text(encoding="utf-8"))
+# Corpus: «original» (12 documentos, por defecto), «ampliado» (72) o la ruta a un JSON con el mismo esquema.
+CORPUS = os.environ.get("ATENEA_CORPUS", "original")
+_RUTAS = {"original": DATA / "documentos.json", "ampliado": DATA / "ampliado" / "documentos_ampliado.json"}
+DOCS = json.loads(_RUTAS.get(CORPUS, Path(CORPUS)).read_text(encoding="utf-8"))
 
 POLITICA = {
     "campos_obligatorios": ["id", "titulo", "estado", "tema", "texto"],

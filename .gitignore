@@ -2,3 +2,4 @@
 __pycache__/
 modelos/*
 !modelos/.gitkeep
+data/.cache/

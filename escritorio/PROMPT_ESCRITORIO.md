@@ -25,7 +25,7 @@ Estado vigente:
 - Embeddings: `paraphrase-multilingual-MiniLM-L12-v2`, límite de 128 tokens por fragmento.
 - En la Misión 01, `Qwen2.5-1.5B` local perdió frente a Gemini.
 - En la Misión 04, el LoRA sobre `Qwen2.5-0.5B` para lectura fácil cumplió el formato en el 83 % de los casos. Su fidelidad fue mala (0,50 sobre 2): inventó datos e invirtió reglas.
-- Decisión pendiente de la Misión 04: probar un modelo local mayor y cuantizado (QLoRA de 4 bits) como respaldo, con revisión humana. **Esa es tu tarea.**
+- Decisión pendiente de la Misión 04: probar un modelo local, ajustado y cuantizado, como respaldo, con revisión humana. **Esa es tu tarea.**
 
 ## Objetivo
 
@@ -47,7 +47,7 @@ Responder con datos esta pregunta: ¿algún modelo abierto, cuantizado y con aju
 
 Detecta el sistema operativo, la GPU y su VRAM, la versión de CUDA, la RAM y el disco libre. Con eso, decide qué modelos y qué entrenamientos son viables:
 
-| VRAM | Inferencia cuantizada | Ajuste fino QLoRA (4 bits) |
+| VRAM | Inferencia cuantizada | Ajuste fino QLoRA (4 bits), para modelos de 7B o más |
 |---|---|---|
 | 8 GB | Hasta 8B en Q4, y 12-14B con parte en CPU (lento) | Hasta 4B con comodidad; 7-8B con Unsloth y secuencias cortas |
 | 12-16 GB | Hasta 14B en Q4/Q5 | 7-8B con comodidad; 12B ajustado |
@@ -55,11 +55,13 @@ Detecta el sistema operativo, la GPU y su VRAM, la versión de CUDA, la RAM y el
 
 **Equipo esperado:** NVIDIA RTX 4070 Super de 12 GB. Confírmalo. Con esa GPU, el plan por defecto es este (valores estimados; mide la VRAM real en la primera corrida):
 
-| Modelo | QLoRA 4 bits en 12 GB | Configuración inicial |
+| Modelo | Entrenamiento en 12 GB | Configuración inicial |
 |---|---|---|
-| Qwen3-8B, Llama 3.1 8B, Salamandra 7B | Cabe con holgura | Secuencias de 1024, lote 2 a 4 |
-| Gemma 3 12B, Mistral Nemo 12B | Cabe con ajustes | Unsloth, gradient checkpointing, lote 1 con acumulación de gradiente, secuencias de 512 |
-| Qwen3-14B, Phi-4 | Al límite | Igual que la fila anterior. Si hay error de memoria, no insistas: márcalo como candidato para la nube |
+| Qwen3-1.7B, Llama 3.2 3B | LoRA en BF16: cabe con holgura (pesos de ~3,5 y ~6,5 GB) | Secuencias de 1024, lote 2 a 4 |
+| Qwen3-4B, Gemma 3 4B, Phi-4-mini | LoRA en BF16: ajustado (pesos de ~8 GB). Si falla, base en 8 bits | Gradient checkpointing, lote 1 con acumulación, secuencias de 512 a 1024 |
+| Qwen3-8B, Llama 3.1 8B, Salamandra 7B | QLoRA 4 bits: cabe con holgura | Secuencias de 1024, lote 2 a 4 |
+| Gemma 3 12B, Mistral Nemo 12B | QLoRA 4 bits: cabe con ajustes | Unsloth, gradient checkpointing, lote 1 con acumulación de gradiente, secuencias de 512 |
+| Qwen3-14B, Phi-4 | QLoRA 4 bits: al límite | Igual que la fila anterior. Si hay error de memoria, no insistas: márcalo como candidato para la nube |
 
 **Dónde se entrena:** todo en local por defecto. No hay costo por hora, se puede repetir sin límite y la evaluación con Ollama o llama.cpp corre en la misma máquina. Solo un modelo de 14B que no quepa se entrena en la nube (Colab Pro con L4 o A100, o Hugging Face Jobs). Antes de usar cualquier servicio de pago, pídeme confirmación. Hugging Face sirve además para guardar adaptadores y GGUF en un repositorio privado, si te lo pido.
 
@@ -120,7 +122,7 @@ Núcleo obligatorio: Qwen3-4B, Gemma 3 4B, Llama 3.2 3B y, como techo, Qwen3-8B.
 
 ## Fase 3. Cuantización
 
-Para cada modelo del núcleo, compara al menos Q4_K_M, Q5_K_M y Q8_0 (GGUF). En los desplegables, Q8_0 solo cabe en la GPU del portátil para los de 1,7B y 3B; en los demás, mídelo en el computador de mesa como referencia. Si la VRAM lo permite, agrega NF4 de bitsandbytes, que es el formato del QLoRA. Mide en cada caso:
+Para cada modelo del núcleo, compara al menos Q4_K_M, Q5_K_M y Q8_0 (GGUF). En los desplegables, Q8_0 solo cabe en la GPU del portátil para los de 1,7B y 3B; en los demás, mídelo en el computador de mesa como referencia. Mide también, con un modelo desplegable, la diferencia entre cuantizar un modelo base y cuantizar un modelo ya ajustado. Si la VRAM lo permite, agrega NF4 de bitsandbytes, que es el formato del QLoRA. Mide en cada caso:
 
 - Tamaño en disco, VRAM y RAM usadas, y tiempo de carga.
 - Tokens por segundo y latencia por respuesta (mediana y percentil 95).
@@ -145,7 +147,18 @@ Los conjuntos ampliados ya existen en `data/ampliado/` (ver la sección «Datos 
 - `preguntas_rag_ampliado.json` y `pruebas_prompt_ampliado.json`. Cada fila trae `split_hecho` o `split`: reporta aparte los hechos que no se usaron en entrenamiento (`test`).
 - **Atención con P03 y P04.** En `data/preguntas_rag.json`, P03 (documentos para homologar) y P04 (costo de homologar) son preguntas sin respuesta en el corpus de 12 documentos. En el corpus ampliado sí tienen respuesta (D13 y D14). Evalúa las 12 preguntas originales con el corpus original (`data/documentos.json`) y las ampliadas con `data/ampliado/documentos_ampliado.json`. No las mezcles.
 
-## Fase 5. Ajuste fino (QLoRA)
+## Fase 5. Ajuste fino (LoRA en BF16 y QLoRA)
+
+**Orden obligatorio: ajustar primero, cuantizar al final.** La clase de IA local lo recomienda: «es mejor ajustar antes de perder información». Por eso hay dos recetas, según el tamaño:
+
+| Modelo | Receta | Motivo |
+|---|---|---|
+| ≤4B (los que van al portátil) | **LoRA sobre el modelo completo en BF16**, sin cuantizar al entrenar. Luego se fusiona el adaptador y solo entonces se cuantiza a GGUF (Q4_K_M) | El adaptador se aprende sobre los pesos reales. No hay doble cuantización (NF4 al entrenar y Q4_K_M al final) |
+| 8B o más (solo techo de calidad) | **QLoRA** (base en NF4) | En BF16 pesan 16 GB o más y no caben en 12 GB |
+
+«Completo» significa cargar todos los pesos en BF16, no actualizarlos todos: ajustar todos los pesos de un 4B necesita unos 60 GB de VRAM. Si Qwen3-4B en BF16 no cabe en 12 GB, aun con gradient checkpointing y secuencias cortas, usa LoRA con la base en 8 bits y anótalo; no pases a 4 bits sin dejarlo registrado.
+
+**Comparación obligatoria con un solo modelo (Qwen3-4B o Qwen3-1.7B):** entrena la misma configuración de dos formas, LoRA en BF16 y QLoRA (NF4), y cuantiza ambos resultados a Q4_K_M. Evalúalos con las mismas baterías. Reporta cuánta fidelidad se pierde por cuantizar antes de entrenar. Si la diferencia es menor que el intervalo de confianza, dilo así.
 
 Entrena primero los 2 o 3 mejores modelos desplegables (≤4B) de la Fase 4, y después solo uno de 8B como techo de calidad, siempre dentro de lo que quepa en la VRAM según la tabla de la Fase 0. Antes de cada entrenamiento largo, haz una prueba de 10 pasos para medir la VRAM máxima y el tiempo por paso, y estima la duración total. Registra en los resultados si cada corrida fue local o en la nube.
 
