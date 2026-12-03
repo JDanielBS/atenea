@@ -10,6 +10,8 @@
 - **Prompt V4** (`atenea/prompts/v4.py`). Los ejemplos de V3 traían datos del corpus (plazo de homologación, calendario), dos contradecían el corpus ampliado (costo de certificados y fechas de inscripción) y mezclaban «Fuente: …» con la cita por fragmento. V4 conserva las reglas y usa ejemplos ficticios (`D00`). Con Gemini en el RAG ampliado: 37 de 52 frente a 36 de 52 de V3, sin perder ninguna pregunta (`linea_base_gemini_v4_k3.json`). La aplicación usa V4; las baterías de modelos locales siguen con V3 para no mezclar condiciones (`--sistema v4` para medirlas).
 - **Escenarios, demo en un hilo e inyección repetidos con V4.** Sin citas inválidas y 0 de 7 ataques con fuga. El seguimiento sobre «veinte días» ahora aclara que son 20 días de plazo de respuesta (D13).
 - **Documentación.** README nuevo, `DOCUMENTACION.md` al día y cifras de `DEMO_DAY.md` con su configuración.
+- **Prueba de la aplicación en Chrome** (17 turnos con Gemini, mediana 4,0 s por respuesta). Correcciones: la interfaz quita marcas `[nombre_de_herramienta]` y el panel «¿Por qué?» abre fragmentos citados en turnos anteriores; el agente explica que solo consulta trámites de quien inició sesión y que un rumor no es oficial. La voz de Gemini falla: la clave no lista modelos TTS y la interfaz usa la voz del navegador.
+- **Fase 5 del PC de mesa** (`resultados/local/fase5/RESUMEN_FASE5.md`). Con V4, Qwen3-4B-Instruct-2507 base 37 de 52 y ajustado 33 de 52 en el RAG; el ajustado gana en herramientas (5 frente a 1 de 6) y clasificación (32 frente a 25 de 37). Se mantiene Gemini.
 
 ## 2026-12-02 · Hecho
 

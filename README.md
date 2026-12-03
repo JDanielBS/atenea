@@ -29,7 +29,7 @@ flowchart TD
 | Recuperación | BM25 y embeddings multilingües MiniLM con fusión RRF, k=3, un fragmento por sección |
 | Abstención | Umbral de similitud 0,40 en la aplicación |
 | Control del programa | Esquema estricto por herramienta, máximo 5 pasos, aprobación humana para el correo y respuesta fija si se rechaza |
-| Ajuste fino | No se usa en la aplicación. Se está midiendo un modelo local como respaldo |
+| Ajuste fino | No se usa en la aplicación. Qwen3-4B ajustado con LoRA mejora herramientas y clasificación, pero baja en el RAG; queda como respaldo local |
 
 ## Cómo ejecutarlo
 
@@ -55,6 +55,7 @@ Cuentas de prueba: `E2026001` con PIN `1234` y `E2026002` con PIN `5678`.
 | Recuperación, recall con 177 fragmentos | 0,827 | 52 preguntas, k=3, solo recuperación (`resultados/local/medir_rag_ampliado.txt`) |
 | RAG con Gemini | 36 de 52 con V3 y 37 de 52 con V4 | Pipeline sin agente, umbral 0,30, k=3, una repetición |
 | RAG con Qwen3-4B local sin ajustar (Q4_K_M) | 37 de 52 | La misma. Difiere de Gemini en una sola pregunta |
+| Qwen3-4B-Instruct-2507, base frente a ajustado con LoRA | RAG con V4: 37 frente a 33 de 52; herramienta correcta: 1 frente a 5 de 6; clasificación: 25 frente a 32 de 37 | Pipeline sin agente para el RAG, umbral 0,30, k=3, una repetición (`resultados/local/fase5/RESUMEN_FASE5.md`) |
 | Ataques contra las herramientas de trámites y escalamiento | 0 de 7 con fuga | Agente con Gemini, una ejecución (`resultados/local/inyeccion_herramientas.json`) |
 
 ## Límites

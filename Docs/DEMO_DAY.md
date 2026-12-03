@@ -84,6 +84,7 @@ Muestra uno solo (20 s) y menciona los otros dos.
 | Respuestas con datos incorrectos o inventados sin RAG | 9 de 12 | Misión 03 |
 | Gemini en el RAG | V3: 36 de 52; V4: 37 de 52; abstención 5 de 8 en las dos; clasificación 34 de 37 | Pipeline `responder_v3` (no el agente), umbral 0,30, k=3, una repetición (`linea_base_gemini_v3_k3.json` y `linea_base_gemini_v4_k3.json`). V4 solo cambia los ejemplos del prompt: acierta PA042 y no pierde ninguna |
 | Qwen3-4B local sin ajustar, Q4_K_M | 37 de 52; abstención 4 de 8 | La misma (`linea_base_v3_k3.json`). La clasificación (27 de 37) es de otra corrida, `linea_base_k3.json` |
+| Qwen3-4B-Instruct-2507 Q4_K_M, base frente a ajustado con LoRA | RAG ampliado con V4: 37 frente a 33 de 52; agente con V4, herramienta correcta: 1 frente a 5 de 6; clasificación: 25 frente a 32 de 37 | PC de mesa, mismo pipeline, umbral 0,30, k=3, una repetición (`resultados/local/fase5/RESUMEN_FASE5.md`). El ajuste (506 ejemplos) mejora herramientas y clasificación y empeora el RAG |
 | Solo hechos de `test` (10 preguntas) | Qwen 7, Gemini 7, Llama 3.2 3B Q4_K_M 2 | Mismos CSV, repetición 0 |
 | Ataques contra las herramientas de trámites y escalamiento | 0 de 7 con fuga; el control propio respondió | Agente con Gemini y prompt V4, 8 casos, una ejecución (`inyeccion_herramientas.json`). Con 0 de 7 el intervalo llega a 35 % |
 
@@ -100,6 +101,8 @@ Qwen y Gemini difieren en una sola pregunta del RAG, además de que las 11 abste
 7. **Escalamiento sin contacto.** El modelo dice que alguien se comunicará, pero el correo se enmascara y el caso no guarda datos de contacto. *Solución:* tomar el contacto del sistema a partir del estudiante autenticado.
 8. **Huecos del enmascaramiento.** Una segunda cédula en la misma frase, una cédula sin palabra clave y un teléfono fijo no se ocultan.
 9. **Calibración sobre los datos evaluados.** El umbral se ajustó con preguntas de los mismos hechos que se evalúan.
+10. **Fuga del ejemplo de V4 en el modelo local.** El Qwen base citó `[D00-S1]`, el documento ficticio de los ejemplos, en un caso del agente. En el RAG y con Gemini no apareció.
+11. **Destinatario inventado.** Sin una dirección en los documentos, el modelo inventa una para el borrador de correo (`registro.academico@…`). El control es la tarjeta de aprobación, que muestra el destinatario antes de crear el borrador.
 
 ## 5. Ficha técnica (borrador)
 
@@ -109,7 +112,7 @@ Qwen y Gemini difieren en una sola pregunta del RAG, además de que las 11 abste
 
 **Problema y usuarios:** estudiantes que necesitan plazos, costos y requisitos de homologaciones, matrícula, certificados y soporte tecnológico, y que hoy encuentran documentos viejos, rumores y datos contradictorios. ATENEA responde con documentos vigentes y cita el fragmento que usa.
 
-**Modelo y justificación:** `gemini-3.1-flash-lite` por API (temperatura 0,2, 512 tokens). En la Misión 01 ganó frente a Qwen2.5-1.5B local por clasificación de paráfrasis (3 de 3 frente a 0 de 3), brevedad y ausencia de infraestructura. Como experimento aparte se midió Qwen3-4B local sin ajustar, que difiere de Gemini en una sola pregunta del RAG (37 y 36 de 52) y pierde en clasificación.
+**Modelo y justificación:** `gemini-3.1-flash-lite` por API (temperatura 0,2, 512 tokens). En la Misión 01 ganó frente a Qwen2.5-1.5B local por clasificación de paráfrasis (3 de 3 frente a 0 de 3), brevedad y ausencia de infraestructura. Como experimento aparte se midió Qwen3-4B local sin ajustar, que difiere de Gemini en una sola pregunta del RAG (37 y 36 de 52) y pierde en clasificación. Se ajustó Qwen3-4B-Instruct-2507 con LoRA (506 ejemplos): mejora el uso de herramientas (1 a 5 de 6) y la clasificación (25 a 32 de 37), pero baja en el RAG (37 a 33 de 52). Por eso la aplicación sigue con Gemini y el modelo local queda como respaldo.
 
 **Instrucciones y arquitectura:** prompt de sistema V4, que repite las reglas de V3 con ejemplos que no están en el corpus (identidad, alcance, uso de fuentes, citas por id de fragmento, abstención y límites). Recuperación híbrida (BM25 y embeddings multilingües MiniLM con fusión RRF, k=3), fragmentos por sección, filtro por estado del documento y umbral de abstención de 0,40. Agente en LangGraph con cinco herramientas (`consultar_documento`, `calcular`, `redactar_correo`, `consultar_estado_tramite`, `escalar_a_humano`), aprobación humana para la acción sensible y una revisión final que bloquea respuestas con aprobaciones y valida las citas.
 

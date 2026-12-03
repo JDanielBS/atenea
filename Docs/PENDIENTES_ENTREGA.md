@@ -15,7 +15,7 @@
 
 ## Lista de pendientes
 
-- [ ] **Terminar `RUTA.md`** (tareas 1 a 7; la 8 solo si llega a tiempo el PC de mesa).
+- [x] **Terminar `RUTA.md`** (tareas 1 a 8).
 - [ ] **Justificar el modelo en una frase.** Gemini por API, con la evidencia de la Misión 01. El ajuste fino local queda como trabajo en curso, y el reto acepta explicar por qué no se usó.
 - [ ] **Ajustar el guion de 150 s** de `DEMO_DAY.md` con las respuestas de la traza nueva.
 - [ ] **Ensayar con cronómetro.** Cada escenario con herramientas tarda de 10 a 30 s, y la pregunta de matrícula hace tres llamadas. Para que quepan en 65 s, lleva las consultas ya escritas o recorta la espera en la edición.

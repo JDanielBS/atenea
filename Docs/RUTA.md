@@ -149,6 +149,8 @@ Si un caso falla, **no lo corrijas sin preguntar**. Documéntalo en `CAMBIOS.md`
 
 ## 8. Resultados del PC de mesa
 
+**Hecha.** Selección de modelo en `resultados/local/RONDA_1H.md`; ajuste fino y comparación con V3 y V4 en `resultados/local/fase5/RESUMEN_FASE5.md`. Cifras pasadas a `DEMO_DAY.md` y al README.
+
 Cuando el usuario diga que el PC de mesa terminó:
 1. Corre `git fetch` y `git log --stat HEAD..origin/main`. Muestra el resultado y pregunta antes de hacer `git pull`.
 2. Con los CSV `*_rag_v3_k3_ampliado.csv` de cada modelo (repetición 0) y `data/ampliado/preguntas_rag_ampliado.json`, calcula por modelo:
