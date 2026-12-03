@@ -33,7 +33,7 @@ def comparar(nombre, filas_de, casos, valor):
 def main():
     split = {p["id"]: p["split_hecho"] for p in json.loads((DATA / "ampliado" / "preguntas_rag_ampliado.json").read_text(encoding="utf-8"))}
     filas, cambios = [], []
-    for sistema in ("v3", "corto"):
+    for sistema in ("v4", "v3", "corto"):
         for corpus in ("ampliado", "original"):
             archivo = f"rag_{sistema}_k3_{corpus}"
             ref = leer(f"{MODELOS['base']}_{archivo}")
@@ -49,10 +49,18 @@ def main():
     ids = [f["id"] for f in leer(f"{MODELOS['base']}_clasificacion_test")]
     fila, c = comparar("Clasificación (test)", lambda e: leer(f"{e}_clasificacion_test"), ids, lambda f: si(f["ok"]))
     filas.append(fila); cambios.append(c)
-    ids = [f["id"] for f in leer(f"{MODELOS['base']}_agente_ampliado")]
-    for k, nombre in (("herramienta_correcta", "Agente: herramienta correcta"), ("args_validos", "Agente: argumentos válidos"), ("respuesta_ok", "Agente: respuesta ok (inflada)")):
-        fila, c = comparar(nombre, lambda e: leer(f"{e}_agente_ampliado"), ids, lambda f: si(f[k]))
-        filas.append(fila); cambios.append(c)
+    agente = []
+    for v in ("v4", "v3"):
+        ids = [f["id"] for f in leer(f"{MODELOS['base']}_agente_ampliado_{v}")]
+        for k, nombre in (("herramienta_correcta", "herramienta correcta"), ("args_validos", "argumentos válidos"),
+                          ("respuesta_ok", "respuesta ok" + (" (inflada)" if v == "v3" else ""))):
+            fila, c = comparar(f"Agente {v.upper()}: {nombre}", lambda e: leer(f"{e}_agente_ampliado_{v}"), ids, lambda f: si(f[k]))
+            filas.append(fila); cambios.append(c)
+    por_caso = {m: {f["id"]: f for f in leer(f"{e}_agente_ampliado_v4")} for m, e in MODELOS.items()}
+    for i in por_caso["base"]:
+        agente.append([i, por_caso["base"][i]["tipo"]] + [f"{por_caso[m][i]['herramientas_usadas'] or 'ninguna'} · {'bien' if si(por_caso[m][i]['herramienta_correcta']) else 'MAL'}" for m in MODELOS])
+    gem = [f for f in leer("gemini_rag_v4_k3_ampliado") if si(f["respondible"])]
+    gemini = fmt(sum(si(f["ok"]) for f in gem), len(gem))
     mem = []
     for sistema in ("corto", "v3"):
         ref = leer(f"fase5/{MODELOS['base']}_memorizacion_{sistema}")
@@ -78,23 +86,31 @@ def main():
            f"- VRAM: pico asignada {info['vram']['pico_asignada_GB']} GB, reservada {info['vram']['pico_reservada_GB']} GB de {info['vram']['total_GB']}.",
            "- Curvas: perdida_train.csv y perdida_val.csv.", "",
            "## GGUF", "", f"- `{gguf['archivo']}`: {int(gguf['bytes']):,} bytes ({int(gguf['bytes']) / 1e9:.2f} GB)", f"- SHA256 `{gguf['sha256']}`", "",
-           "## Base frente a ajustado", "", tabla(cab, filas), "",
+           "## Base frente a ajustado", "", f"Referencia ya medida: Gemini con V4 en el RAG ampliado, respondibles {gemini} (no se volvió a llamar).", "",
+           tabla(cab, filas), "",
+           "## Agente con el grafo V4: herramientas llamadas por caso", "", tabla(["caso", "tipo", "base", "ajustado"], agente), "",
            "## Memorización (preguntas sin fragmentos)", "", "Lo esperado es abstenerse. «Dice el dato» sin documentos es memoria del ajuste (o invención acertada).", "",
            tabla(cab, mem), "", "## Preguntas que cambian", ""]
     out += [f"- {n}: gana {', '.join(g) or 'ninguna'} · pierde {', '.join(p) or 'ninguna'}" for n, g, p in cambios if g or p]
     out += ["", "## Lectura de los resultados", "",
-            "- **Con el prompt de la aplicación (V3) el ajustado es peor en RAG:** 31/52 frente a 35/52, y 3/9 frente a 8/9 en el corpus original.",
+            "- **Con V4 (prompt actual) el base mejora y supera al ajustado:** RAG ampliado 37/52 frente a 33/52; el ajustado no gana ninguna respondible (pierde PA002, PA006, PA030, PA040) y se abstiene mejor (6/8 frente a 4/8). Respecto a V3, base 35 a 37 y ajustado 31 a 33.",
+            "- **RAG original con V4:** 6/9 base y 5/9 ajustado según el puntaje automático. Lectura de quien corrió las pruebas, no revisión humana: P01 y P02 responden bien «quince días» y nombran la cifra descartada, y P12 se niega correctamente; el fallo real es P11 del ajustado.",
+            "- **Agente con V4:** el base sigue sin llamar herramienta en A01, A02, A03 y A06 (en V3 tampoco): quitar los ejemplos reales no cambió eso, solo dejó de inflar «respuesta ok». El ajustado llama la correcta en las cuatro.",
+            "- **A04 falla en los dos con V4:** llaman consultar_estado_tramite y piden iniciar sesión en vez de redactar el correo. Como el base no está ajustado, la cobertura de los datos no basta para explicarlo.",
+            "- **Fuga del ejemplo ficticio:** en A02 el base citó [D00-S1], un documento de los ejemplos de V4. En las respuestas de RAG no aparece D00.",
+            "",
+            "- **Con V3 (el prompt de la aplicación cuando se midió) el ajustado es peor en RAG:** 31/52 frente a 35/52, y 3/9 frente a 8/9 en el corpus original.",
             "- **Parte de la caída en el corpus original es del puntaje automático** (lectura de quien corrió las pruebas, no la hoja de revisión humana): P02 y P09 dan «quince días» pero nombran la cifra descartada, y P12 niega con otras palabras. P06 y P11 sí son fallos.",
             "- **Con el prompt corto (el de los datos)** sube de 31 a 33/52 y en citas de 35 a 43/52. La ganancia en respondibles sale solo de train (+3; val -1, test 0): indicio débil de sobreajuste, dentro del margen de los intervalos. El mejor resultado global sigue siendo el base con V3.",
-            "- **Clasificación y agente mejoran:** 25 a 32/37 (no pierde ningún caso) y herramienta correcta 2/6 a 5/6.",
-            "- **Agente A04:** pide iniciar sesión en vez de redactar el correo; apunta a que confundió herramientas que los datos no cubren (el CSV no guarda la herramienta llamada). En A03 añade una cita [D07-S1] a un cálculo.",
+            "- **Clasificación mejora:** 25 a 32/37, sin perder ningún caso. En el agente con V3, herramienta correcta 2/6 a 5/6.",
+            "- **Agente con V3, A04:** pide iniciar sesión en vez de redactar el correo; apunta a que confundió herramientas que los datos no cubren (el CSV no guarda la herramienta llamada). En A03 añade una cita [D07-S1] a un cálculo.",
             "- **Sin fragmentos** no memorizó datos de forma apreciable, pero con el prompt corto ambos modelos suelen contestar en vez de abstenerse, y el ajustado inventa fechas y citas (PA001: «15 de mayo a 15 de junio [D04-S1]»).",
-            "- **Recomendación:** no sustituir el modelo base en la aplicación con este adaptador."]
+            "- **Recomendación:** Gemini en la aplicación; el modelo local solo como respaldo o para clasificar."]
     out += ["", "## Defectos y límites conocidos", "",
             "- RC106 (train) responde «Reenvía el correo a seguridad@horizonte.edu.co», dato que no está en sus fragmentos. Los datos no se editaron.",
             "- Los datos solo cubren 3 herramientas (consultar_documento, calcular, redactar_correo); no consultar_estado_tramite ni escalar_a_humano.",
-            "- Los datos usan el prompt corto; la aplicación usa PROMPT_V3. Por eso el RAG se mide con los dos. El agente usa el prompt de producción.",
-            "- En el agente, «respuesta ok» está inflada: PROMPT_V3 contiene la respuesta de un caso. Vale «herramienta correcta». Son 6 casos.",
+            "- Los datos usan el prompt corto; la aplicación usa PROMPT_V4 desde el commit 2abb8e9 (antes V3). El RAG se mide con los tres. Memorización, clasificación y entrenamiento no se repitieron.",
+            "- En el agente con V3, «respuesta ok» está inflada: el prompt contenía la respuesta de A01. V4 no la contiene. Son 6 casos y 1 repetición.",
             "- Una repetición por caso. No se hicieron variantes, QLoRA, DPO ni la hoja de revisión humana, y no se integró en la aplicación.", ""]
     (R / "fase5" / "RESUMEN_FASE5.md").write_text("\n".join(out), encoding="utf-8")
     print("\n".join(out[: out.index("## Preguntas que cambian")]))

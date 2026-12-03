@@ -1,0 +1,8 @@
+######## V4 2026-12-03 01:46:08
+qwen-3-4b-2507-lora-q4_k_m rag 01:49:01
+qwen-3-4b-2507-base-q4_k_m rag 01:49:04
+qwen-3-4b-2507-lora-q4_k_m rag_original 01:49:43
+qwen-3-4b-2507-base-q4_k_m rag_original 01:49:44
+qwen-3-4b-2507-base-q4_k_m agente 01:50:03
+qwen-3-4b-2507-lora-q4_k_m agente 01:50:03
+######## V4 TERMINADA 2026-12-03 01:50:03

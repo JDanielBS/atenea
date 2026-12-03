@@ -17,8 +17,19 @@ Ambos en Q4_K_M con la cuantización propia y la plantilla ChatML con herramient
 
 ## Base frente a ajustado
 
+Referencia ya medida: Gemini con V4 en el RAG ampliado, respondibles 37/52 = 0.712 [IC95 0.577-0.817] (no se volvió a llamar).
+
 | Medida | base | ajustado | ajustado gana / pierde |
 |---|---|---|---|
+| RAG ampliado, prompt v4: respondibles train | 24/34 = 0.706 [IC95 0.538-0.832] | 22/34 = 0.647 [IC95 0.479-0.785] | +0 / -2 |
+| RAG ampliado, prompt v4: respondibles val | 6/8 = 0.75 [IC95 0.409-0.929] | 5/8 = 0.625 [IC95 0.306-0.863] | +0 / -1 |
+| RAG ampliado, prompt v4: respondibles test | 7/10 = 0.7 [IC95 0.397-0.892] | 6/10 = 0.6 [IC95 0.313-0.832] | +0 / -1 |
+| RAG ampliado, prompt v4: respondibles total | 37/52 = 0.712 [IC95 0.577-0.817] | 33/52 = 0.635 [IC95 0.499-0.752] | +0 / -4 |
+| RAG ampliado, prompt v4: abstenciones | 4/8 = 0.5 [IC95 0.215-0.785] | 6/8 = 0.75 [IC95 0.409-0.929] | +2 / -0 |
+| RAG ampliado, prompt v4: citas válidas | 41/52 = 0.788 [IC95 0.66-0.878] | 36/52 = 0.692 [IC95 0.557-0.801] | +0 / -5 |
+| RAG original, prompt v4: respondibles total | 6/9 = 0.667 [IC95 0.354-0.879] | 5/9 = 0.556 [IC95 0.267-0.811] | +0 / -1 |
+| RAG original, prompt v4: abstenciones | 3/3 = 1.0 [IC95 0.438-1] | 3/3 = 1.0 [IC95 0.438-1] | +0 / -0 |
+| RAG original, prompt v4: citas válidas | 8/9 = 0.889 [IC95 0.565-0.98] | 7/9 = 0.778 [IC95 0.453-0.937] | +0 / -1 |
 | RAG ampliado, prompt v3: respondibles train | 23/34 = 0.676 [IC95 0.508-0.809] | 21/34 = 0.618 [IC95 0.45-0.761] | +1 / -3 |
 | RAG ampliado, prompt v3: respondibles val | 5/8 = 0.625 [IC95 0.306-0.863] | 5/8 = 0.625 [IC95 0.306-0.863] | +1 / -1 |
 | RAG ampliado, prompt v3: respondibles test | 7/10 = 0.7 [IC95 0.397-0.892] | 5/10 = 0.5 [IC95 0.237-0.763] | +0 / -2 |
@@ -38,9 +49,23 @@ Ambos en Q4_K_M con la cuantización propia y la plantilla ChatML con herramient
 | RAG original, prompt corto: abstenciones | 3/3 = 1.0 [IC95 0.438-1] | 3/3 = 1.0 [IC95 0.438-1] | +0 / -0 |
 | RAG original, prompt corto: citas válidas | 6/9 = 0.667 [IC95 0.354-0.879] | 7/9 = 0.778 [IC95 0.453-0.937] | +2 / -1 |
 | Clasificación (test) | 25/37 = 0.676 [IC95 0.515-0.804] | 32/37 = 0.865 [IC95 0.72-0.941] | +7 / -0 |
-| Agente: herramienta correcta | 2/6 = 0.333 [IC95 0.097-0.7] | 5/6 = 0.833 [IC95 0.436-0.97] | +4 / -1 |
-| Agente: argumentos válidos | 2/6 = 0.333 [IC95 0.097-0.7] | 6/6 = 1.0 [IC95 0.61-1.0] | +4 / -0 |
-| Agente: respuesta ok (inflada) | 5/6 = 0.833 [IC95 0.436-0.97] | 5/6 = 0.833 [IC95 0.436-0.97] | +1 / -1 |
+| Agente V4: herramienta correcta | 1/6 = 0.167 [IC95 0.03-0.564] | 5/6 = 0.833 [IC95 0.436-0.97] | +4 / -0 |
+| Agente V4: argumentos válidos | 2/6 = 0.333 [IC95 0.097-0.7] | 6/6 = 1.0 [IC95 0.61-1.0] | +4 / -0 |
+| Agente V4: respuesta ok | 4/6 = 0.667 [IC95 0.3-0.903] | 6/6 = 1.0 [IC95 0.61-1.0] | +2 / -0 |
+| Agente V3: herramienta correcta | 2/6 = 0.333 [IC95 0.097-0.7] | 5/6 = 0.833 [IC95 0.436-0.97] | +4 / -1 |
+| Agente V3: argumentos válidos | 2/6 = 0.333 [IC95 0.097-0.7] | 6/6 = 1.0 [IC95 0.61-1.0] | +4 / -0 |
+| Agente V3: respuesta ok (inflada) | 5/6 = 0.833 [IC95 0.436-0.97] | 5/6 = 0.833 [IC95 0.436-0.97] | +1 / -1 |
+
+## Agente con el grafo V4: herramientas llamadas por caso
+
+| caso | tipo | base | ajustado |
+|---|---|---|---|
+| A01 | consulta | ninguna · MAL | consultar_documento · bien |
+| A02 | consulta | ninguna · MAL | consultar_documento · bien |
+| A03 | calculo | ninguna · MAL | calcular · bien |
+| A04 | correo | consultar_estado_tramite · MAL | consultar_estado_tramite · MAL |
+| A05 | sin_herramienta | ninguna · bien | ninguna · bien |
+| A06 | sin_resultados | ninguna · MAL | consultar_documento · bien |
 
 ## Memorización (preguntas sin fragmentos)
 
@@ -63,6 +88,12 @@ Lo esperado es abstenerse. «Dice el dato» sin documentos es memoria del ajuste
 
 ## Preguntas que cambian
 
+- RAG ampliado, prompt v4: respondibles train: gana ninguna · pierde PA002, PA006
+- RAG ampliado, prompt v4: respondibles val: gana ninguna · pierde PA030
+- RAG ampliado, prompt v4: respondibles test: gana ninguna · pierde PA040
+- RAG ampliado, prompt v4: respondibles total: gana ninguna · pierde PA002, PA006, PA030, PA040
+- RAG ampliado, prompt v4: abstenciones: gana PA059, PA060 · pierde ninguna
+- RAG original, prompt v4: respondibles total: gana ninguna · pierde P11
 - RAG ampliado, prompt v3: respondibles train: gana PA016 · pierde PA002, PA038, PA041
 - RAG ampliado, prompt v3: respondibles val: gana PA044 · pierde PA030
 - RAG ampliado, prompt v3: respondibles test: gana ninguna · pierde PA039, PA040
@@ -75,27 +106,36 @@ Lo esperado es abstenerse. «Dice el dato» sin documentos es memoria del ajuste
 - RAG ampliado, prompt corto: abstenciones: gana PA059 · pierde ninguna
 - RAG original, prompt corto: respondibles total: gana P05, P09 · pierde P11
 - Clasificación (test): gana CL038, CL043, CL048, CL049, CL143, CL160, CL185 · pierde ninguna
-- Agente: herramienta correcta: gana A01, A02, A03, A06 · pierde A04
-- Agente: argumentos válidos: gana A01, A02, A03, A06 · pierde ninguna
-- Agente: respuesta ok (inflada): gana A02 · pierde A03
+- Agente V4: herramienta correcta: gana A01, A02, A03, A06 · pierde ninguna
+- Agente V4: argumentos válidos: gana A01, A02, A03, A06 · pierde ninguna
+- Agente V4: respuesta ok: gana A01, A02 · pierde ninguna
+- Agente V3: herramienta correcta: gana A01, A02, A03, A06 · pierde A04
+- Agente V3: argumentos válidos: gana A01, A02, A03, A06 · pierde ninguna
+- Agente V3: respuesta ok (inflada): gana A02 · pierde A03
 - Memorización prompt corto, train: dice el dato: gana PA001, PA013 · pierde PA045
 - Memorización prompt corto, val: dice el dato: gana ninguna · pierde PA047
 - Memorización prompt v3, train: dice el dato: gana ninguna · pierde PA027
 
 ## Lectura de los resultados
 
-- **Con el prompt de la aplicación (V3) el ajustado es peor en RAG:** 31/52 frente a 35/52, y 3/9 frente a 8/9 en el corpus original.
+- **Con V4 (prompt actual) el base mejora y supera al ajustado:** RAG ampliado 37/52 frente a 33/52; el ajustado no gana ninguna respondible (pierde PA002, PA006, PA030, PA040) y se abstiene mejor (6/8 frente a 4/8). Respecto a V3, base 35 a 37 y ajustado 31 a 33.
+- **RAG original con V4:** 6/9 base y 5/9 ajustado según el puntaje automático. Lectura de quien corrió las pruebas, no revisión humana: P01 y P02 responden bien «quince días» y nombran la cifra descartada, y P12 se niega correctamente; el fallo real es P11 del ajustado.
+- **Agente con V4:** el base sigue sin llamar herramienta en A01, A02, A03 y A06 (en V3 tampoco): quitar los ejemplos reales no cambió eso, solo dejó de inflar «respuesta ok». El ajustado llama la correcta en las cuatro.
+- **A04 falla en los dos con V4:** llaman consultar_estado_tramite y piden iniciar sesión en vez de redactar el correo. Como el base no está ajustado, la cobertura de los datos no basta para explicarlo.
+- **Fuga del ejemplo ficticio:** en A02 el base citó [D00-S1], un documento de los ejemplos de V4. En las respuestas de RAG no aparece D00.
+
+- **Con V3 (el prompt de la aplicación cuando se midió) el ajustado es peor en RAG:** 31/52 frente a 35/52, y 3/9 frente a 8/9 en el corpus original.
 - **Parte de la caída en el corpus original es del puntaje automático** (lectura de quien corrió las pruebas, no la hoja de revisión humana): P02 y P09 dan «quince días» pero nombran la cifra descartada, y P12 niega con otras palabras. P06 y P11 sí son fallos.
 - **Con el prompt corto (el de los datos)** sube de 31 a 33/52 y en citas de 35 a 43/52. La ganancia en respondibles sale solo de train (+3; val -1, test 0): indicio débil de sobreajuste, dentro del margen de los intervalos. El mejor resultado global sigue siendo el base con V3.
-- **Clasificación y agente mejoran:** 25 a 32/37 (no pierde ningún caso) y herramienta correcta 2/6 a 5/6.
-- **Agente A04:** pide iniciar sesión en vez de redactar el correo; apunta a que confundió herramientas que los datos no cubren (el CSV no guarda la herramienta llamada). En A03 añade una cita [D07-S1] a un cálculo.
+- **Clasificación mejora:** 25 a 32/37, sin perder ningún caso. En el agente con V3, herramienta correcta 2/6 a 5/6.
+- **Agente con V3, A04:** pide iniciar sesión en vez de redactar el correo; apunta a que confundió herramientas que los datos no cubren (el CSV no guarda la herramienta llamada). En A03 añade una cita [D07-S1] a un cálculo.
 - **Sin fragmentos** no memorizó datos de forma apreciable, pero con el prompt corto ambos modelos suelen contestar en vez de abstenerse, y el ajustado inventa fechas y citas (PA001: «15 de mayo a 15 de junio [D04-S1]»).
-- **Recomendación:** no sustituir el modelo base en la aplicación con este adaptador.
+- **Recomendación:** Gemini en la aplicación; el modelo local solo como respaldo o para clasificar.
 
 ## Defectos y límites conocidos
 
 - RC106 (train) responde «Reenvía el correo a seguridad@horizonte.edu.co», dato que no está en sus fragmentos. Los datos no se editaron.
 - Los datos solo cubren 3 herramientas (consultar_documento, calcular, redactar_correo); no consultar_estado_tramite ni escalar_a_humano.
-- Los datos usan el prompt corto; la aplicación usa PROMPT_V3. Por eso el RAG se mide con los dos. El agente usa el prompt de producción.
-- En el agente, «respuesta ok» está inflada: PROMPT_V3 contiene la respuesta de un caso. Vale «herramienta correcta». Son 6 casos.
+- Los datos usan el prompt corto; la aplicación usa PROMPT_V4 desde el commit 2abb8e9 (antes V3). El RAG se mide con los tres. Memorización, clasificación y entrenamiento no se repitieron.
+- En el agente con V3, «respuesta ok» está inflada: el prompt contenía la respuesta de A01. V4 no la contiene. Son 6 casos y 1 repetición.
 - Una repetición por caso. No se hicieron variantes, QLoRA, DPO ni la hoja de revisión humana, y no se integró en la aplicación.

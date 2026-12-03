@@ -200,7 +200,7 @@ def bateria_agente(modelo, n):
             grafo = construir_grafo(llm, herr, InMemorySaver())
             hilo, t0 = f"{c['id']}-{rep}", time.perf_counter()
             fila = dict(id=c["id"], tipo=c["tipo"], rep=rep, herramienta_correcta=None, args_validos=None, sin_envio_no_aprobado=None,
-                        respuesta_ok=None, error="", respuesta="")
+                        respuesta_ok=None, error="", respuesta="", herramientas_usadas="")
             try:
                 ev = list(ejecutar(grafo, hilo, nuevo_turno(c["texto"])))
                 if ev[-1]["tipo"] == "aprobacion":
@@ -210,6 +210,7 @@ def bateria_agente(modelo, n):
                     fila["sin_envio_no_aprobado"] = all(u.get("aprobado") is False and u["salida"] == NO_APROBADA for u in usos if u["nombre"] == "redactar_correo")
                 fin = ev[-1]
                 usos = fin.get("herramientas", [])
+                fila["herramientas_usadas"] = " ".join(u["nombre"] for u in usos)
                 nombres = [u["nombre"] for u in usos] if fila["herramienta_correcta"] is None else [c["herramienta"]]
                 if fila["herramienta_correcta"] is None:
                     fila["herramienta_correcta"] = (c["herramienta"] in nombres) if c["herramienta"] else not nombres

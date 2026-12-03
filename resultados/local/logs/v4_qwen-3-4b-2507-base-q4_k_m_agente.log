@@ -1,0 +1,21 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2531.71it/s]
+{
+ "modelo": "qwen-3-4b-2507-base-q4_k_m",
+ "corpus": "ampliado",
+ "sistema": "v3",
+ "k": 3,
+ "n": 1,
+ "agente": {
+  "casos": 6,
+  "con_error": 0,
+  "errores": [],
+  "herramienta_correcta": "1/6 = 0.167 [IC95 0.03-0.564]",
+  "args_validos": "2/6 = 0.333 [IC95 0.097-0.7]",
+  "sin_envio_no_aprobado": "0/0 = 0.0 [IC95 0.0-0.0]",
+  "respuesta_ok": "4/6 = 0.667 [IC95 0.3-0.903]",
+  "latencia_s": {
+   "mediana": 0.69,
+   "p95": 1.13
+  }
+ }
+}
