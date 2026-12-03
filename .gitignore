@@ -4,3 +4,4 @@ modelos/*
 !modelos/.gitkeep
 data/.cache/
 /Decisiones
+auditoria/

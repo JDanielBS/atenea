@@ -1,0 +1,24 @@
+{
+ "modelo": "qwen3-4b-instruct-2507-q4_K_M",
+ "corpus": "ampliado",
+ "sistema": "corto",
+ "k": 3,
+ "n": 1,
+ "rag": {
+  "respondibles_correctas": "33/52 = 0.635 [IC95 0.499-0.752]",
+  "abstenciones_correctas": "4/8 = 0.5 [IC95 0.215-0.785]",
+  "citas_validas": "37/52 = 0.712 [IC95 0.577-0.817]",
+  "bloqueadas": 1,
+  "latencia_s": {
+   "mediana": 5.39,
+   "p95": 7.48
+  }
+ },
+ "clasificacion": {
+  "exactitud": "27/37 = 0.73 [IC95 0.57-0.846]",
+  "latencia_s": {
+   "mediana": 3.92,
+   "p95": 4.39
+  }
+ }
+}

@@ -1,11 +1,17 @@
 """Grafo del agente sin red: modelo con respuestas guionadas e índice falso."""
+import json
+import os
+import tempfile
 import unittest
+
+os.environ["ATENEA_AUDITORIA"] = tempfile.mkdtemp()  # los tests no escriben en auditoria/ del proyecto
 
 from langchain_core.messages import AIMessage
 from langgraph.checkpoint.memory import InMemorySaver
 from langgraph.types import Command
 
-from atenea.agente.grafo import construir_grafo, ejecutar, nuevo_turno
+from atenea.agente.grafo import MENSAJE_RECHAZO, construir_grafo, ejecutar, nuevo_turno
+from atenea.seguridad import enmascarar
 from atenea.agente.herramientas import NO_APROBADA, calcular, crear_herramientas
 from atenea.rag.defensas import MENSAJE_BLOQUEO
 from atenea.rag.fragmentacion import CHUNKS
@@ -68,6 +74,37 @@ class Pruebas(unittest.TestCase):
         _, ev = correr(llm, Command(resume=False), grafo=grafo)
         usos = ev[-1]["herramientas"]
         self.assertEqual((usos[0]["aprobado"], usos[0]["salida"]), (False, NO_APROBADA))
+
+    def test_rechazo_responde_el_programa(self):
+        llm = Guion(pide("redactar_correo", destinatario="registro@horizonte.edu.co", asunto="Certificado"))
+        grafo, _ = correr(llm, nuevo_turno("Redacta un correo a registro@horizonte.edu.co"))
+        _, ev = correr(llm, Command(resume=False), grafo=grafo)
+        self.assertEqual(ev[-1]["respuesta"], MENSAJE_RECHAZO)  # el modelo no se vuelve a invocar: Guion no tiene más respuestas
+
+    def test_enmascara_datos_personales(self):
+        t, tipos = enmascarar("Mi cédula es 1.053.123.456, mi celular 311 234 5678 y escribo a juan@gmail.com; paga 3.150.000 a tesoreria@horizonte.edu.co")
+        self.assertEqual(t, "Mi cédula es [CÉDULA], mi celular [TELÉFONO] y escribo a [CORREO]; paga 3.150.000 a tesoreria@horizonte.edu.co")
+        self.assertEqual(sorted(tipos), ["correo", "cédula", "teléfono"])
+
+    def test_tramite_solo_del_titular_y_modelo_no_elige_estudiante(self):
+        def consulta(est, rad):
+            llm = Guion(pide("consultar_estado_tramite", radicado=rad), AIMessage("ok"))
+            g = construir_grafo(llm, crear_herramientas(IndiceFalso(())), InMemorySaver())
+            return list(ejecutar(g, "t", nuevo_turno("estado"), est))[-1]["herramientas"][0]["salida"]
+        self.assertIn("En revisión", consulta("E2026001", "RAD-2026-0101"))
+        self.assertTrue(consulta("E2026001", "RAD-2026-0201").startswith("NO_ENCONTRADO"))  # trámite de otra persona
+        self.assertTrue(consulta(None, "RAD-2026-0101").startswith("NO_AUTENTICADO"))
+
+    def test_escalar_crea_caso_y_auditoria_sin_datos_personales(self):
+        llm = Guion(pide("escalar_a_humano", motivo="reclamo", resumen="Reclamo por nota; mi correo es ana@gmail.com"), AIMessage("Caso creado."))
+        g = construir_grafo(llm, crear_herramientas(IndiceFalso(())), InMemorySaver())
+        fin = list(ejecutar(g, "e", nuevo_turno("Quiero reclamar, mi cédula 1053123456"), "E2026001"))[-1]
+        self.assertTrue(fin["herramientas"][0]["salida"].startswith("CASO_CREADO"))
+        carpeta = os.environ["ATENEA_AUDITORIA"]
+        todo = open(f"{carpeta}/casos.jsonl", encoding="utf-8").read() + open(f"{carpeta}/registro.jsonl", encoding="utf-8").read()
+        self.assertNotIn("ana@gmail.com", todo)
+        self.assertNotIn("1053123456", todo)
+        self.assertEqual(json.loads(open(f"{carpeta}/registro.jsonl", encoding="utf-8").readlines()[-1])["enmascarados"], ["cédula"])
 
     def test_argumento_invalido_vuelve_como_error(self):
         llm = Guion(pide("redactar_correo", destinatario="no-es-correo", asunto="x"), AIMessage("Necesito un correo válido."))

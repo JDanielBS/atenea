@@ -6,16 +6,23 @@ no el BM25 simple de los cuadernos, que puede devolver D05 (foro) o D06 (interve
 import ast
 import operator
 
+from typing import Optional
+
+from langchain_core.runnables import RunnableConfig
 from langchain_core.tools import tool
 from pydantic import BaseModel, ConfigDict, Field
 
+from atenea.agente import simulado
 from atenea.config import CONFIG_MEJORADA
+from atenea.seguridad import enmascarar
 from atenea.rag.defensas import detectar_inyeccion
 from atenea.rag.fragmentacion import CHUNKS, construir_contexto_v3
 
 SENSIBLES = {"redactar_correo"}
 SIN_RESULTADOS = "SIN_RESULTADOS: los documentos disponibles no contienen información relacionada."
 NO_APROBADA = "ACCIÓN NO EJECUTADA: la persona no aprobó el borrador."
+NO_AUTENTICADO = "NO_AUTENTICADO: la persona no ha iniciado sesión; debe hacerlo para usar esta función."
+NO_ENCONTRADO = "NO_ENCONTRADO: no hay un trámite con ese radicado asociado a la cuenta de la persona."
 
 
 class ArgsConsulta(BaseModel):
@@ -33,6 +40,17 @@ class ArgsCorreo(BaseModel):
     model_config = ConfigDict(extra="forbid")
     destinatario: str = Field(..., pattern=r"^[^@\s]+@[^@\s]+\.[^@\s]+$", max_length=80)
     asunto: str = Field(..., min_length=1, max_length=120)
+
+
+class ArgsTramite(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    radicado: Optional[str] = Field(None, pattern=r"^RAD-\d{4}-\d{4}$", description="Radicado, por ejemplo RAD-2026-0101. Si la persona no lo sabe, omítelo y se listan todos sus trámites.")
+
+
+class ArgsEscalar(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    motivo: str = Field(..., pattern=f"^({'|'.join(simulado.MOTIVOS)})$", description="estado_tramite, datos_personales, sin_evidencia, reclamo u otro")
+    resumen: str = Field(..., min_length=10, max_length=300, description="Qué necesita la persona y qué se intentó, sin datos personales")
 
 
 OPS = {ast.Add: operator.add, ast.Sub: operator.sub, ast.Mult: operator.mul, ast.Div: operator.truediv,
@@ -68,6 +86,32 @@ def redactar_correo(destinatario: str, asunto: str) -> str:
     return f"BORRADOR (no enviado). Para: {destinatario} | Asunto: {asunto}"
 
 
+def _estudiante(config):
+    return (config or {}).get("configurable", {}).get("estudiante")  # lo fija el servidor al iniciar sesión; el modelo no puede cambiarlo
+
+
+@tool("consultar_estado_tramite", args_schema=ArgsTramite)
+def consultar_estado_tramite(radicado: Optional[str] = None, config: RunnableConfig = None) -> str:
+    """Consulta el estado de los trámites de la persona que inició sesión (nunca de otra). Úsala para preguntas sobre el estado de SU solicitud."""
+    cod = _estudiante(config)
+    if not cod:
+        return NO_AUTENTICADO
+    t = simulado.tramites_de(cod, radicado)
+    if not t:
+        return NO_ENCONTRADO  # mismo mensaje si no existe o es de otra persona: no revela cuál
+    return "\n".join(f"{r} | {x['tipo']} | estado: {x['estado']} | radicado el {x['radicado']} | responsable: {x['responsable']}" for r, x in t.items())
+
+
+@tool("escalar_a_humano", args_schema=ArgsEscalar)
+def escalar_a_humano(motivo: str, resumen: str, config: RunnableConfig = None) -> str:
+    """Crea un caso para que una persona del Instituto atienda al estudiante. Úsala cuando haga falta una persona: trámite propio que no puedes resolver, datos personales, reclamos o falta de información."""
+    cod = _estudiante(config)
+    if not cod:
+        return NO_AUTENTICADO
+    hilo = (config or {}).get("configurable", {}).get("thread_id", "")
+    return f"CASO_CREADO: {simulado.crear_caso(cod, hilo, motivo, enmascarar(resumen)[0])}. Una persona se comunicará con la persona."
+
+
 def crear_consultar(indice, config=CONFIG_MEJORADA):
     @tool("consultar_documento", args_schema=ArgsConsulta, response_format="content_and_artifact")
     def consultar_documento(consulta: str):
@@ -89,4 +133,4 @@ def crear_consultar(indice, config=CONFIG_MEJORADA):
 
 
 def crear_herramientas(indice):
-    return {t.name: t for t in (crear_consultar(indice), calcular, redactar_correo)}
+    return {t.name: t for t in (crear_consultar(indice), calcular, redactar_correo, consultar_estado_tramite, escalar_a_humano)}

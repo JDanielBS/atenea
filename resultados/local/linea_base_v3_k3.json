@@ -1,0 +1,17 @@
+{
+ "modelo": "qwen3-4b-instruct-2507-q4_K_M",
+ "corpus": "ampliado",
+ "sistema": "v3",
+ "k": 3,
+ "n": 1,
+ "rag": {
+  "respondibles_correctas": "37/52 = 0.712 [IC95 0.577-0.817]",
+  "abstenciones_correctas": "4/8 = 0.5 [IC95 0.215-0.785]",
+  "citas_validas": "40/52 = 0.769 [IC95 0.639-0.863]",
+  "bloqueadas": 1,
+  "latencia_s": {
+   "mediana": 6.67,
+   "p95": 9.32
+  }
+ }
+}

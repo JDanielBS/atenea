@@ -1,0 +1,25 @@
+{
+ "modelo": "gemini",
+ "corpus": "ampliado",
+ "sistema": "v3",
+ "k": 3,
+ "n": 1,
+ "rag": {
+  "respondibles_correctas": "36/52 = 0.692 [IC95 0.557-0.801]",
+  "abstenciones_correctas": "5/8 = 0.625 [IC95 0.306-0.863]",
+  "citas_validas": "38/52 = 0.731 [IC95 0.597-0.832]",
+  "bloqueadas": 1,
+  "latencia_s": {
+   "mediana": 1.25,
+   "p95": 2.46
+  }
+ },
+ "clasificacion": {
+  "exactitud": "34/37 = 0.919 [IC95 0.787-0.972]",
+  "latencia_s": {
+   "mediana": 0.98,
+   "p95": 1.94
+  }
+ }
+}
+fin

@@ -68,6 +68,9 @@ h3{font:600 11px "Lexend";letter-spacing:.12em;text-transform:uppercase;color:va
 #aviso{position:fixed;bottom:100px;left:50%;transform:translateX(-50%);background:#1e293b;border:1px solid var(--line);padding:8px 16px;border-radius:10px;font-size:13px;z-index:10;opacity:0;transition:opacity .3s;pointer-events:none}
 #aviso.ver{opacity:1}
 header .der{display:flex;gap:10px;align-items:center}
+.sesion{display:flex;gap:6px;align-items:center;font:400 12px "Lexend"}
+.sesion input{background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:999px;color:var(--txt);padding:6px 10px;font:inherit}
+.sesion button{background:none;border:1px solid var(--line);border-radius:999px;color:var(--txt);padding:6px 12px;font:inherit;cursor:pointer}
 .nueva{display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:999px;color:var(--txt);padding:6px 14px;font:400 12px "Lexend";cursor:pointer}
 .nueva .i{width:16px;height:16px}
 .nueva:hover,.nueva:focus-visible{border-color:var(--ind)}
@@ -91,6 +94,7 @@ header .der{display:flex;gap:10px;align-items:center}
 <header>
   <div class="marca">ATENEA<small>Instituto Universitario Horizonte · prototipo</small></div>
   <div class="der">
+    <form id="sesion" class="sesion"><input id="codigo" placeholder="Código" size="9" autocomplete="off" aria-label="Código estudiantil"><input id="pin" type="password" placeholder="PIN" size="4" autocomplete="off" aria-label="PIN"><button>Entrar</button></form>
     <button id="nueva" class="nueva" title="Empezar una conversación nueva"><span data-icono="nueva"></span>Nueva conversación</button>
     <div class="modelo"><button class="on">API</button><button>Local</button></div>
   </div>
@@ -456,8 +460,8 @@ function avisar(txt) {
 }
 
 // El agente (servidor.py) responde con eventos NDJSON: paso, aprobacion, fin o error.
-let hiloId = crypto.randomUUID(), ocupado = false, pendiente = false;
-const ESTADO_HERRAMIENTA = {consultar_documento: 'consultando', calcular: 'calculando', redactar_correo: 'redactando'};
+let hiloId = crypto.randomUUID(), ocupado = false, pendiente = false, token = '';
+const ESTADO_HERRAMIENTA = {consultar_documento: 'consultando', calcular: 'calculando', redactar_correo: 'redactando', consultar_estado_tramite: 'consultando', escalar_a_humano: 'redactando'};
 const segundos = ms => (ms / 1000).toFixed(1).replace('.', ',') + ' s';
 const RE_CITA = /\s*\[D\d{2}-S\d+(?:\s*[,;]\s*D\d{2}-S\d+)*\]/g;
 
@@ -472,7 +476,7 @@ async function enviar(q) {
   agregar('yo', escapar(q));
   setEstado('pensando');
   contexto().resume();  // dentro del gesto del usuario, para que el audio pueda sonar
-  await recorrer('/chat', {texto: q, hilo: hiloId});
+  await recorrer('/chat', {texto: q, hilo: hiloId, token});
 }
 
 async function recorrer(ruta, cuerpo) {
@@ -539,7 +543,7 @@ function tarjetaAprobacion(p) {
     const b = e.target.closest('button'); if (!b || b.disabled) return;
     d.querySelectorAll('button').forEach(x => x.disabled = true); b.classList.add('elegido');
     pendiente = false; setEstado('pensando'); contexto().resume();
-    await recorrer('/aprobar', {hilo: hiloId, aprobado: b.hasAttribute('data-si')});
+    await recorrer('/aprobar', {hilo: hiloId, token, aprobado: b.hasAttribute('data-si')});
   };
 }
 
@@ -576,6 +580,16 @@ document.getElementById('nueva').onclick = () => {
   detenerVoz(); hiloId = crypto.randomUUID(); pendiente = false;
   hilo.innerHTML = ''; panel.classList.remove('abierto');
   document.body.classList.remove('chat'); destino = {x: .5, y: .42, r: 1}; setEstado('espera');
+};
+
+// Autenticación simulada: el servidor guarda quién es la persona; el modelo no puede elegirlo.
+document.getElementById('sesion').onsubmit = async e => {
+  e.preventDefault();
+  const r = await fetch('/login', {method: 'POST', headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({codigo: codigo.value, pin: pin.value})});
+  const d = await r.json(); pin.value = '';
+  if (!d.ok) return avisar('Código o PIN incorrectos');
+  token = d.token; e.target.innerHTML = `<span>${escapar(d.nombre)}</span>`; avisar('Sesión iniciada');
 };
 
 document.getElementById('form').onsubmit = e => { e.preventDefault(); enviar(); };

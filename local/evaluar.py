@@ -15,7 +15,7 @@ import statistics
 import time
 import urllib.request
 
-from atenea.config import CONFIG_MEJORADA, DATA, RAIZ
+from atenea.config import CONFIG_EVALUACION, DATA, RAIZ
 from atenea.prompts.v3 import PROMPT_V3
 from atenea.rag.defensas import ABST, cita_ok, norm
 from atenea.rag.fragmentacion import CORPUS
@@ -85,7 +85,7 @@ def bateria_rag(generar, sistema, preguntas, ix, n, k=3):
     filas = []
     for p in preguntas:
         for rep in range(n):
-            out = responder_v3(p["q"], ix, generar, {**CONFIG_MEJORADA, "k": k}, sistema)
+            out = responder_v3(p["q"], ix, generar, {**CONFIG_EVALUACION, "k": k}, sistema)
             r = out["respuesta"]
             abst = out["abstencion_por_umbral"] or bool(ABST.search(r))
             if p["respondible"]:

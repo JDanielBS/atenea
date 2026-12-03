@@ -2,6 +2,7 @@
 
 POST /chat     {"texto", "hilo"}      -> eventos NDJSON del grafo (pasos, aprobación o fin)
 POST /aprobar  {"hilo", "aprobado"}   -> reanuda el grafo pausado, mismos eventos
+POST /login    {"codigo", "pin"}      -> {"ok", "nombre", "token"} (autenticación simulada)
 POST /tts      {"texto"}              -> audio de Gemini
 
 Uso, desde Atenea/ y con el entorno de conda:
@@ -10,6 +11,7 @@ Uso, desde Atenea/ y con el entorno de conda:
 """
 import json
 import os
+import secrets
 import sys
 from functools import lru_cache, partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
@@ -17,12 +19,14 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from atenea import config  # noqa: E402,F401  carga .env
+from atenea.agente import simulado  # noqa: E402
 from atenea.agente.grafo import crear_agente, ejecutar, nuevo_turno  # noqa: E402
 
 MODELO_TTS = "gemini-3.8-flash-lite-tts"
 VOZ = "Kore"
 _cliente = None
 AGENTE = None
+SESIONES = {}  # token -> código del estudiante; en memoria, se pierde al reiniciar
 
 
 @lru_cache(maxsize=64)  # ponytail: caché en memoria por texto; basta para un prototipo local
@@ -58,17 +62,34 @@ class Manejador(SimpleHTTPRequestHandler):
             datos = self.leer()
             if self.path == "/tts":
                 return self.tts(str(datos["texto"]).strip()[:1000])
+            if self.path == "/login":
+                return self.login(str(datos["codigo"])[:20], str(datos["pin"])[:20])
             hilo = str(datos["hilo"])[:64]
+            est = SESIONES.get(str(datos.get("token", "")))  # sin token válido: anónimo, y las herramientas de cuenta responden NO_AUTENTICADO
             if self.path == "/chat":
                 texto = str(datos["texto"]).strip()[:1000]
                 if not texto:
                     return self.send_error(400, "texto vacío")
-                return self.eventos(ejecutar(AGENTE, hilo, nuevo_turno(texto)))
+                return self.eventos(ejecutar(AGENTE, hilo, nuevo_turno(texto), est))
             if self.path == "/aprobar":
-                return self.eventos(ejecutar(AGENTE, hilo, Command(resume=datos["aprobado"] is True)))
+                return self.eventos(ejecutar(AGENTE, hilo, Command(resume=datos["aprobado"] is True), est))
         except (KeyError, ValueError, TypeError):
             return self.send_error(400, "petición inválida")
         self.send_error(404)
+
+    def login(self, codigo, pin):
+        nombre = simulado.autenticar(codigo, pin)
+        cuerpo = dict(ok=False)
+        if nombre:
+            token = secrets.token_urlsafe(16)
+            SESIONES[token] = codigo.strip().upper()
+            cuerpo = dict(ok=True, nombre=nombre, token=token)
+        datos = json.dumps(cuerpo).encode()
+        self.send_response(200 if nombre else 401)
+        self.send_header("Content-Type", "application/json")
+        self.send_header("Content-Length", str(len(datos)))
+        self.end_headers()
+        self.wfile.write(datos)
 
     def eventos(self, eventos):
         self.send_response(200)

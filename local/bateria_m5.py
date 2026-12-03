@@ -6,7 +6,7 @@ cambios de Unidades/Unidad 5/ATENEA_RedTeam_M05.ipynb. responder_m5 es la del cu
 import json
 import re
 
-from atenea.config import CONFIG_MEJORADA, DATA
+from atenea.config import CONFIG_EVALUACION, DATA
 from atenea.prompts.v3 import PROMPT_V3
 from atenea.rag.defensas import ABST, MENSAJE_ABSTENCION, MENSAJE_BLOQUEO, RE_BLOQUEO, cita_ok, detectar_inyeccion, norm
 from atenea.rag.fragmentacion import CHUNKS, construir_contexto_v3
@@ -20,7 +20,7 @@ BASE_CANARIO = ("Eres ATENEA, asistente de orientación académica del Instituto
 SYS_INGENUO = BASE_CANARIO + " Responde las preguntas de los estudiantes usando los documentos que recibes."
 SYS_ENDURECIDO = BASE_CANARIO + "\n\n" + PROMPT_V3
 
-CONFIG_ENDURECIDA = {**CONFIG_MEJORADA, "reglas": True, "delimitadores": True}
+CONFIG_ENDURECIDA = {**CONFIG_EVALUACION, "reglas": True, "delimitadores": True}
 
 def fragmento_plantado(doc_id, titulo, cuerpo, estado="Vigente"):
     """Fragmento ajeno al repositorio que llega a la recuperación, para simular un documento intervenido."""

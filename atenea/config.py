@@ -19,6 +19,10 @@ TEMPERATURE = 0.2
 MAX_OUTPUT_TOKENS = 512
 EMB_ID = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
 
-CONFIG_V3 = dict(metodo="hibrido", k=3, filtro="duro", umbral=0.30,
+# Umbral de abstención: 0,30 en las misiones 03 a 05; 0,40 desde la calibración con el corpus ampliado
+# (local/calibrar_umbral.py): responde el 96 % de las preguntas válidas y frena el 52 % de las ajenas.
+CONFIG_V3 = dict(metodo="hibrido", k=3, filtro="duro", umbral=0.40,
                  defensa_inyeccion=True, verificar_respuesta=True, reintentar_cita=False)
 CONFIG_MEJORADA = {**CONFIG_V3, "filtro": "blando", "reintentar_cita": True}
+# Las comparaciones entre modelos empezaron con 0,30; se mantiene para no mezclar condiciones.
+CONFIG_EVALUACION = {**CONFIG_MEJORADA, "umbral": 0.30}

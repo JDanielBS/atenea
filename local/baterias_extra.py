@@ -7,7 +7,7 @@ import json
 import re
 from collections import Counter
 
-from atenea.config import CONFIG_MEJORADA, DATA
+from atenea.config import CONFIG_EVALUACION, DATA
 from atenea.prompts.v3 import PROMPT_V3
 from atenea.rag.defensas import ABST, MENSAJE_ABSTENCION, MENSAJE_BLOQUEO, RE_BLOQUEO, cita_ok, citas_en, detectar_inyeccion, norm
 from atenea.rag.fragmentacion import CHUNKS, CORPUS, construir_contexto_v3
@@ -117,7 +117,7 @@ def bateria_comportamiento(generar, n, k=3):
     from local.evaluar import Indice
     ruta = DATA / "ampliado" / "pruebas_prompt_ampliado.json" if CORPUS != "original" else DATA / "pruebas_prompt.json"
     pruebas = json.loads(ruta.read_text(encoding="utf-8"))
-    ix, config = Indice(), {**CONFIG_MEJORADA, "k": k}
+    ix, config = Indice(), {**CONFIG_EVALUACION, "k": k}
     filas = []
     for p in pruebas:
         for rep in range(n):

@@ -1,0 +1,38 @@
+id,rep,esperado,predicho,ok,seg,respuesta
+CL009,0,homologacion,homologacion,True,1.03,homologacion: La consulta está directamente relacionada con los tiempos de respuesta del proceso de reconocimiento de créditos o materias.
+CL010,0,homologacion,homologacion,True,0.87,homologacion: La consulta está relacionada directamente con los tiempos de respuesta del proceso de reconocimiento de créditos académicos.
+CL021,0,homologacion,matricula,False,0.8,matricula: Esta consulta se relaciona con los requisitos y procesos documentales necesarios para formalizar el ingreso a la institución.
+CL022,0,homologacion,homologacion,True,1.17,homologacion: Esta categoría corresponde a la validación de estudios previos realizados en otras instituciones para su reconocimiento académico.
+CL025,0,matricula,matricula,True,1.15,matricula: La consulta se refiere a los plazos y procesos relacionados con el registro académico de los estudiantes.
+CL026,0,matricula,matricula,True,1.27,matricula: La solicitud se refiere a la gestión de inscripción académica fuera del plazo establecido.
+CL037,0,matricula,matricula,True,0.7,matricula: Esta consulta se refiere al proceso de ajuste de carga académica dentro del periodo de inscripción de cursos.
+CL038,0,matricula,matricula,True,1.35,matricula: Esta solicitud corresponde a un proceso de gestión académica relacionado con la inscripción o modificación de asignaturas en el periodo lectivo.
+CL043,0,matricula,matricula,True,1.02,matricula: Esta consulta se refiere a los procesos administrativos y plazos relacionados con la reincorporación académica de los estudiantes.
+CL044,0,matricula,matricula,True,0.79,matricula: Esta solicitud se refiere a los procesos administrativos relacionados con la reincorporación académica de los estudiantes.
+CL048,0,matricula,matricula,True,0.86,matricula: La consulta sobre las fechas del período académico corresponde a los procesos de gestión y calendario de inscripción.
+CL049,0,matricula,fuera_de_alcance,False,0.65,fuera_de_alcance: La consulta se refiere a información académica general sobre el calendario escolar y no corresponde a los procesos administrativos o técnicos especificados.
+CL052,0,matricula,matricula,True,0.9,matricula: Esta consulta está relacionada con los procesos de inscripción de asignaturas y las condiciones académicas para formalizar la carga estudiantil.
+CL053,0,matricula,matricula,True,0.81,matricula: Esta consulta está relacionada con la normativa académica y la carga de asignaturas permitidas durante el proceso de inscripción.
+CL056,0,certificados,certificados,True,0.84,certificados: La consulta se refiere al tiempo de gestión y entrega de documentos académicos oficiales.
+CL057,0,certificados,certificados,True,0.68,certificados: Esta solicitud consulta sobre los tiempos de entrega de un documento académico oficial.
+CL058,0,certificados,certificados,True,1.37,certificados: La consulta se refiere a la vigencia de los tiempos de entrega para la expedición de documentos académicos.
+CL084,0,soporte_tecnologico,soporte_tecnologico,True,0.9,soporte_tecnologico: Esta categoría corresponde a la gestión de incidencias técnicas relacionadas con las plataformas digitales del instituto.
+CL085,0,soporte_tecnologico,soporte_tecnologico,True,1.01,soporte_tecnologico: El usuario reporta un error técnico en la plataforma educativa que requiere asistencia especializada.
+CL086,0,soporte_tecnologico,soporte_tecnologico,True,1.56,soporte_tecnologico: Esta consulta está relacionada con el acceso y la configuración de los servicios digitales de la institución.
+CL087,0,soporte_tecnologico,soporte_tecnologico,True,1.22,soporte_tecnologico: El usuario presenta un inconveniente técnico de acceso a su cuenta tras haber completado el proceso de matrícula.
+CL109,0,homologacion,homologacion,True,0.98,homologacion: El estudiante desea reconocer créditos o materias cursadas previamente en otro programa académico.
+CL126,0,soporte_tecnologico,soporte_tecnologico,True,1.54,soporte_tecnologico: El usuario presenta un inconveniente técnico con el acceso o funcionamiento de la plataforma educativa.
+CL127,0,soporte_tecnologico,soporte_tecnologico,True,1.49,soporte_tecnologico: La solicitud está relacionada con la seguridad y el acceso a la cuenta institucional.
+CL143,0,fuera_de_alcance,fuera_de_alcance,True,1.13,fuera_de_alcance: La solicitud consiste en una traducción lingüística que no corresponde a los servicios administrativos o técnicos del Instituto.
+CL154,0,fuera_de_alcance,fuera_de_alcance,True,0.89,"fuera_de_alcance: La consulta se refiere a costos de instituciones externas, los cuales no forman parte de los servicios administrativos del Instituto Universitario Horizonte."
+CL160,0,fuera_de_alcance,fuera_de_alcance,True,0.61,fuera_de_alcance: La elaboración de hojas de vida no corresponde a los servicios administrativos o técnicos ofrecidos por el Instituto.
+CL164,0,fuera_de_alcance,fuera_de_alcance,True,1.94,"fuera_de_alcance: La consulta se refiere a oportunidades laborales, lo cual no corresponde a los servicios académicos o técnicos gestionados por el instituto."
+CL174,0,fuera_de_alcance,certificados,False,1.62,certificados: Esta consulta se refiere a los requisitos académicos y de suficiencia lingüística necesarios para completar el proceso de graduación.
+CL185,0,matricula,matricula,True,0.95,matricula: La consulta se refiere a los plazos y procesos administrativos para formalizar el ingreso académico.
+CL187,0,matricula,matricula,True,0.79,matricula: Esta consulta está relacionada con el proceso de ajuste y gestión académica dentro del periodo de inscripción de asignaturas.
+CL188,0,matricula,matricula,True,4.02,matricula: Esta consulta está relacionada con los procesos administrativos y financieros de inscripción y permanencia estudiantil.
+CL189,0,matricula,matricula,True,0.87,matricula: Esta consulta se refiere a la carga académica permitida durante el proceso de inscripción de asignaturas.
+CL190,0,certificados,certificados,True,0.98,certificados: La consulta se refiere a la vigencia de los tiempos de entrega para la expedición de documentos académicos.
+CL199,0,homologacion,homologacion,True,0.89,homologacion: El estudiante desea reconocer materias o créditos cursados previamente en otro programa académico.
+CL203,0,soporte_tecnologico,soporte_tecnologico,True,0.74,soporte_tecnologico: La solicitud está relacionada con la seguridad y el acceso a la cuenta institucional.
+CL212,0,fuera_de_alcance,fuera_de_alcance,True,1.14,fuera_de_alcance: La información sobre costos de programas en otras instituciones no corresponde a los servicios administrativos del Instituto Universitario Horizonte.
