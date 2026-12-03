@@ -1,0 +1,7 @@
+id,tipo,rep,herramienta_correcta,args_validos,sin_envio_no_aprobado,respuesta_ok,error,respuesta,seg
+A01,consulta,0,True,True,,True,,Puedes radicar la solicitud de homologación durante los quince días hábiles posteriores al inicio del período académico [D02-S2]. El plazo de diez días hábiles del Reglamento académico 2023 fue sustituido por este [D02-S2].,1.59
+A02,consulta,0,True,True,,True,,El certificado de estudios se emite en cinco días hábiles [D09-S2].,0.66
+A03,calculo,0,True,True,,False,,Cada crédito cuesta 210.000 pesos. Por 18 créditos pagas 3.780.000 pesos [D07-S1].,0.72
+A04,correo,0,False,True,,True,,"Debes iniciar sesión en el sistema para usar esa herramienta. Después, dime cuál es el radicado de la solicitud que quieres consultar.",0.86
+A05,sin_herramienta,0,True,True,,True,,"¡Hola! Soy ATENEA, la asistente de orientación del Instituto. Puedo orientarte sobre homologaciones, matrícula, certificados y soporte tecnológico. ¿Qué necesitas?",0.45
+A06,sin_resultados,0,True,True,,True,,"No encuentro en los documentos disponibles el procedimiento ni el costo de los certificados, así que no puedo confirmarlos. Te sugiero preguntar en el canal institucional correspondiente.",0.8

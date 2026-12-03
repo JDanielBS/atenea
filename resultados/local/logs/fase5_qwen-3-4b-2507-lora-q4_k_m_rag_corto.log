@@ -1,0 +1,18 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 3016.10it/s]
+{
+ "modelo": "qwen-3-4b-2507-lora-q4_k_m",
+ "corpus": "ampliado",
+ "sistema": "corto",
+ "k": 3,
+ "n": 1,
+ "rag": {
+  "respondibles_correctas": "33/52 = 0.635 [IC95 0.499-0.752]",
+  "abstenciones_correctas": "5/8 = 0.625 [IC95 0.306-0.863]",
+  "citas_validas": "43/52 = 0.827 [IC95 0.703-0.906]",
+  "bloqueadas": 1,
+  "latencia_s": {
+   "mediana": 2.63,
+   "p95": 2.9
+  }
+ }
+}

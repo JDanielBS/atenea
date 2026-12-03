@@ -1,1 +1,1 @@
-Validación correcta: {'docs': 72, 'lf': 94, 'cl': 218, 'rc': 159, 'ht': 122, 'sg': 124, 'pf': 132}
+ValidaciÃ³n correcta: {'docs': 72, 'lf': 94, 'cl': 218, 'rc': 159, 'ht': 122, 'sg': 124, 'pf': 132}

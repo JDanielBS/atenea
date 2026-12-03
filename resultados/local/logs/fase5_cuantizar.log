@@ -1,0 +1,5 @@
+convirtiendo C:/Users/Daniel/Documents/Proyectos/Modelos/qwen-3-4b-2507-lora-fusionado -> qwen-3-4b-2507-lora-BF16.gguf
+cuantizando Q4_K_M
+registrando qwen-3-4b-2507-lora:q4_k_m en Ollama
+qwen-3-4b-2507-loraBF16      8.05 GB
+qwen-3-4b-2507-loraQ4_K_M    2.50 GB

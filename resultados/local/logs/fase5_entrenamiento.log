@@ -1,0 +1,71 @@
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   5%|▌         | 20/398 [00:00<00:02, 129.08it/s]Loading weights:   8%|▊         | 33/398 [00:00<00:04, 82.79it/s] Loading weights:  11%|█         | 42/398 [00:00<00:04, 75.61it/s]Loading weights:  13%|█▎        | 50/398 [00:00<00:06, 53.55it/s]Loading weights:  16%|█▌        | 64/398 [00:01<00:05, 56.22it/s]Loading weights:  19%|█▊        | 74/398 [00:01<00:05, 54.18it/s]Loading weights:  22%|██▏       | 86/398 [00:01<00:05, 54.56it/s]Loading weights:  23%|██▎       | 93/398 [00:01<00:06, 46.87it/s]Loading weights:  26%|██▌       | 103/398 [00:01<00:05, 50.27it/s]Loading weights:  29%|██▉       | 115/398 [00:02<00:05, 51.88it/s]Loading weights:  32%|███▏      | 126/398 [00:02<00:04, 60.64it/s]Loading weights:  33%|███▎      | 133/398 [00:02<00:04, 56.43it/s]Loading weights:  35%|███▍      | 139/398 [00:02<00:05, 46.00it/s]Loading weights:  38%|███▊      | 150/398 [00:02<00:05, 47.76it/s]Loading weights:  40%|████      | 160/398 [00:02<00:04, 56.26it/s]Loading weights:  42%|████▏     | 167/398 [00:03<00:04, 52.15it/s]Loading weights:  44%|████▎     | 174/398 [00:03<00:04, 48.68it/s]Loading weights:  46%|████▋     | 185/398 [00:03<00:04, 50.67it/s]Loading weights:  49%|████▉     | 196/398 [00:03<00:03, 51.38it/s]Loading weights:  52%|█████▏    | 208/398 [00:03<00:03, 62.34it/s]Loading weights:  54%|█████▍    | 215/398 [00:03<00:03, 56.28it/s]Loading weights:  56%|█████▌    | 222/398 [00:04<00:03, 52.15it/s]Loading weights:  57%|█████▋    | 228/398 [00:04<00:03, 45.33it/s]Loading weights:  60%|██████    | 239/398 [00:04<00:03, 47.86it/s]Loading weights:  63%|██████▎   | 250/398 [00:04<00:02, 56.64it/s]Loading weights:  65%|██████▍   | 257/398 [00:04<00:02, 47.21it/s]Loading weights:  66%|██████▌   | 263/398 [00:04<00:02, 49.33it/s]Loading weights:  68%|██████▊   | 269/398 [00:05<00:02, 45.72it/s]Loading weights:  71%|███████   | 281/398 [00:05<00:02, 58.49it/s]Loading weights:  72%|███████▏  | 288/398 [00:05<00:01, 55.27it/s]Loading weights:  74%|███████▍  | 296/398 [00:05<00:02, 47.87it/s]Loading weights:  76%|███████▋  | 304/398 [00:05<00:02, 43.75it/s]Loading weights:  80%|███████▉  | 317/398 [00:05<00:01, 48.28it/s]Loading weights:  82%|████████▏ | 328/398 [00:06<00:01, 48.83it/s]Loading weights:  85%|████████▌ | 339/398 [00:06<00:01, 47.74it/s]Loading weights:  88%|████████▊ | 349/398 [00:06<00:00, 49.69it/s]Loading weights:  91%|█████████ | 361/398 [00:06<00:00, 51.31it/s]Loading weights:  92%|█████████▏| 367/398 [00:07<00:00, 48.12it/s]Loading weights:  95%|█████████▌| 379/398 [00:07<00:00, 60.91it/s]Loading weights:  97%|█████████▋| 386/398 [00:07<00:00, 54.25it/s]Loading weights: 100%|██████████| 398/398 [00:07<00:00, 53.90it/s]
+C:\Users\Daniel\anaconda3\envs\atenea\Lib\site-packages\transformers\modeling_utils.py:3206: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+W1203 01:10:25.961000 10756 site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+trainable params: 5,898,240 || all params: 4,028,366,336 || trainable%: 0.1464
+validación inicial 2.3681
+paso 42/381 · train 0.7271 · validación 0.7962 * · 71 s
+paso 85/381 · train 0.4323 · validación 0.4996 * · 150 s
+paso 127/381 · train 0.3146 · validación 0.4424 * · 223 s
+paso 169/381 · train 0.2386 · validación 0.4205 * · 296 s
+paso 212/381 · train 0.1616 · validación 0.3677 * · 376 s
+paso 254/381 · train 0.0211 · validación 0.3724 · 450 s
+paso 296/381 · train 0.1031 · validación 0.3710 · 528 s
+paso 339/381 · train 0.2374 · validación 0.3624 * · 607 s
+paso 381/381 · train 0.1150 · validación 0.3635 · 688 s
+{
+ "base": "C:\\Users\\Daniel\\Documents\\Proyectos\\Modelos\\Qwen3-4B-Instruct-2507",
+ "precision": "BF16",
+ "config": {
+  "r": 8,
+  "alpha": 16,
+  "dropout": 0.05,
+  "target_modules": [
+   "q_proj",
+   "k_proj",
+   "v_proj",
+   "o_proj"
+  ],
+  "lr": 0.0002,
+  "epocas": 3,
+  "lote": 4,
+  "acum": 1,
+  "calentamiento": 0.1,
+  "decaimiento_pesos": 0.0,
+  "max_len": 1280,
+  "evaluaciones_por_epoca": 3,
+  "semilla": 42
+ },
+ "ejemplos": {
+  "train": 506,
+  "val": 95
+ },
+ "pasos_hechos": 381,
+ "pasos_previstos": 381,
+ "detenido_antes": false,
+ "perdida_val_inicial": 2.368082796417293,
+ "adaptador_guardado": {
+  "paso": 339,
+  "epoca": 2.67,
+  "perdida_val": 0.3623882942324231,
+  "mejor": true
+ },
+ "segundos": 688,
+ "vram": {
+  "pico_asignada_GB": 9.25,
+  "pico_reservada_GB": 10.6,
+  "usada_en_tarjeta_GB": 11.91,
+  "total_GB": 11.99
+ },
+ "datos_sha256": {
+  "train": "683a0863166f9b22058fb5749d93e2e157b50a86fd07f6acc58d58a8961e714d",
+  "val": "540922b9909e53483ad7319a5b26ee0abcc430df0442f82d2ce9db8bd895c776"
+ },
+ "librerias": {
+  "torch": "2.11.0+cu128",
+  "transformers": "5.25.1",
+  "peft": "0.22.0",
+  "bitsandbytes": "0.50.2"
+ },
+ "python": "3.12.16"
+}

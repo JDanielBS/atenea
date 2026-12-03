@@ -1,0 +1,11 @@
+{
+ "precision": "BF16",
+ "s_por_paso": 1.43,
+ "s_lote_mas_largo": 3.3,
+ "pasos_totales": 381,
+ "estimado_min_sin_validacion": 9.1,
+ "pico_asignada_GB": 9.27,
+ "pico_reservada_GB": 11.5,
+ "usada_en_tarjeta_GB": 11.99,
+ "total_GB": 11.99
+}

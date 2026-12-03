@@ -1,0 +1,6 @@
+== fusionar 01:22:09
+== cuantizar 01:22:41
+copied 'qwen-3-4b-2507:q4_k_m' to 'qwen-3-4b-2507-base:q4_k_m'
+success
+== evaluar 01:25:00
+######## FASE 5 EVALUADA 2026-12-03 01:38:48

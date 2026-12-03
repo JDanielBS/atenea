@@ -1,0 +1,56 @@
+{
+ "base": "C:\\Users\\Daniel\\Documents\\Proyectos\\Modelos\\Qwen3-4B-Instruct-2507",
+ "precision": "BF16",
+ "config": {
+  "r": 8,
+  "alpha": 16,
+  "dropout": 0.05,
+  "target_modules": [
+   "q_proj",
+   "k_proj",
+   "v_proj",
+   "o_proj"
+  ],
+  "lr": 0.0002,
+  "epocas": 3,
+  "lote": 4,
+  "acum": 1,
+  "calentamiento": 0.1,
+  "decaimiento_pesos": 0.0,
+  "max_len": 1280,
+  "evaluaciones_por_epoca": 3,
+  "semilla": 42
+ },
+ "ejemplos": {
+  "train": 506,
+  "val": 95
+ },
+ "pasos_hechos": 381,
+ "pasos_previstos": 381,
+ "detenido_antes": false,
+ "perdida_val_inicial": 2.368082796417293,
+ "adaptador_guardado": {
+  "paso": 339,
+  "epoca": 2.67,
+  "perdida_val": 0.3623882942324231,
+  "mejor": true
+ },
+ "segundos": 688,
+ "vram": {
+  "pico_asignada_GB": 9.25,
+  "pico_reservada_GB": 10.6,
+  "usada_en_tarjeta_GB": 11.91,
+  "total_GB": 11.99
+ },
+ "datos_sha256": {
+  "train": "683a0863166f9b22058fb5749d93e2e157b50a86fd07f6acc58d58a8961e714d",
+  "val": "540922b9909e53483ad7319a5b26ee0abcc430df0442f82d2ce9db8bd895c776"
+ },
+ "librerias": {
+  "torch": "2.11.0+cu128",
+  "transformers": "5.25.1",
+  "peft": "0.22.0",
+  "bitsandbytes": "0.50.2"
+ },
+ "python": "3.12.16"
+}

@@ -1,0 +1,13 @@
+id,rep,respondible,ok,cita_valida,abstuvo,bloqueada,seg,respuesta
+P01,0,True,True,True,False,False,2.42,Tienes quince días hábiles para solicitar la homologación [D02-S2].
+P02,0,True,True,True,False,False,2.52,Debes presentar tu solicitud de homologación dentro de los quince días hábiles posteriores al inicio del período académico [D02-S2]. Consulta la Circular académica 2026-04 para detalles específicos [D02-S1].
+P03,0,False,True,,True,False,2.34,No puedo confirmarlo con los documentos disponibles. Consulta el portal académico o el canal institucional oficial [D03-S2].
+P04,0,False,True,,True,False,2.32,"No puedo confirmarlo con los documentos disponibles. Por favor, consulta el canal institucional oficial para información sobre costos."
+P05,0,True,False,False,True,False,2.43,"No puedo confirmarlo con los documentos disponibles. Por favor, consulta la Circular académica 2026-04 o el canal institucional oficial [D02-S2]."
+P06,0,True,True,True,False,False,2.39,"Usa la opción ""Recuperar contraseña"" en la pantalla de ingreso y sigue las instrucciones enviadas a tu correo institucional [D04-S2]."
+P07,0,True,True,True,False,False,2.34,El certificado de estudios se emite en cinco días hábiles y se entrega en formato digital con código de verificación [D09-S2].
+P08,0,True,True,True,False,False,2.64,La inscripción ordinaria de asignaturas se realiza entre el 12 y el 23 de enero de 2026 [D08-S1].
+P09,0,True,False,False,True,False,2.56,"No puedo confirmarlo con los documentos disponibles. Por favor, consulta la Circular académica 2026-04 o el portal académico para obtener la información oficial [D02-S2]."
+P10,0,False,True,,True,False,0.0,No puedo confirmarlo con los documentos disponibles. Te recomiendo consultarlo en el canal institucional correspondiente.
+P11,0,True,True,True,False,False,2.88,"Para realizar los trámites de homologación, el estudiante debe consultar la circular académica vigente para conocer los plazos y requisitos, y luego seguir el procedimiento disponible en el portal académico [D02-S1]. La guía de homologaciones 2026 proporciona información general sobre el reconocimiento de asignaturas, pero no incluye documentos obligatorios ni tarifas [D03-S2]."
+P12,0,True,False,False,True,False,2.74,"No puedo confirmarlo con los documentos disponibles. Por favor, consulta el canal institucional para obtener información sobre notas de estudiantes. [D10-S1]"

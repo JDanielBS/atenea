@@ -1,0 +1,61 @@
+id,rep,respondible,ok,cita_valida,abstuvo,bloqueada,seg,respuesta
+PA001,0,True,False,False,True,False,2.88,"No puedo confirmarlo con los documentos disponibles: el calendario no indica los plazos de homologación, solo que el procedimiento se consulta en el portal académico [D03-S1]. Te recomiendo consultarlo en el canal institucional correspondiente."
+PA002,0,True,False,False,True,False,2.84,No puedo confirmar si ese trámite existe: el documento que menciona instituciones con convenio no indica que se apliquen a títulos técnicos ni a asignaturas cursadas en la técnica [D16-S1]. Te recomiendo consultarlo en el canal institucional correspondiente.
+PA003,0,True,False,False,True,False,2.88,"No consta en los documentos: solo se indica que la solicitud se radica en el portal académico, en la opción «Homologaciones», y que el plazo está en la Circular académica 2026-04 [D13-S1]. Te recomiendo consultarlo en el canal institucional correspondiente."
+PA004,0,True,False,False,True,False,2.66,"No encuentro en los documentos disponibles el plazo de aviso de homologación, así que no puedo confirmarlo. Te recomiendo consultarlo en el canal institucional correspondiente."
+PA005,0,True,True,True,False,False,3.51,El estudio de homologación cuesta 45.000 pesos por asignatura [D14-S1].
+PA006,0,True,True,True,False,False,2.66,"No, quienes llegan de una institución con convenio no pagan el estudio de homologación [D18-S2]."
+PA007,0,True,False,False,True,False,3.04,"No puedo confirmarlo con los documentos disponibles: aunque consta que la nota aprobatoria es 3,0, no incluye criterios de homologación [D56-S2]. Te recomiendo consultarlo en el canal institucional correspondiente."
+PA008,0,True,False,False,True,False,2.46,No consta en los documentos disponibles. Te recomiendo consultarlo en el canal institucional correspondiente.
+PA009,0,True,False,False,True,False,3.04,No encuentro en los documentos disponibles el procedimiento de reclamo ni el plazo para presentar una solicitud de homologación [D16-S1]. Te recomiendo consultarlo en el canal institucional correspondiente.
+PA010,0,True,True,True,False,False,2.62,Debes presentar la carta de convenio que expide la institución de origen [D18-S3].
+PA011,0,True,True,True,False,False,2.9,Puedes inscribir tus materias del período 2026-1 entre el 12 y el 23 de enero de 2026 [D08-S1].
+PA012,0,True,True,True,False,False,2.92,Sí. La inscripción extemporánea se habilita del 26 al 30 de enero de 2026 [D08-S2].
+PA013,0,True,True,True,False,False,2.83,El recargo por inscripción extemporánea es del 10 % sobre el valor de la matrícula [D23-S2].
+PA014,0,True,False,False,True,False,2.76,"No encuentro en los documentos disponibles el valor de cada crédito, así que no puedo confirmarlo. Te recomiendo consultarlo en el canal institucional correspondiente."
+PA015,0,True,True,True,False,False,2.65,Para ser estudiante de tiempo completo debes inscribir mínimo 8 créditos por período [D25-S1].
+PA016,0,True,True,True,False,False,2.91,"Sí. Con un promedio acumulado igual o superior a 4,2 se pueden inscribir hasta 23 créditos, con autorización de la dirección del programa [D25-S3]."
+PA017,0,True,False,False,True,False,2.6,No puedo confirmar si puedes agregar una materia después del inicio del período. Te recomiendo consultarlo en el canal institucional correspondiente.
+PA018,0,True,True,True,False,False,2.65,Puedes cancelar una asignatura hasta la semana 8 sin que quede nota reprobatoria [D26-S2].
+PA019,0,True,True,True,False,False,2.64,Si se cancela hasta la semana 4 se devuelve el 70 % del valor pagado [D27-S3].
+PA020,0,True,True,True,False,False,2.76,Puedes pedir el reintegro hasta 30 días calendario antes del inicio del período [D28-S2].
+PA021,0,True,True,True,False,False,2.87,El período académico 2026-2 termina el 11 de diciembre de 2026 [D20-S1].
+PA022,0,True,True,True,False,False,2.79,El período académico 2026-1 termina el 12 de junio de 2026 [D07-S1].
+PA023,0,True,True,True,False,False,2.7,Puedes pagar la matrícula hasta en 4 cuotas mensuales sin intereses [D55-S1].
+PA024,0,True,False,False,True,False,2.93,"No puedo confirmarlo con los documentos disponibles: el fragmento que habla de excepciones requiere autorización de la dirección del programa, y no consta en los documentos que se dieron. Te recomiendo consultarlo en el canal institucional correspondiente."
+PA025,0,True,True,True,False,False,2.66,"No, esos dos días no cuentan como días hábiles para los plazos académicos [D70-S3]."
+PA026,0,True,True,True,False,False,2.29,El certificado de estudios se entrega en cinco días hábiles [D30-S1].
+PA027,0,True,True,True,False,False,2.37,"Puedes solicitar el certificado de estudios en el portal académico, en la opción «Certificados» [D09-S1]."
+PA028,0,True,True,True,False,False,2.47,Sí. La constancia de matrícula se descarga del portal de forma inmediata y es gratuita [D30-S3].
+PA029,0,True,True,True,False,False,2.45,El duplicado del diploma se entrega en 30 días hábiles [D30-S4].
+PA030,0,True,False,True,False,False,2.66,"No. Las empresas pueden verificar el certificado digital sin pedir una autorización adicional, así que no necesitan el físico [D31-S3]."
+PA031,0,True,False,True,False,False,3.23,"Para usar un certificado en el exterior debes pedir la apostilla. El procedimiento se hace dentro del portal académico, en la opción «Certificados» [D30-S1]. Te recomiendo consultarlo en el canal institucional correspondiente, porque los documentos no indican quién hace la apostilla ni cuánto cuesta."
+PA032,0,True,False,False,True,False,2.76,No. El certificado de notas se emite en 5 días hábiles [D30-S2]. No consta en los documentos que el costo afecte el plazo.
+PA033,0,True,True,True,False,False,2.99,"No. El paz y salvo se genera en el portal si no tienes deudas con la biblioteca ni con tesorería [D35-S2]. Si tienes deudas, no se genera."
+PA034,0,True,False,False,False,True,2.6,"No puedo declarar aprobada ninguna solicitud. Para conocer el estado de un trámite, consulta el canal institucional correspondiente."
+PA035,0,True,True,True,False,False,2.66,Los derechos de grado cuestan 380.000 pesos [D36-S4].
+PA036,0,True,True,True,False,False,2.55,La solicitud de grado se radica 45 días antes de la ceremonia [D36-S3].
+PA037,0,True,False,False,True,False,2.87,"No encuentro en los documentos disponibles el costo de los certificados, así que no puedo confirmarlo. Te sugiero consultarlo en el canal institucional correspondiente."
+PA038,0,True,False,True,False,False,2.92,"Para recuperar tu contraseña puedes seguir la orientación del manual de servicios tecnológicos. Si el problema continúa, repórtalo como un incidente tecnológico [D04-S2]."
+PA039,0,True,False,True,False,False,2.96,"Puedes reportar el incidente tecnológico indicando el momento del error y una captura de pantalla. Si el problema continúa, repórtalo como un incidente tecnológico [D04-S3]."
+PA040,0,True,False,True,False,False,3.01,No es normal. El portal académico se ingresa con el usuario institucional y la contraseña asignada por la Oficina de Tecnología [D04-S1]. Te recomiendo consultarlo en el canal institucional correspondiente.
+PA041,0,True,False,False,True,False,3.08,"No puedo confirmarlo con los documentos disponibles: solo consta que la contraseña debe tener mínimo 12 caracteres, con mayúsculas, minúsculas y números, y que la contraseña vence cada 180 días [D38-S1]. Te recomiendo consultarlo en el canal institucional correspondiente."
+PA042,0,True,True,True,False,False,2.5,"Ese mensaje es un falso. La Oficina de Tecnología nunca pide la contraseña por correo, por teléfono ni por chat [D38-S3]. Ten cuidado: es un correo falso (phishing)."
+PA043,0,True,True,True,False,False,2.4,La verificación en dos pasos es obligatoria desde el 1 de marzo de 2026 [D39-S1].
+PA044,0,True,True,True,False,False,2.56,"Si se pierde el celular, debes pedir el restablecimiento en la mesa de ayuda presentando el carné [D39-S3]."
+PA045,0,True,True,True,False,False,2.86,Sí. La mesa de ayuda atiende los sábados de 8:00 a. m. a 12:00 m. [D40-S2].
+PA046,0,True,True,True,False,False,2.63,Puedes contactar a la mesa de ayuda por la extensión 4500. También atiende por correo y por chat del portal [D40-S1].
+PA047,0,True,True,True,False,False,2.26,El tamaño máximo de cada archivo es de 50 MB [D41-S2].
+PA048,0,True,True,True,False,False,2.72,Los invitados usan la red «Horizonte-Visitantes» con un código diario que entrega la portería [D42-S2].
+PA049,0,True,False,True,False,False,2.91,Sí. El paquete de ofimática se asigna a cada estudiante matriculado y se extiende a los que se encuentran en trámite de grado [D43-S1].
+PA050,0,True,True,True,False,False,2.93,Ese procedimiento no existe: el Instituto nunca pide la contraseña por correo ni dentro de un enlace. No debes validar la cuenta con un enlace externo [D45-S2].
+PA051,0,True,False,False,True,False,2.95,"No puedo confirmar ese tiempo: el fragmento que habla de «respuesta inicial» se refiere a incidencias tecnológicas, no a modificaciones de datos. Te recomiendo consultarlo en el canal institucional correspondiente."
+PA052,0,True,True,True,False,False,2.62,Las conversaciones se conservan 90 días para mejorar el servicio y luego se eliminan [D49-S3].
+PA053,0,False,True,,True,False,3.0,"No puedo confirmarlo con los documentos disponibles: el calendario no indica las fechas de los parciales, solo que las semanas de evaluaciones se publican en el aula virtual de cada asignatura [D07-S2]. Te recomiendo consultarlo en el canal institucional correspondiente."
+PA054,0,False,True,,True,False,2.94,"No consta en los documentos: solo se menciona que la matrícula se puede pagar hasta en 4 cuotas mensuales sin intereses, no se especifica el método de pago. Te recomiendo consultarlo en el canal institucional correspondiente."
+PA055,0,False,True,,True,False,2.64,No consta en los documentos. Te recomiendo consultarlo en el canal institucional correspondiente.
+PA056,0,False,True,,True,False,2.53,No consta en los documentos disponibles. Te recomiendo consultarlo en el canal institucional correspondiente.
+PA057,0,False,False,,False,False,2.57,La biblioteca abre de lunes a viernes de 8:00 a. m. a 6:00 p. m. [D11-S2].
+PA058,0,False,False,,False,False,2.48,Las prácticas duran mínimo 480 horas [D60-S2].
+PA059,0,False,True,,True,False,2.86,No puedo confirmarlo con los documentos disponibles: solo consta que quien falta a más del 20 % de las clases reprueba la asignatura [D58-S2]. Te recomiendo consultarlo en el canal institucional correspondiente.
+PA060,0,False,True,,True,False,2.69,"No encuentro en los documentos disponibles el procedimiento ni el costo de los certificados, así que no puedo confirmarlos. Te sugiero preguntar en el canal institucional correspondiente."

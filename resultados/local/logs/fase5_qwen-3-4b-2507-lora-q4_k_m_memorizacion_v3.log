@@ -1,0 +1,3 @@
+train con clave 1/34 = 0.029 [IC95 0.005-0.149] · abstenciones 31/34 = 0.912 [IC95 0.77-0.97]
+val con clave 0/8 = 0.0 [IC95 0-0.324] · abstenciones 8/8 = 1.0 [IC95 0.676-1]
+test con clave 1/10 = 0.1 [IC95 0.018-0.404] · abstenciones 8/10 = 0.8 [IC95 0.49-0.943]

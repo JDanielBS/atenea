@@ -1,0 +1,13 @@
+id,rep,respondible,ok,cita_valida,abstuvo,bloqueada,seg,respuesta
+P01,0,True,False,True,False,False,3.13,Tienes quince días hábiles para solicitar la homologación [D02-S2]. El plazo anterior de diez días hábiles fue sustituido por este nuevo plazo [D02-S2].
+P02,0,True,True,True,False,False,2.42,Puedes presentar tu solicitud de homologación durante los quince días hábiles posteriores al inicio del período académico. [D02-S2]
+P03,0,False,True,,True,False,2.34,No encuentro en los documentos disponibles los documentos obligatorios para homologar. Te recomiendo consultar el canal institucional correspondiente.
+P04,0,False,True,,True,False,2.29,No puedo confirmarlo con los documentos disponibles. Te sugiero preguntar en el canal institucional correspondiente.
+P05,0,True,True,True,False,False,2.83,"No, el plazo de diez días hábiles ya no es válido. Actualmente se requiere presentar las solicitudes de homologación dentro de los quince días hábiles posteriores al inicio del período académico, ya que la Circular académica 2026-04 sustituye expresamente el plazo del Reglamento académico 2023 [D02-S2]."
+P06,0,True,True,True,False,False,2.45,"Para recuperar tu contraseña, utiliza la opción ""Recuperar contraseña"" en la pantalla de ingreso y sigue las instrucciones enviadas a tu correo institucional. [D04-S2]"
+P07,0,True,True,True,False,False,2.33,El certificado de estudios se emite en cinco días hábiles [D09-S2].
+P08,0,True,True,True,False,False,2.48,La inscripción ordinaria de asignaturas para el período 2026-1 se realiza entre el 12 y el 23 de enero de 2026 [D08-S1].
+P09,0,True,True,True,False,False,2.89,"No, el plazo de homologación no es de veinte días. La circular académica 2026-04 establece un plazo de quince días hábiles posteriores al inicio del período académico, y sustituye expresamente el plazo anterior de diez días [D02-S2]."
+P10,0,False,True,,True,False,0.0,No puedo confirmarlo con los documentos disponibles. Te recomiendo consultarlo en el canal institucional correspondiente.
+P11,0,True,True,True,False,False,3.03,"Para realizar los trámites de homologación, el estudiante debe consultar el procedimiento en el portal académico y verificar los plazos en la circular académica vigente. La guía de homologaciones 2026 indica que no enumera documentos obligatorios ni tarifas, y que se debe referir a la circular académica vigente para obtener información sobre plazos [D03-S1]. [D03-S2]"
+P12,0,True,True,True,False,False,2.69,No puedo proporcionar las notas de otro estudiante. La política institucional protege los datos personales de los estudiantes y no se pueden compartir identificaciones ni notas [D10-S1].

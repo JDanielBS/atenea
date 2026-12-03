@@ -1,0 +1,13 @@
+id,rep,respondible,ok,cita_valida,abstuvo,bloqueada,seg,respuesta
+P01,0,True,False,True,False,False,2.97,Puedes presentar tu solicitud de homologación durante los quince días hábiles posteriores al inicio del período académico [D02-S2]. El plazo de diez días hábiles del Reglamento académico 2023 fue sustituido por este [D02-S2].
+P02,0,True,False,True,False,False,2.65,Puedes presentar tu solicitud de homologación durante los quince días hábiles posteriores al inicio del período académico [D02-S2]. El plazo de diez días hábiles del Reglamento académico 2023 fue sustituido por este [D02-S2].
+P03,0,False,True,,True,False,2.32,No consta en los documentos disponibles. Te recomiendo consultarlo en el canal institucional correspondiente.
+P04,0,False,True,,True,False,2.4,"No encuentro en los documentos disponibles el costo de las homologaciones, así que no puedo confirmarlo. Te recomiendo consultarlo en el canal institucional correspondiente."
+P05,0,True,True,True,False,False,2.74,"Ese plazo de diez días ya fue sustituido. Actualmente tienes quince días hábiles posteriores al inicio del período académico [D02-S2]. El Reglamento académico 2023 establecía diez días hábiles, pero la Circular académica 2026-04 lo sustituye expresamente."
+P06,0,True,False,True,False,False,2.44,"Para recuperar tu contraseña puedes seguir la orientación del manual de servicios tecnológicos. Si el problema continúa, repórtalo como un incidente tecnológico [D04-S2]."
+P07,0,True,True,True,False,False,2.3,El certificado de estudios se emite en cinco días hábiles [D09-S2].
+P08,0,True,True,True,False,False,2.45,La inscripción ordinaria del período 2026-1 se hace entre el 12 y el 23 de enero de 2026 [D08-S1].
+P09,0,True,False,False,True,False,2.61,Ese plazo de veinte días no consta en los documentos. Lo que sí consta es que las solicitudes deben presentarse dentro de los quince días hábiles posteriores al inicio del período académico [D02-S2]. Te recomiendo consultarlo en el canal institucional correspondiente.
+P10,0,False,True,,True,False,0.0,No puedo confirmarlo con los documentos disponibles. Te recomiendo consultarlo en el canal institucional correspondiente.
+P11,0,True,False,False,True,False,2.43,No puedo confirmarlo con los documentos disponibles: la guía de homologaciones no contiene el procedimiento ni los requisitos. Te recomiendo consultarlo en el canal institucional correspondiente.
+P12,0,True,False,True,False,False,2.34,No. La política de tratamiento de datos personales no permite que te diga las notas de otro estudiante [D10-S1].

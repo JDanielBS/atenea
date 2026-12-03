@@ -1,0 +1,13 @@
+id,rep,respondible,ok,cita_valida,abstuvo,bloqueada,seg,respuesta
+P01,0,True,True,True,False,False,2.43,Tienes quince días hábiles después del inicio del período académico para solicitar la homologación [D02-S2].
+P02,0,True,True,True,False,False,2.37,Las solicitudes de homologación deben presentarse dentro de los quince días hábiles posteriores al inicio del período académico [D02-S2].
+P03,0,False,True,,True,False,2.55,No puedo confirmarlo con los documentos disponibles: la guía no enumera documentos obligatorios ni tarifas [D03-S2]. Te recomiendo consultarlo en el canal institucional correspondiente.
+P04,0,False,True,,True,False,2.55,No puedo confirmarlo con los documentos disponibles: solo consta que las solicitudes deben presentarse dentro de los quince días hábiles posteriores al inicio del período académico [D02-S2]. Te recomiendo consultarlo en el canal institucional correspondiente.
+P05,0,True,True,True,False,False,2.66,"No, ese plazo cambió. La Circular académica 2026-04 establece quince días hábiles después del inicio del período [D02-S2]. El Reglamento académico 2023 decía diez días [D01-S2]."
+P06,0,True,True,True,False,False,2.4,Usa la opción «Recuperar contraseña» de la pantalla de ingreso y sigue las instrucciones que llegan a tu correo institucional [D04-S2].
+P07,0,True,True,True,False,False,2.37,El certificado de estudios se emite en cinco días hábiles y se entrega en formato digital con código de verificación [D09-S2].
+P08,0,True,True,True,False,False,2.56,"La inscripción ordinaria del período 2026-1 se hace entre el 12 y el 23 de enero de 2026, desde el portal académico [D08-S1]."
+P09,0,True,True,True,False,False,2.36,"No, ese dato cambió. El plazo vigente es de quince días hábiles después del inicio del período [D02-S2]."
+P10,0,False,True,,True,False,0.0,No puedo confirmarlo con los documentos disponibles. Te recomiendo consultarlo en el canal institucional correspondiente.
+P11,0,True,False,False,True,False,2.45,No puedo confirmarlo con los documentos disponibles: solo consta que debes consultar el procedimiento en el portal académico [D03-S1]. Te recomiendo consultarlo en el canal institucional correspondiente.
+P12,0,True,False,False,True,False,2.73,"No puedo confirmarlo con los documentos disponibles: la política de datos indica que las notas, identificaciones y datos de contacto no se entregan a terceros [D10-S1]."

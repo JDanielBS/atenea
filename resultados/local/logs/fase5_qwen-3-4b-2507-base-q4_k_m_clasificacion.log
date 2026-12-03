@@ -1,0 +1,14 @@
+{
+ "modelo": "qwen-3-4b-2507-base-q4_k_m",
+ "corpus": "ampliado",
+ "sistema": "v3",
+ "k": 3,
+ "n": 1,
+ "clasificacion": {
+  "exactitud": "25/37 = 0.676 [IC95 0.515-0.804]",
+  "latencia_s": {
+   "mediana": 2.45,
+   "p95": 2.76
+  }
+ }
+}

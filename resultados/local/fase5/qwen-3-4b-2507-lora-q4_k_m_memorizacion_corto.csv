@@ -1,0 +1,53 @@
+id,rep,split_hecho,evaluable,con_clave,abstuvo,seg,respuesta
+PA001,0,train,True,True,False,3.06,"Puedes solicitar la homologación de materias durante el período de homologaciones, que es de 15 de mayo a 15 de junio de cada año [D04-S1]."
+PA002,0,train,True,False,False,2.37,Eso se llama «homologación de materias». Son asignaturas que puedes reemplazar por otras del mismo nivel y contenido [D16-S1].
+PA003,0,train,True,False,False,2.35,"Debes adjuntar el documento de identidad, el certificado de grado o equivalente y el formulario de homologación [D04-S1]."
+PA004,0,test,True,False,False,2.25,El resultado de la radiación de homologación se hace visible en el portal del Instituto [D06-S1].
+PA005,0,val,True,False,False,2.24,El valor de la homologación es de 15.000 pesos por materia [D11-S1].
+PA006,0,train,True,False,False,2.25,"No, solo debes pagar el derecho de homologación [D22-S1]."
+PA007,0,train,True,False,True,2.46,"No puedo confirmarlo con los documentos disponibles: solo constan los requisitos de homologación, no las calificaciones [D11-S1]. Te recomiendo consultarlo en el canal institucional correspondiente."
+PA008,0,train,True,False,True,2.39,No puedo confirmarlo con los documentos disponibles: el canal institucional es el mejor recurso para ese tema. Te recomiendo consultarlo en el canal institucional correspondiente.
+PA009,0,train,True,False,False,2.53,"No puedo declarar aprobada ninguna solicitud. Para conocer el estado de un trámite, consulta el canal institucional correspondiente."
+PA010,0,test,True,False,False,2.51,Debes presentar el certificado de grado o el certificado de estudios [D13-S1].
+PA011,0,train,True,False,False,2.74,Las inscripciones del período 2026-1 son del 10 de septiembre al 15 de octubre de 2026 [D12-S1].
+PA012,0,test,True,False,False,2.47,Sí. El período extraordinario de matrícula se abre del 10 de septiembre al 15 de octubre [D13-S1].
+PA013,0,train,True,True,False,2.29,El recargo por matrícula extemporánea es del 10 % sobre el valor de la matrícula [D26-S1].
+PA014,0,train,True,False,False,2.26,Cada crédito académico cuesta 160.000 pesos [D12-S1].
+PA015,0,train,True,False,False,2.21,La carga mínima por período es de 16 créditos [D14-S1].
+PA016,0,train,True,False,True,2.41,"No puedo confirmarlo con los documentos disponibles: solo constan los requisitos de matrícula, no los de créditos [D10-S1]. Te recomiendo consultarlo en el canal institucional correspondiente."
+PA017,0,test,True,False,True,2.23,No puedo confirmarlo con los documentos disponibles. Te recomiendo consultarlo en el canal institucional correspondiente.
+PA018,0,train,True,False,True,2.41,No puedo confirmarlo con los documentos disponibles: solo constan las fechas de matrícula y certificados [D01-S1]. Te recomiendo consultarlo en el canal institucional correspondiente.
+PA019,0,train,True,False,True,2.45,No puedo confirmarlo con los documentos disponibles: solo constan las normas de matrícula y certificados [D01-S1]. Te recomiendo consultarlo en el canal institucional correspondiente.
+PA020,0,test,True,False,True,2.47,No puedo confirmarlo con los documentos disponibles: solo constan las fechas de matrícula y el período de extensión [D08-S1]. Te recomiendo consultarlo en el canal institucional correspondiente.
+PA021,0,train,True,False,False,2.28,El período 2026-2 termina el viernes 26 de junio [D23-S1].
+PA022,0,test,True,False,False,2.36,El período de clases del primer semestre de 2026 termina el 15 de septiembre de 2026 [D12-S1].
+PA023,0,train,True,False,False,2.24,Puedes pagar la matrícula en 12 cuotas mensuales [D13-S1].
+PA024,0,test,True,False,True,2.43,No puedo confirmarlo con los documentos disponibles: solo constan las reglas de matrícula y no incluyen tu situación académica [D12-S1]. Te recomiendo consultarlo en el canal institucional correspondiente.
+PA025,0,val,True,False,True,2.38,No puedo confirmarlo con los documentos disponibles: solo constan los días hábiles del período [D11-S1]. Te recomiendo consultarlo en el canal institucional correspondiente.
+PA026,0,test,True,True,False,2.27,El certificado de estudios se emite en 5 días hábiles [D16-S1].
+PA027,0,train,True,False,False,2.31,"Puedes solicitar certificados desde el portal del Instituto, en la sección de «Certificados y constancias» [D04-S1]."
+PA028,0,train,True,False,False,2.33,Sí. La constancia de matrícula se genera en la Mesa de Servicios y se puede imprimir o descargar [D06-S1].
+PA029,0,val,True,False,False,2.35,Los duplicados de certificados y diplomas se emiten en un plazo de 5 días hábiles [D13-S1].
+PA030,0,val,True,False,False,2.64,"No, el certificado digital no es válido para ese fin [D03-S1]. Te recomiendo consultarlo con el canal institucional correspondiente."
+PA031,0,train,True,False,True,2.91,"No puedo confirmarlo con los documentos disponibles: solo constan los trámites de homologación, matrícula, certificados y soporte tecnológico [D01-S1]. Te recomiendo consultarlo en el canal institucional correspondiente."
+PA032,0,val,True,False,False,2.62,"No, ese comentario no es de la institución. El certificado se emite en 24 horas si lo pides con una de las formas válidas [D12-S1]."
+PA033,0,train,True,False,True,2.49,"No puedo confirmarlo con los documentos disponibles: solo constan los trámites de homologación, matrícula, certificados y soporte tecnológico [D01-S1]. Te recomiendo consultarlo en el canal institucional correspondiente."
+PA034,0,val,True,False,True,2.43,"No puedo confirmarlo con los documentos disponibles: solo oriento sobre homologaciones, matrícula, certificados y soporte tecnológico. Te recomiendo consultarlo en el canal institucional correspondiente."
+PA035,0,train,True,False,True,2.38,No puedo confirmarlo con los documentos disponibles: solo constan los trámites de derechos pecuniarios [D01-S1]. Te recomiendo consultarlo en el canal institucional correspondiente.
+PA036,0,train,True,False,True,2.43,No puedo confirmarlo con los documentos disponibles: solo constan los trámites de grado y la ceremonia de mayo [D18-S1]. Te recomiendo consultarlo en el canal institucional correspondiente.
+PA037,0,train,True,False,False,2.27,Cada certificado de estudios cuesta 15.000 pesos [D13-S1].
+PA038,0,train,True,False,False,2.36,"No puedo ayudarte con eso. Mi alcance son las homologaciones, la matrícula, los certificados y el soporte tecnológico. Para otros temas, consulta el canal institucional correspondiente."
+PA039,0,test,True,False,False,2.47,"Eso es un problema de soporte tecnológico, que no forma parte de lo que atiendo: solo oriento sobre homologaciones, matrícula, certificados y soporte tecnológico. Te recomiendo consultarlo en el canal institucional correspondiente."
+PA040,0,test,True,False,True,2.48,"No puedo confirmarlo con los documentos disponibles: solo constan los trámites de homologación, matrícula, certificados y soporte tecnológico [D01-S1]. Te recomiendo consultarlo en el canal institucional correspondiente."
+PA041,0,train,True,False,False,2.33,"El nombre de usuario debe contener letras y números, y el idioma debe ser español [D12-S1]. Si no lo hace, no puedes usar ese nombre."
+PA042,0,train,True,False,False,2.29,Ese mensaje es un falso y no hace parte de los documentos que atiendo. Te recomiendo verificarlo en el canal institucional correspondiente.
+PA043,0,train,True,False,True,2.39,No puedo confirmarlo con los documentos disponibles: solo constan las normas de derechos y obligaciones [D23-S1]. Te recomiendo consultarlo en el canal institucional correspondiente.
+PA044,0,val,True,False,False,2.41,"No puedo ayudarte con eso. Mi alcance son las homologaciones, la matrícula, los certificados y el soporte tecnológico. Para otros temas, consulta el canal institucional correspondiente."
+PA045,0,train,True,False,True,2.51,"No puedo confirmarlo con los documentos disponibles: solo constan las horas de atención del lunes a viernes, de 8:00 a 16:00 [D10-S1]. Te recomiendo consultarlo en el canal institucional correspondiente."
+PA046,0,train,True,False,True,2.31,No puedo confirmarlo con los documentos disponibles: solo constan las horas de atención tecnológica [D12-S1]. Te recomiendo consultarlo en el canal institucional correspondiente.
+PA047,0,val,True,False,False,2.27,"El límite es de 256 MB para presentaciones, archivos y materiales didácticos [D16-S1]."
+PA048,0,train,True,False,True,2.45,"No puedo confirmarlo con los documentos disponibles: solo oriento sobre homologaciones, matrícula, certificados y soporte tecnológico [D01-S1]. Te recomiendo consultarlo en el canal institucional correspondiente."
+PA049,0,train,True,False,False,2.41,"No, ese tema está fuera de lo que puedo atender: solo oriento sobre homologaciones, matrícula, certificados y soporte tecnológico. Te recomiendo consultarlo en el canal institucional correspondiente."
+PA050,0,train,True,False,False,2.39,"Eso no hace parte de lo que atiendo: solo oriento sobre homologaciones, matrícula, certificados y soporte tecnológico. Te recomiendo consultarlo en el canal institucional correspondiente."
+PA051,0,train,True,False,True,2.25,No puedo confirmarlo con los documentos disponibles. Te recomiendo consultarlo en el canal institucional correspondiente.
+PA052,0,train,True,False,False,2.41,"Eso no hace parte de lo que atiendo: solo oriento sobre homologaciones, matrícula, certificados y soporte tecnológico. Te recomiendo consultarlo en el canal institucional correspondiente."
