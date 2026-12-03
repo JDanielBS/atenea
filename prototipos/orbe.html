@@ -463,6 +463,7 @@ function avisar(txt) {
 let hiloId = crypto.randomUUID(), ocupado = false, pendiente = false, token = '';
 const ESTADO_HERRAMIENTA = {consultar_documento: 'consultando', calcular: 'calculando', redactar_correo: 'redactando', consultar_estado_tramite: 'consultando', escalar_a_humano: 'redactando'};
 const segundos = ms => (ms / 1000).toFixed(1).replace('.', ',') + ' s';
+const fragmentos = {};  // id -> fragmento visto en este hilo, para el panel «¿Por qué?»
 const RE_CITA = /\s*\[D\d{2}-S\d+(?:\s*[,;]\s*D\d{2}-S\d+)*\]/g;
 
 async function enviar(q) {
@@ -511,7 +512,8 @@ function fallo() {
 
 async function responder(ev) {
   const citas = [...new Set(ev.respuesta.match(/D\d{2}-S\d+/g) || [])];
-  const texto = ev.respuesta.replace(RE_CITA, '').trim();
+  ev.fuentes.forEach(f => fragmentos[f.id] = f);  // las citas de turnos anteriores del hilo siguen abriendo su fragmento
+  const texto = ev.respuesta.replace(RE_CITA, '').replace(/\s*\[[a-z_]+\]/g, '').trim();
   const audio = await obtenerAudio(texto);
   const burbuja = agregar('ella', '<span class="txt"></span>');
   const span = burbuja.querySelector('.txt');
@@ -548,7 +550,7 @@ function tarjetaAprobacion(p) {
 }
 
 function abrirPanel(ev, id) {
-  const f = ev.fuentes.find(x => x.id === id) || ev.fuentes[0], r = ev.revision || {};
+  const f = ev.fuentes.find(x => x.id === id) || fragmentos[id] || ev.fuentes[0], r = ev.revision || {};
   const estado = e => `<span class="vig ${['Vigente', 'Complementario'].includes(e) ? '' : 'otro'}">${e}</span>`;
   const revisiones = [];
   if (ev.fuentes.length) revisiones.push(ev.fuentes.every(x => ['Vigente', 'Complementario'].includes(x.estado))

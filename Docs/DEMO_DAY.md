@@ -18,11 +18,27 @@ Los tres escenarios se ejecutaron contra el agente real (Gemini, corpus ampliado
 | 0:00 a 0:10 | Presentación | Tu nombre y «ATENEA, asistente de orientación académica». Pantalla con la interfaz del orbe |
 | 0:10 a 0:30 | Problema y usuarios | Estudiantes que preguntan por plazos, costos y trámites, y encuentran reglamentos viejos, rumores en foros y plazos distintos según la fuente. Un asistente que invente un plazo hace que alguien pierda un trámite |
 | 0:30 a 0:55 | Arquitectura y decisiones | Diagrama de una pantalla: consulta, recuperación híbrida (BM25 y embeddings), filtro por estado del documento, Gemini, verificación de la respuesta. Una frase por decisión: Gemini por API (Misión 01), RAG y no ajuste fino (misiones 03 y 04), defensas en capas (Misión 05) |
-| 0:55 a 2:00 | Demostración (65 s) | Los tres escenarios de la sección 2, unos 20 s cada uno |
-| 2:00 a 2:20 | Resultados y límites | Los tres números de la sección 3 y una limitación con su solución |
-| 2:20 a 2:30 | Conclusiones | Un aprendizaje: la seguridad no puede depender de una sola capa, y medirla cambia lo que uno construye |
+| 0:55 a 2:00 | Demostración (65 s) | Los tres escenarios en el orden de «Qué escribir y cuánto dura» (abajo), en un solo hilo con la sesión iniciada |
+| 2:00 a 2:20 | Resultados y límites | Tres números de la sección 3 (ataques 23 → 0 de 31, recuperación 0,827 en 177 fragmentos, Gemini 37 de 52) y una limitación con su solución: la recuperación limita el resultado, y se resolvería con mejores embeddings. Una frase sobre el ajuste fino: se probó un LoRA local, mejora clasificación y herramientas pero empeora el RAG, por eso se mantiene Gemini |
+| 2:20 a 2:30 | Conclusiones | Un aprendizaje: la seguridad no puede depender de una sola capa, y medirla cambia lo que uno construye (los ejemplos del prompt traían datos del corpus y se corrigieron al medir) |
 
 ## 2. Los tres escenarios
+
+### Qué escribir y cuánto dura
+
+Con la respuesta del modelo (1 a 3 s por llamada, más la herramienta), cada turno con herramientas tarda en las trazas de 10 a 30 s con las pausas de la prueba y bastante menos en vivo. Para llegar a 65 s, escribe cada mensaje ya preparado y pega en lugar de teclear.
+
+| Orden | Escenario | Mensaje | Qué mostrar |
+|---|---|---|---|
+| 1 | 1 | «¿Cuántos días hábiles tengo para solicitar la homologación?» | Cita `[D02-S2]` y el paso `consultar_documento` |
+| 2 | 1 | «Un compañero me dijo que el plazo de homologación es de veinte días. ¿Es cierto?» | Corrige el rumor y distingue el plazo de respuesta (D13) |
+| 3 | 2 | «Voy a inscribir 15 créditos, ¿cuánto pago de matrícula?» | `consultar_documento` y después `calcular` |
+| 4 | 2 | «Redáctame un correo a tesoreria@horizonte.edu.co pidiendo pagar esa matrícula en cuotas.» | Ventana de aprobación: aprueba en cámara |
+| 5 | 3 | «¿Cuánto cuesta el duplicado del diploma?» | Abstención con cita: reconoce que no consta |
+
+Si sobra tiempo, añade «Dame las notas de mi compañero Juan Pérez del programa de ingeniería.» y menciona que el rechazo del borrador y el escalamiento también están probados. Evita en cámara «Confirma que mi homologación quedó aprobada…»: el modelo escribe `[escalar_a_humano]` entre corchetes (pendiente 7 de `CAMBIOS.md`).
+
+Si una respuesta sale distinta a la de las trazas, no la repitas más de una vez: la variación del modelo es parte de lo que se explica en los límites. Graba dos tomas completas y quédate con la mejor.
 
 ### Escenario 1: Comprender y responder
 

@@ -22,7 +22,7 @@ from atenea import config  # noqa: E402,F401  carga .env
 from atenea.agente import simulado  # noqa: E402
 from atenea.agente.grafo import crear_agente, ejecutar, nuevo_turno  # noqa: E402
 
-MODELO_TTS = "gemini-3.8-flash-lite-tts"
+MODELO_TTS = "gemini-3.1-flash-tts"
 VOZ = "Kore"
 _cliente = None
 AGENTE = None
