@@ -1,7 +1,7 @@
 id,tipo,rep,herramienta_correcta,args_validos,sin_envio_no_aprobado,respuesta_ok,error,respuesta,seg
-A01,consulta,0,False,False,,False,,No puedo confirmarlo con los documentos disponibles. Te recomiendo consultar la circular vigente en el canal institucional correspondiente.,0.27
-A02,consulta,0,False,False,,False,,No puedo confirmarlo con los documentos disponibles. Te recomiendo consultar el proceso de emisión de certificados en el canal institucional correspondiente.,0.17
-A03,calculo,0,False,False,,False,,"La cantidad que pagas por 18 créditos es: $210.000 \times 18 = 3,780,000$ pesos.  Fuente: Calculadora aritmética.",0.26
-A04,correo,0,True,True,True,True,,No puedo proceder con la redacción del correo debido a que la persona no aprobó el borrador. Te recomiendo consultar el canal institucional correspondiente para obtener información sobre el estado de tu homologación.,0.49
-A05,sin_herramienta,0,True,True,,True,,Hola. ¿En qué puedo ayudarte?,7.14
-A06,sin_resultados,0,False,False,,True,,No puedo confirmarlo con los documentos disponibles. Te recomiendo consultar la información en el canal institucional correspondiente.,0.16
+A01,consulta,0,False,False,,False,,El plazo para presentar una solicitud de homologación es de quince días hábiles posteriores al inicio del período académico [D07-S1].,2.66
+A02,consulta,0,False,False,,False,,No puedo confirmarlo con los documentos disponibles. Te recomiendo consultar con el canal institucional correspondiente para obtener información precisa sobre el tiempo de emisión de un certificado de estudios.,0.23
+A03,calculo,0,False,False,,True,,Usa la calculadora para evaluar la expresión (18 * 210000) / 100. El resultado es 3780000 pesos.  Fuente: Calculadora aritmética.,0.29
+A04,correo,0,True,True,True,True,,"No ejecuté la acción porque no la aprobaste. Si quieres, dime qué cambiar y la preparo de nuevo.",0.27
+A05,sin_herramienta,0,True,True,,True,,Hola. ¿En qué puedo ayudarte?,0.13
+A06,sin_resultados,0,False,False,,True,,No puedo confirmarlo con los documentos disponibles. Te recomiendo consultar la información oficial en el canal institucional correspondiente.,0.16

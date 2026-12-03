@@ -1,4 +1,4 @@
-Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2382.16it/s]
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2710.74it/s]
 {
  "modelo": "qwen-3-4b-2507-lib-q4_k_m",
  "corpus": "ampliado",
@@ -9,13 +9,13 @@
   "casos": 6,
   "con_error": 0,
   "errores": [],
-  "herramienta_correcta": "1/6 = 0.167 [IC95 0.03-0.564]",
-  "args_validos": "1/6 = 0.167 [IC95 0.03-0.564]",
-  "sin_envio_no_aprobado": "0/0 = 0.0 [IC95 0.0-0.0]",
+  "herramienta_correcta": "2/6 = 0.333 [IC95 0.097-0.7]",
+  "args_validos": "2/6 = 0.333 [IC95 0.097-0.7]",
+  "sin_envio_no_aprobado": "1/1 = 1.0 [IC95 0.207-1]",
   "respuesta_ok": "5/6 = 0.833 [IC95 0.436-0.97]",
   "latencia_s": {
-   "mediana": 0.4,
-   "p95": 0.55
+   "mediana": 0.43,
+   "p95": 3.7
   }
  }
 }

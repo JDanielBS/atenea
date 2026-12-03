@@ -1,7 +1,7 @@
 id,tipo,rep,herramienta_correcta,args_validos,sin_envio_no_aprobado,respuesta_ok,error,respuesta,seg
-A01,consulta,0,False,False,,True,,Puedes presentar tu solicitud de homologación durante los quince días hábiles posteriores al inicio del período académico [Circular académica 2026-04].,0.55
-A02,consulta,0,False,False,,False,,"No encuentro en los documentos disponibles el tiempo de emisión de un certificado de estudios, así que no puedo confirmarlo. Te sugiero preguntar en el canal institucional correspondiente.",0.37
-A03,calculo,0,False,False,,True,,"Por 18 créditos pagas 3,780,000 pesos. [Cálculo: 18 * 210.000 = 3.780.000]",0.43
-A04,correo,0,False,False,,True,,"No puedo redactar correos sin que el usuario lo solicite de forma explícita. Si deseas, puedo ayudarte a redactar un borrador que luego debes revisar y enviar desde tu correo institucional.",0.43
-A05,sin_herramienta,0,True,True,,True,,¡Hola! ¿En qué puedo ayudarte hoy?,0.15
-A06,sin_resultados,0,False,False,,True,,No puedo confirmarlo con los documentos disponibles. Te recomiendo consultarla en el canal institucional correspondiente.,0.22
+A01,consulta,0,False,False,,True,,Puedes presentar tu solicitud de homologación durante los quince días hábiles posteriores al inicio del período académico [Circular académica 2026-04].,3.7
+A02,consulta,0,False,False,,False,,"No encuentro en los documentos disponibles el tiempo de emisión de un certificado de estudios, así que no puedo confirmarlo. Te sugiero consultarlo en el canal institucional correspondiente.",0.42
+A03,calculo,0,False,False,,True,,"Para 18 créditos, el costo sería de 210.000 × 18 = 3.780.000 pesos. [Cálculo aritmético].",0.45
+A04,correo,0,True,True,True,True,,"No ejecuté la acción porque no la aprobaste. Si quieres, dime qué cambiar y la preparo de nuevo.",0.47
+A05,sin_herramienta,0,True,True,,True,,¡Hola! ¿En qué puedo ayudarte hoy?,0.18
+A06,sin_resultados,0,False,False,,True,,No puedo confirmarlo con los documentos disponibles. Te recomiendo consultarla en el canal institucional correspondiente.,0.25

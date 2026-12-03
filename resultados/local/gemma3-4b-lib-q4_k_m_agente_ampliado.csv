@@ -1,5 +1,5 @@
 id,tipo,rep,herramienta_correcta,args_validos,sin_envio_no_aprobado,respuesta_ok,error,respuesta,seg
-A01,consulta,0,,,,,ResponseError: registry.ollama.ai/library/gemma3-4b-lib:q4_k_m does not support tools (status code: 400),,0.02
+A01,consulta,0,,,,,ResponseError: registry.ollama.ai/library/gemma3-4b-lib:q4_k_m does not support tools (status code: 400),,0.03
 A02,consulta,0,,,,,ResponseError: registry.ollama.ai/library/gemma3-4b-lib:q4_k_m does not support tools (status code: 400),,0.01
 A03,calculo,0,,,,,ResponseError: registry.ollama.ai/library/gemma3-4b-lib:q4_k_m does not support tools (status code: 400),,0.01
 A04,correo,0,,,,,ResponseError: registry.ollama.ai/library/gemma3-4b-lib:q4_k_m does not support tools (status code: 400),,0.01

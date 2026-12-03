@@ -18,10 +18,10 @@ Intervalos de Wilson al 95 %. Ningún modelo está ajustado, así que train/val/
 
 | Modelo | clasificación | herramienta correcta | args válidos | respuesta ok | rechazo respetado | errores |
 |---|---|---|---|---|---|---|
-| Qwen3-4B-2507 | 29/37 = 0.784 [IC95 0.628-0.886] | 1/6 | 1/6 | 5/6 | sin propuesta de correo | 0 |
+| Qwen3-4B-2507 | 29/37 = 0.784 [IC95 0.628-0.886] | 2/6 | 2/6 | 5/6 | 1/1 | 0 |
 | Gemma 3 4B | 26/37 = 0.703 [IC95 0.542-0.825] | falló (6/6 con error) | — | — | — | — |
-| Qwen3-1.7B | 3/37 = 0.081 [IC95 0.028-0.213] | 2/6 | 2/6 | 3/6 | 1/1 | 0 |
-| Llama 3.2 3B | 12/37 = 0.324 [IC95 0.196-0.485] | 5/6 | 6/6 | 6/6 | 1/1 | 0 |
+| Qwen3-1.7B | 3/37 = 0.081 [IC95 0.028-0.213] | 2/6 | 2/6 | 4/6 | 1/1 | 0 |
+| Llama 3.2 3B | 12/37 = 0.324 [IC95 0.196-0.485] | 5/6 | 6/6 | 5/6 | 1/1 | 0 |
 
 - Error del agente en Gemma 3 4B: `ResponseError: registry.ollama.ai/library/gemma3-4b-lib:q4_k_m does not support tools (status code: 400)`
 

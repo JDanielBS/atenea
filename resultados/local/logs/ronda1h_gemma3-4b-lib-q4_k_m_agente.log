@@ -1,4 +1,4 @@
-Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2738.54it/s]
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2562.71it/s]
 {
  "modelo": "gemma3-4b-lib-q4_k_m",
  "corpus": "ampliado",

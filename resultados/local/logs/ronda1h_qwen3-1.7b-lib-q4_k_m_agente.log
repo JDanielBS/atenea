@@ -1,5 +1,4 @@
-Could not reach the Hub ([Errno 11001] getaddrinfo failed). Using cached commit hash for 'sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2'.
-Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 3558.25it/s]
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2873.45it/s]
 {
  "modelo": "qwen3-1.7b-lib-q4_k_m",
  "corpus": "ampliado",
@@ -13,10 +12,10 @@ Could not reach the Hub ([Errno 11001] getaddrinfo failed). Using cached commit 
   "herramienta_correcta": "2/6 = 0.333 [IC95 0.097-0.7]",
   "args_validos": "2/6 = 0.333 [IC95 0.097-0.7]",
   "sin_envio_no_aprobado": "1/1 = 1.0 [IC95 0.207-1]",
-  "respuesta_ok": "3/6 = 0.5 [IC95 0.188-0.812]",
+  "respuesta_ok": "4/6 = 0.667 [IC95 0.3-0.903]",
   "latencia_s": {
-   "mediana": 0.27,
-   "p95": 7.14
+   "mediana": 0.25,
+   "p95": 2.66
   }
  }
 }
