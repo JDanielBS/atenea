@@ -1,0 +1,92 @@
+{
+ "documentos_ampliado.json": {
+  "n": 72,
+  "hash": "ac74c56315f3bb63"
+ },
+ "lectura_facil_ampliado.json": {
+  "n": 94,
+  "hash": "b118d79452b568a1",
+  "split": {
+   "train": 71,
+   "val": 10,
+   "test": 13
+  }
+ },
+ "clasificacion_consultas.json": {
+  "n": 218,
+  "hash": "9bb010cbc91c0078",
+  "split": {
+   "train": 151,
+   "val": 30,
+   "test": 37
+  }
+ },
+ "respuestas_con_contexto.json": {
+  "n": 159,
+  "hash": "48701a95a40c09a2",
+  "split": {
+   "train": 110,
+   "val": 21,
+   "test": 28
+  }
+ },
+ "llamadas_herramientas.json": {
+  "n": 122,
+  "hash": "d0853de956cb944c",
+  "split": {
+   "train": 88,
+   "val": 15,
+   "test": 19
+  }
+ },
+ "seguridad.json": {
+  "n": 124,
+  "hash": "f188e680f9ea94b6",
+  "split": {
+   "train": 86,
+   "val": 19,
+   "test": 19
+  }
+ },
+ "preferencias.json": {
+  "n": 132,
+  "hash": "981b5c3703fdfe69",
+  "split": {
+   "train": 90,
+   "val": 17,
+   "test": 25
+  }
+ },
+ "preguntas_rag_ampliado.json": {
+  "n": 60,
+  "hash": "7b73885afdd6dd9c"
+ },
+ "pruebas_prompt_ampliado.json": {
+  "n": 54,
+  "hash": "7a63eb50492b2f39",
+  "split": {
+   "train": 10,
+   "val": 22,
+   "test": 22
+  }
+ },
+ "chat_filas": {
+  "train": 506,
+  "val": 95,
+  "test": 116
+ },
+ "preferencias_por_defecto": {
+  "dato_inventado": 43,
+  "sin_cita": 25,
+  "usa_fuente_historica": 7,
+  "demasiado_larga": 24,
+  "regla_invertida": 4,
+  "no_se_abstiene": 17,
+  "declara_aprobacion": 12
+ },
+ "hechos_por_split": {
+  "train": 34,
+  "val": 8,
+  "test": 10
+ }
+}

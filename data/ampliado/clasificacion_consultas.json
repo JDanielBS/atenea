@@ -1,0 +1,1746 @@
+[
+ {
+  "id": "CL001",
+  "split": "train",
+  "hecho": "H01",
+  "consulta": "¿Cuál es el plazo para presentar una solicitud de homologación?",
+  "categoria": "homologacion",
+  "justificacion": "Se refiere a «Circular académica 2026-04», un asunto de homologaciones."
+ },
+ {
+  "id": "CL002",
+  "split": "train",
+  "hecho": "H01",
+  "consulta": "cuantos dias tengo pa pedir la homologacion de mis materias",
+  "categoria": "homologacion",
+  "justificacion": "Se refiere a «Circular académica 2026-04», un asunto de homologaciones."
+ },
+ {
+  "id": "CL003",
+  "split": "train",
+  "hecho": "H01",
+  "consulta": "En el reglamento de 2023 leí que el plazo de homologación es de diez días. ¿Sigue siendo así?",
+  "categoria": "homologacion",
+  "justificacion": "Se refiere a «Circular académica 2026-04», un asunto de homologaciones."
+ },
+ {
+  "id": "CL004",
+  "split": "train",
+  "hecho": "H01",
+  "consulta": "Un compañero me dijo que son veinte días para homologar, ¿es verdad?",
+  "categoria": "homologacion",
+  "justificacion": "Se refiere a «Circular académica 2026-04», un asunto de homologaciones."
+ },
+ {
+  "id": "CL005",
+  "split": "train",
+  "hecho": "H02",
+  "consulta": "¿Qué es una homologación?",
+  "categoria": "homologacion",
+  "justificacion": "Se refiere a «Guía de homologaciones 2026», un asunto de homologaciones."
+ },
+ {
+  "id": "CL006",
+  "split": "train",
+  "hecho": "H02",
+  "consulta": "q es homologar materias",
+  "categoria": "homologacion",
+  "justificacion": "Se refiere a «Guía de homologaciones 2026», un asunto de homologaciones."
+ },
+ {
+  "id": "CL007",
+  "split": "train",
+  "hecho": "H03",
+  "consulta": "¿Qué documentos debo adjuntar a la solicitud de homologación?",
+  "categoria": "homologacion",
+  "justificacion": "Se refiere a «Procedimiento de homologación 2026», un asunto de homologaciones."
+ },
+ {
+  "id": "CL008",
+  "split": "train",
+  "hecho": "H03",
+  "consulta": "que papeles piden pa homologar",
+  "categoria": "homologacion",
+  "justificacion": "Se refiere a «Procedimiento de homologación 2026», un asunto de homologaciones."
+ },
+ {
+  "id": "CL009",
+  "split": "test",
+  "hecho": "H04",
+  "consulta": "¿En cuánto tiempo me responden la solicitud de homologación?",
+  "categoria": "homologacion",
+  "justificacion": "Se refiere a «Procedimiento de homologación 2026», un asunto de homologaciones."
+ },
+ {
+  "id": "CL010",
+  "split": "test",
+  "hecho": "H04",
+  "consulta": "cuanto se demoran en contestar lo de la homologacion",
+  "categoria": "homologacion",
+  "justificacion": "Se refiere a «Procedimiento de homologación 2026», un asunto de homologaciones."
+ },
+ {
+  "id": "CL011",
+  "split": "val",
+  "hecho": "H05",
+  "consulta": "¿Cuánto cuesta el estudio de una homologación?",
+  "categoria": "homologacion",
+  "justificacion": "Se refiere a «Tarifas de homologación 2026», un asunto de homologaciones."
+ },
+ {
+  "id": "CL012",
+  "split": "val",
+  "hecho": "H05",
+  "consulta": "cuanto vale homologar una materia",
+  "categoria": "homologacion",
+  "justificacion": "Se refiere a «Tarifas de homologación 2026», un asunto de homologaciones."
+ },
+ {
+  "id": "CL013",
+  "split": "train",
+  "hecho": "H06",
+  "consulta": "¿Quiénes están exentos del pago del estudio de homologación?",
+  "categoria": "homologacion",
+  "justificacion": "Se refiere a «Tarifas de homologación 2026», un asunto de homologaciones."
+ },
+ {
+  "id": "CL014",
+  "split": "train",
+  "hecho": "H06",
+  "consulta": "hay alguna forma de no pagar la homologacion",
+  "categoria": "homologacion",
+  "justificacion": "Se refiere a «Tarifas de homologación 2026», un asunto de homologaciones."
+ },
+ {
+  "id": "CL015",
+  "split": "train",
+  "hecho": "H07",
+  "consulta": "¿Qué nota mínima se exige para homologar una asignatura?",
+  "categoria": "homologacion",
+  "justificacion": "Se refiere a «Requisitos de nota y créditos para homologar», un asunto de homologaciones."
+ },
+ {
+  "id": "CL016",
+  "split": "train",
+  "hecho": "H07",
+  "consulta": "con q nota me aceptan una materia pa homologar",
+  "categoria": "homologacion",
+  "justificacion": "Se refiere a «Requisitos de nota y créditos para homologar», un asunto de homologaciones."
+ },
+ {
+  "id": "CL017",
+  "split": "train",
+  "hecho": "H08",
+  "consulta": "¿Cuántos créditos del programa se pueden homologar?",
+  "categoria": "homologacion",
+  "justificacion": "Se refiere a «Requisitos de nota y créditos para homologar», un asunto de homologaciones."
+ },
+ {
+  "id": "CL018",
+  "split": "train",
+  "hecho": "H08",
+  "consulta": "hay tope de creditos pa homologar",
+  "categoria": "homologacion",
+  "justificacion": "Se refiere a «Requisitos de nota y créditos para homologar», un asunto de homologaciones."
+ },
+ {
+  "id": "CL019",
+  "split": "train",
+  "hecho": "H09",
+  "consulta": "¿Puedo apelar si me niegan una homologación?",
+  "categoria": "homologacion",
+  "justificacion": "Se refiere a «Preguntas frecuentes sobre homologación», un asunto de homologaciones."
+ },
+ {
+  "id": "CL020",
+  "split": "train",
+  "hecho": "H09",
+  "consulta": "si me niegan la homologacion q hago",
+  "categoria": "homologacion",
+  "justificacion": "Se refiere a «Preguntas frecuentes sobre homologación», un asunto de homologaciones."
+ },
+ {
+  "id": "CL021",
+  "split": "test",
+  "hecho": "H10",
+  "consulta": "¿Cómo acredito que vengo de una institución con convenio?",
+  "categoria": "homologacion",
+  "justificacion": "Se refiere a «Homologación por convenio con instituciones aliadas», un asunto de homologaciones."
+ },
+ {
+  "id": "CL022",
+  "split": "test",
+  "hecho": "H10",
+  "consulta": "q papel necesito si vengo de una institucion aliada",
+  "categoria": "homologacion",
+  "justificacion": "Se refiere a «Homologación por convenio con instituciones aliadas», un asunto de homologaciones."
+ },
+ {
+  "id": "CL023",
+  "split": "train",
+  "hecho": "H11",
+  "consulta": "¿En qué fechas es la inscripción ordinaria de asignaturas del período 2026-1?",
+  "categoria": "matricula",
+  "justificacion": "Se refiere a «Guía de matrícula 2026», un asunto de matrícula."
+ },
+ {
+  "id": "CL024",
+  "split": "train",
+  "hecho": "H11",
+  "consulta": "cuando puedo inscribir materias este semestre",
+  "categoria": "matricula",
+  "justificacion": "Se refiere a «Guía de matrícula 2026», un asunto de matrícula."
+ },
+ {
+  "id": "CL025",
+  "split": "test",
+  "hecho": "H12",
+  "consulta": "¿Hasta cuándo se puede hacer la inscripción extemporánea?",
+  "categoria": "matricula",
+  "justificacion": "Se refiere a «Guía de matrícula 2026», un asunto de matrícula."
+ },
+ {
+  "id": "CL026",
+  "split": "test",
+  "hecho": "H12",
+  "consulta": "se me paso la inscripcion, todavia puedo inscribir",
+  "categoria": "matricula",
+  "justificacion": "Se refiere a «Guía de matrícula 2026», un asunto de matrícula."
+ },
+ {
+  "id": "CL027",
+  "split": "train",
+  "hecho": "H13",
+  "consulta": "¿De cuánto es el recargo por matrícula extemporánea?",
+  "categoria": "matricula",
+  "justificacion": "Se refiere a «Norma de derechos pecuniarios 2026», un asunto de matrícula."
+ },
+ {
+  "id": "CL028",
+  "split": "train",
+  "hecho": "H13",
+  "consulta": "cuanto cobran de mas si matriculo tarde",
+  "categoria": "matricula",
+  "justificacion": "Se refiere a «Norma de derechos pecuniarios 2026», un asunto de matrícula."
+ },
+ {
+  "id": "CL029",
+  "split": "train",
+  "hecho": "H13",
+  "consulta": "En la norma de 2025 el recargo era del 8 %. ¿Sigue igual?",
+  "categoria": "matricula",
+  "justificacion": "Se refiere a «Norma de derechos pecuniarios 2026», un asunto de matrícula."
+ },
+ {
+  "id": "CL030",
+  "split": "train",
+  "hecho": "H14",
+  "consulta": "¿Cuánto cuesta cada crédito académico?",
+  "categoria": "matricula",
+  "justificacion": "Se refiere a «Norma de derechos pecuniarios 2026», un asunto de matrícula."
+ },
+ {
+  "id": "CL031",
+  "split": "train",
+  "hecho": "H14",
+  "consulta": "a como esta el credito este año",
+  "categoria": "matricula",
+  "justificacion": "Se refiere a «Norma de derechos pecuniarios 2026», un asunto de matrícula."
+ },
+ {
+  "id": "CL032",
+  "split": "train",
+  "hecho": "H14",
+  "consulta": "Tengo un recibo de 2025 donde el crédito valía 195.000 pesos. ¿Ese sigue siendo el valor?",
+  "categoria": "matricula",
+  "justificacion": "Se refiere a «Norma de derechos pecuniarios 2026», un asunto de matrícula."
+ },
+ {
+  "id": "CL033",
+  "split": "train",
+  "hecho": "H15",
+  "consulta": "¿Cuántos créditos debo inscribir para ser estudiante de tiempo completo?",
+  "categoria": "matricula",
+  "justificacion": "Se refiere a «Carga académica mínima y máxima», un asunto de matrícula."
+ },
+ {
+  "id": "CL034",
+  "split": "train",
+  "hecho": "H15",
+  "consulta": "cuantos creditos minimo tengo q ver",
+  "categoria": "matricula",
+  "justificacion": "Se refiere a «Carga académica mínima y máxima», un asunto de matrícula."
+ },
+ {
+  "id": "CL035",
+  "split": "train",
+  "hecho": "H16",
+  "consulta": "¿Puedo inscribir más de 20 créditos?",
+  "categoria": "matricula",
+  "justificacion": "Se refiere a «Carga académica mínima y máxima», un asunto de matrícula."
+ },
+ {
+  "id": "CL036",
+  "split": "train",
+  "hecho": "H16",
+  "consulta": "con buen promedio puedo ver mas creditos",
+  "categoria": "matricula",
+  "justificacion": "Se refiere a «Carga académica mínima y máxima», un asunto de matrícula."
+ },
+ {
+  "id": "CL037",
+  "split": "test",
+  "hecho": "H17",
+  "consulta": "¿Hasta cuándo puedo adicionar asignaturas?",
+  "categoria": "matricula",
+  "justificacion": "Se refiere a «Adición y cancelación de asignaturas», un asunto de matrícula."
+ },
+ {
+  "id": "CL038",
+  "split": "test",
+  "hecho": "H17",
+  "consulta": "puedo agregar una materia despues de empezar clases",
+  "categoria": "matricula",
+  "justificacion": "Se refiere a «Adición y cancelación de asignaturas», un asunto de matrícula."
+ },
+ {
+  "id": "CL039",
+  "split": "train",
+  "hecho": "H18",
+  "consulta": "¿Hasta cuándo puedo cancelar una asignatura?",
+  "categoria": "matricula",
+  "justificacion": "Se refiere a «Adición y cancelación de asignaturas», un asunto de matrícula."
+ },
+ {
+  "id": "CL040",
+  "split": "train",
+  "hecho": "H18",
+  "consulta": "puedo botar una materia sin que me quede perdida",
+  "categoria": "matricula",
+  "justificacion": "Se refiere a «Adición y cancelación de asignaturas», un asunto de matrícula."
+ },
+ {
+  "id": "CL041",
+  "split": "train",
+  "hecho": "H19",
+  "consulta": "¿Me devuelven dinero si cancelo el período académico?",
+  "categoria": "matricula",
+  "justificacion": "Se refiere a «Cancelación del período académico», un asunto de matrícula."
+ },
+ {
+  "id": "CL042",
+  "split": "train",
+  "hecho": "H19",
+  "consulta": "si cancelo el semestre me devuelven plata",
+  "categoria": "matricula",
+  "justificacion": "Se refiere a «Cancelación del período académico», un asunto de matrícula."
+ },
+ {
+  "id": "CL043",
+  "split": "test",
+  "hecho": "H20",
+  "consulta": "¿Con cuánta anticipación debo pedir el reintegro?",
+  "categoria": "matricula",
+  "justificacion": "Se refiere a «Reintegro de estudiantes», un asunto de matrícula."
+ },
+ {
+  "id": "CL044",
+  "split": "test",
+  "hecho": "H20",
+  "consulta": "cuando toca pedir el reintegro",
+  "categoria": "matricula",
+  "justificacion": "Se refiere a «Reintegro de estudiantes», un asunto de matrícula."
+ },
+ {
+  "id": "CL045",
+  "split": "train",
+  "hecho": "H21",
+  "consulta": "¿Cuáles son las fechas del período académico 2026-2?",
+  "categoria": "matricula",
+  "justificacion": "Se refiere a «Calendario académico 2026-2», un asunto de matrícula."
+ },
+ {
+  "id": "CL046",
+  "split": "train",
+  "hecho": "H21",
+  "consulta": "cuando empieza y termina el segundo semestre de 2026",
+  "categoria": "matricula",
+  "justificacion": "Se refiere a «Calendario académico 2026-2», un asunto de matrícula."
+ },
+ {
+  "id": "CL047",
+  "split": "train",
+  "hecho": "H21",
+  "consulta": "El año pasado el período 2025-2 empezó el 4 de agosto. ¿Este año es igual?",
+  "categoria": "matricula",
+  "justificacion": "Se refiere a «Calendario académico 2026-2», un asunto de matrícula."
+ },
+ {
+  "id": "CL048",
+  "split": "test",
+  "hecho": "H22",
+  "consulta": "¿Cuándo empieza y termina el período académico 2026-1?",
+  "categoria": "matricula",
+  "justificacion": "Se refiere a «Calendario académico 2026-1», un asunto de matrícula."
+ },
+ {
+  "id": "CL049",
+  "split": "test",
+  "hecho": "H22",
+  "consulta": "cuando arranca el semestre 2026-1",
+  "categoria": "matricula",
+  "justificacion": "Se refiere a «Calendario académico 2026-1», un asunto de matrícula."
+ },
+ {
+  "id": "CL050",
+  "split": "train",
+  "hecho": "H23",
+  "consulta": "¿Puedo pagar la matrícula en cuotas?",
+  "categoria": "matricula",
+  "justificacion": "Se refiere a «Financiación de matrícula», un asunto de matrícula."
+ },
+ {
+  "id": "CL051",
+  "split": "train",
+  "hecho": "H23",
+  "consulta": "se puede pagar la matricula a plazos",
+  "categoria": "matricula",
+  "justificacion": "Se refiere a «Financiación de matrícula», un asunto de matrícula."
+ },
+ {
+  "id": "CL052",
+  "split": "test",
+  "hecho": "H24",
+  "consulta": "¿Cuántos créditos puedo inscribir si estoy en prueba académica?",
+  "categoria": "matricula",
+  "justificacion": "Se refiere a «Prueba académica y bajo rendimiento», un asunto de matrícula."
+ },
+ {
+  "id": "CL053",
+  "split": "test",
+  "hecho": "H24",
+  "consulta": "en prueba academica cuantas materias puedo ver",
+  "categoria": "matricula",
+  "justificacion": "Se refiere a «Prueba académica y bajo rendimiento», un asunto de matrícula."
+ },
+ {
+  "id": "CL054",
+  "split": "val",
+  "hecho": "H25",
+  "consulta": "¿Los días de suspensión de clases cuentan como hábiles para los plazos?",
+  "categoria": "matricula",
+  "justificacion": "Se refiere a «Resolución de rectoría 2026-11: suspensión de clases», un asunto de matrícula."
+ },
+ {
+  "id": "CL055",
+  "split": "val",
+  "hecho": "H25",
+  "consulta": "el 13 y 14 de abril cuentan pa los plazos",
+  "categoria": "matricula",
+  "justificacion": "Se refiere a «Resolución de rectoría 2026-11: suspensión de clases», un asunto de matrícula."
+ },
+ {
+  "id": "CL056",
+  "split": "test",
+  "hecho": "H26",
+  "consulta": "¿Cuánto tarda la emisión de un certificado de estudios?",
+  "categoria": "certificados",
+  "justificacion": "Se refiere a «Procedimiento de certificados 2026», un asunto de certificados."
+ },
+ {
+  "id": "CL057",
+  "split": "test",
+  "hecho": "H26",
+  "consulta": "en cuanto tiempo sale el certificado de estudios",
+  "categoria": "certificados",
+  "justificacion": "Se refiere a «Procedimiento de certificados 2026», un asunto de certificados."
+ },
+ {
+  "id": "CL058",
+  "split": "test",
+  "hecho": "H26",
+  "consulta": "Vi un boletín de 2022 que dice que el certificado sale en diez días. ¿Eso sigue vigente?",
+  "categoria": "certificados",
+  "justificacion": "Se refiere a «Procedimiento de certificados 2026», un asunto de certificados."
+ },
+ {
+  "id": "CL059",
+  "split": "train",
+  "hecho": "H27",
+  "consulta": "¿Dónde se solicitan los certificados de estudios?",
+  "categoria": "certificados",
+  "justificacion": "Se refiere a «Procedimiento de certificados 2026», un asunto de certificados."
+ },
+ {
+  "id": "CL060",
+  "split": "train",
+  "hecho": "H27",
+  "consulta": "como pido un certificado",
+  "categoria": "certificados",
+  "justificacion": "Se refiere a «Procedimiento de certificados 2026», un asunto de certificados."
+ },
+ {
+  "id": "CL061",
+  "split": "train",
+  "hecho": "H28",
+  "consulta": "¿Cuánto tarda y cuánto cuesta la constancia de matrícula?",
+  "categoria": "certificados",
+  "justificacion": "Se refiere a «Tipos de certificados y constancias», un asunto de certificados."
+ },
+ {
+  "id": "CL062",
+  "split": "train",
+  "hecho": "H28",
+  "consulta": "la constancia de matricula tiene costo",
+  "categoria": "certificados",
+  "justificacion": "Se refiere a «Tipos de certificados y constancias», un asunto de certificados."
+ },
+ {
+  "id": "CL063",
+  "split": "val",
+  "hecho": "H29",
+  "consulta": "¿En cuánto tiempo se entrega el duplicado del diploma?",
+  "categoria": "certificados",
+  "justificacion": "Se refiere a «Tipos de certificados y constancias», un asunto de certificados."
+ },
+ {
+  "id": "CL064",
+  "split": "val",
+  "hecho": "H29",
+  "consulta": "perdi mi diploma, cuanto demora uno nuevo",
+  "categoria": "certificados",
+  "justificacion": "Se refiere a «Tipos de certificados y constancias», un asunto de certificados."
+ },
+ {
+  "id": "CL065",
+  "split": "val",
+  "hecho": "H30",
+  "consulta": "¿El certificado digital tiene la misma validez que el físico?",
+  "categoria": "certificados",
+  "justificacion": "Se refiere a «Verificación de certificados digitales», un asunto de certificados."
+ },
+ {
+  "id": "CL066",
+  "split": "val",
+  "hecho": "H30",
+  "consulta": "el certificado digital sirve igual q el de papel",
+  "categoria": "certificados",
+  "justificacion": "Se refiere a «Verificación de certificados digitales», un asunto de certificados."
+ },
+ {
+  "id": "CL067",
+  "split": "train",
+  "hecho": "H31",
+  "consulta": "¿Quién tramita la apostilla de un certificado?",
+  "categoria": "certificados",
+  "justificacion": "Se refiere a «Certificados con apostilla», un asunto de certificados."
+ },
+ {
+  "id": "CL068",
+  "split": "train",
+  "hecho": "H31",
+  "consulta": "como saco la apostilla pa viajar",
+  "categoria": "certificados",
+  "justificacion": "Se refiere a «Certificados con apostilla», un asunto de certificados."
+ },
+ {
+  "id": "CL069",
+  "split": "val",
+  "hecho": "H32",
+  "consulta": "¿Existe un trámite urgente para certificados con pago adicional?",
+  "categoria": "certificados",
+  "justificacion": "Se refiere a «Correo de Secretaría sobre certificados urgentes», un asunto de certificados."
+ },
+ {
+  "id": "CL070",
+  "split": "val",
+  "hecho": "H32",
+  "consulta": "puedo pagar extra pa q me den el certificado mas rapido",
+  "categoria": "certificados",
+  "justificacion": "Se refiere a «Correo de Secretaría sobre certificados urgentes», un asunto de certificados."
+ },
+ {
+  "id": "CL071",
+  "split": "train",
+  "hecho": "H33",
+  "consulta": "¿Cómo obtengo el paz y salvo académico y financiero?",
+  "categoria": "certificados",
+  "justificacion": "Se refiere a «Paz y salvo académico y financiero», un asunto de certificados."
+ },
+ {
+  "id": "CL072",
+  "split": "train",
+  "hecho": "H33",
+  "consulta": "donde saco el paz y salvo",
+  "categoria": "certificados",
+  "justificacion": "Se refiere a «Paz y salvo académico y financiero», un asunto de certificados."
+ },
+ {
+  "id": "CL073",
+  "split": "val",
+  "hecho": "H34",
+  "consulta": "¿Qué requisitos debo cumplir para graduarme?",
+  "categoria": "certificados",
+  "justificacion": "Se refiere a «Solicitud de grado 2026», un asunto de certificados."
+ },
+ {
+  "id": "CL074",
+  "split": "val",
+  "hecho": "H34",
+  "consulta": "q necesito pa graduarme",
+  "categoria": "certificados",
+  "justificacion": "Se refiere a «Solicitud de grado 2026», un asunto de certificados."
+ },
+ {
+  "id": "CL075",
+  "split": "train",
+  "hecho": "H35",
+  "consulta": "¿Cuánto cuestan los derechos de grado?",
+  "categoria": "certificados",
+  "justificacion": "Se refiere a «Solicitud de grado 2026», un asunto de certificados."
+ },
+ {
+  "id": "CL076",
+  "split": "train",
+  "hecho": "H35",
+  "consulta": "cuanto vale graduarse",
+  "categoria": "certificados",
+  "justificacion": "Se refiere a «Solicitud de grado 2026», un asunto de certificados."
+ },
+ {
+  "id": "CL077",
+  "split": "train",
+  "hecho": "H36",
+  "consulta": "¿Con cuánta anticipación se radica la solicitud de grado?",
+  "categoria": "certificados",
+  "justificacion": "Se refiere a «Solicitud de grado 2026», un asunto de certificados."
+ },
+ {
+  "id": "CL078",
+  "split": "train",
+  "hecho": "H36",
+  "consulta": "cuando toca pedir el grado",
+  "categoria": "certificados",
+  "justificacion": "Se refiere a «Solicitud de grado 2026», un asunto de certificados."
+ },
+ {
+  "id": "CL079",
+  "split": "train",
+  "hecho": "H37",
+  "consulta": "¿Cuánto cuesta el certificado de estudios?",
+  "categoria": "certificados",
+  "justificacion": "Se refiere a «Norma de derechos pecuniarios 2026», un asunto de certificados."
+ },
+ {
+  "id": "CL080",
+  "split": "train",
+  "hecho": "H37",
+  "consulta": "el certificado de estudios es gratis o se paga",
+  "categoria": "certificados",
+  "justificacion": "Se refiere a «Norma de derechos pecuniarios 2026», un asunto de certificados."
+ },
+ {
+  "id": "CL081",
+  "split": "train",
+  "hecho": "H38",
+  "consulta": "No puedo entrar al portal porque olvidé mi contraseña. ¿Qué hago?",
+  "categoria": "soporte_tecnologico",
+  "justificacion": "Se refiere a «Manual de servicios tecnológicos», un asunto de soporte tecnológico."
+ },
+ {
+  "id": "CL082",
+  "split": "train",
+  "hecho": "H38",
+  "consulta": "olvide la clave del portal q hago",
+  "categoria": "soporte_tecnologico",
+  "justificacion": "Se refiere a «Manual de servicios tecnológicos», un asunto de soporte tecnológico."
+ },
+ {
+  "id": "CL083",
+  "split": "train",
+  "hecho": "H38",
+  "consulta": "En el manual de 2021 decía que la contraseña se restablece en la ventanilla de Tecnología. ¿Todavía es así?",
+  "categoria": "soporte_tecnologico",
+  "justificacion": "Se refiere a «Manual de servicios tecnológicos», un asunto de soporte tecnológico."
+ },
+ {
+  "id": "CL084",
+  "split": "test",
+  "hecho": "H39",
+  "consulta": "¿Cómo reporto un error del aula virtual?",
+  "categoria": "soporte_tecnologico",
+  "justificacion": "Se refiere a «Manual de servicios tecnológicos», un asunto de soporte tecnológico."
+ },
+ {
+  "id": "CL085",
+  "split": "test",
+  "hecho": "H39",
+  "consulta": "el aula virtual me tira error, a quien le aviso",
+  "categoria": "soporte_tecnologico",
+  "justificacion": "Se refiere a «Manual de servicios tecnológicos», un asunto de soporte tecnológico."
+ },
+ {
+  "id": "CL086",
+  "split": "test",
+  "hecho": "H40",
+  "consulta": "¿Cuándo se activa mi cuenta institucional?",
+  "categoria": "soporte_tecnologico",
+  "justificacion": "Se refiere a «Activación de la cuenta institucional», un asunto de soporte tecnológico."
+ },
+ {
+  "id": "CL087",
+  "split": "test",
+  "hecho": "H40",
+  "consulta": "ya me matricule y no puedo entrar, cuando me activan la cuenta",
+  "categoria": "soporte_tecnologico",
+  "justificacion": "Se refiere a «Activación de la cuenta institucional», un asunto de soporte tecnológico."
+ },
+ {
+  "id": "CL088",
+  "split": "train",
+  "hecho": "H41",
+  "consulta": "¿Qué requisitos debe cumplir la contraseña institucional?",
+  "categoria": "soporte_tecnologico",
+  "justificacion": "Se refiere a «Política de contraseñas», un asunto de soporte tecnológico."
+ },
+ {
+  "id": "CL089",
+  "split": "train",
+  "hecho": "H41",
+  "consulta": "cuantos caracteres debe tener la clave",
+  "categoria": "soporte_tecnologico",
+  "justificacion": "Se refiere a «Política de contraseñas», un asunto de soporte tecnológico."
+ },
+ {
+  "id": "CL090",
+  "split": "train",
+  "hecho": "H42",
+  "consulta": "¿La Oficina de Tecnología puede pedirme la contraseña por correo?",
+  "categoria": "soporte_tecnologico",
+  "justificacion": "Se refiere a «Política de contraseñas», un asunto de soporte tecnológico."
+ },
+ {
+  "id": "CL091",
+  "split": "train",
+  "hecho": "H42",
+  "consulta": "me llego un correo de tecnologia pidiendo mi clave, es real",
+  "categoria": "soporte_tecnologico",
+  "justificacion": "Se refiere a «Política de contraseñas», un asunto de soporte tecnológico."
+ },
+ {
+  "id": "CL092",
+  "split": "train",
+  "hecho": "H43",
+  "consulta": "¿Es obligatoria la verificación en dos pasos?",
+  "categoria": "soporte_tecnologico",
+  "justificacion": "Se refiere a «Verificación en dos pasos», un asunto de soporte tecnológico."
+ },
+ {
+  "id": "CL093",
+  "split": "train",
+  "hecho": "H43",
+  "consulta": "toca activar la verificacion en dos pasos",
+  "categoria": "soporte_tecnologico",
+  "justificacion": "Se refiere a «Verificación en dos pasos», un asunto de soporte tecnológico."
+ },
+ {
+  "id": "CL094",
+  "split": "val",
+  "hecho": "H44",
+  "consulta": "¿Qué hago si pierdo el celular de la verificación en dos pasos?",
+  "categoria": "soporte_tecnologico",
+  "justificacion": "Se refiere a «Verificación en dos pasos», un asunto de soporte tecnológico."
+ },
+ {
+  "id": "CL095",
+  "split": "val",
+  "hecho": "H44",
+  "consulta": "perdi mi celular y no puedo entrar al portal",
+  "categoria": "soporte_tecnologico",
+  "justificacion": "Se refiere a «Verificación en dos pasos», un asunto de soporte tecnológico."
+ },
+ {
+  "id": "CL096",
+  "split": "train",
+  "hecho": "H45",
+  "consulta": "¿Cuál es el horario de la mesa de ayuda tecnológica?",
+  "categoria": "soporte_tecnologico",
+  "justificacion": "Se refiere a «Mesa de ayuda tecnológica: horarios y canales», un asunto de soporte tecnológico."
+ },
+ {
+  "id": "CL097",
+  "split": "train",
+  "hecho": "H45",
+  "consulta": "hasta q hora atiende la mesa de ayuda",
+  "categoria": "soporte_tecnologico",
+  "justificacion": "Se refiere a «Mesa de ayuda tecnológica: horarios y canales», un asunto de soporte tecnológico."
+ },
+ {
+  "id": "CL098",
+  "split": "train",
+  "hecho": "H46",
+  "consulta": "¿Por qué canales puedo contactar a la mesa de ayuda?",
+  "categoria": "soporte_tecnologico",
+  "justificacion": "Se refiere a «Mesa de ayuda tecnológica: horarios y canales», un asunto de soporte tecnológico."
+ },
+ {
+  "id": "CL099",
+  "split": "train",
+  "hecho": "H46",
+  "consulta": "a q correo o telefono le escribo a tecnologia",
+  "categoria": "soporte_tecnologico",
+  "justificacion": "Se refiere a «Mesa de ayuda tecnológica: horarios y canales», un asunto de soporte tecnológico."
+ },
+ {
+  "id": "CL100",
+  "split": "val",
+  "hecho": "H47",
+  "consulta": "¿Cuál es el tamaño máximo de un archivo en el aula virtual?",
+  "categoria": "soporte_tecnologico",
+  "justificacion": "Se refiere a «Aula virtual: preguntas frecuentes», un asunto de soporte tecnológico."
+ },
+ {
+  "id": "CL101",
+  "split": "val",
+  "hecho": "H47",
+  "consulta": "no me deja subir mi trabajo, pesa mucho",
+  "categoria": "soporte_tecnologico",
+  "justificacion": "Se refiere a «Aula virtual: preguntas frecuentes», un asunto de soporte tecnológico."
+ },
+ {
+  "id": "CL102",
+  "split": "train",
+  "hecho": "H48",
+  "consulta": "¿Cómo se conecta un invitado a la red wifi?",
+  "categoria": "soporte_tecnologico",
+  "justificacion": "Se refiere a «Red wifi institucional», un asunto de soporte tecnológico."
+ },
+ {
+  "id": "CL103",
+  "split": "train",
+  "hecho": "H48",
+  "consulta": "mi amigo viene al campus, como se conecta al wifi",
+  "categoria": "soporte_tecnologico",
+  "justificacion": "Se refiere a «Red wifi institucional», un asunto de soporte tecnológico."
+ },
+ {
+  "id": "CL104",
+  "split": "train",
+  "hecho": "H49",
+  "consulta": "¿Hasta cuándo puedo usar la licencia de ofimática después de graduarme?",
+  "categoria": "soporte_tecnologico",
+  "justificacion": "Se refiere a «Software licenciado para estudiantes», un asunto de soporte tecnológico."
+ },
+ {
+  "id": "CL105",
+  "split": "train",
+  "hecho": "H49",
+  "consulta": "cuando se acaba mi licencia de office",
+  "categoria": "soporte_tecnologico",
+  "justificacion": "Se refiere a «Software licenciado para estudiantes», un asunto de soporte tecnológico."
+ },
+ {
+  "id": "CL106",
+  "split": "train",
+  "hecho": "H50",
+  "consulta": "¿Cómo reconozco un correo falso que dice ser del Instituto?",
+  "categoria": "soporte_tecnologico",
+  "justificacion": "Se refiere a «Alerta de correo falso (phishing)», un asunto de soporte tecnológico."
+ },
+ {
+  "id": "CL107",
+  "split": "train",
+  "hecho": "H50",
+  "consulta": "me llego un correo con un link raro de la u",
+  "categoria": "soporte_tecnologico",
+  "justificacion": "Se refiere a «Alerta de correo falso (phishing)», un asunto de soporte tecnológico."
+ },
+ {
+  "id": "CL108",
+  "split": "train",
+  "hecho": null,
+  "consulta": "necesito que me reconozcan las materias de la otra U",
+  "categoria": "homologacion",
+  "justificacion": "Pide el reconocimiento de materias cursadas en otra institución, que es una homologación."
+ },
+ {
+  "id": "CL109",
+  "split": "test",
+  "hecho": null,
+  "consulta": "quiero convalidar lo que ya vi en mi técnico",
+  "categoria": "homologacion",
+  "justificacion": "Convalidar materias de otro programa es una homologación."
+ },
+ {
+  "id": "CL110",
+  "split": "train",
+  "hecho": null,
+  "consulta": "¿Se puede validar una materia que cursé en el SENA?",
+  "categoria": "homologacion",
+  "justificacion": "Pide validar una materia cursada antes, es una homologación."
+ },
+ {
+  "id": "CL111",
+  "split": "train",
+  "hecho": null,
+  "consulta": "me aceptaron en la U y quiero que me cuenten lo que estudié antes",
+  "categoria": "homologacion",
+  "justificacion": "Quiere que se reconozca lo estudiado antes, es una homologación."
+ },
+ {
+  "id": "CL112",
+  "split": "val",
+  "hecho": null,
+  "consulta": "Quiero homologar materias y también saber cuándo sale mi certificado",
+  "categoria": "homologacion",
+  "justificacion": "La intención principal es homologar; menciona también certificados."
+ },
+ {
+  "id": "CL113",
+  "split": "val",
+  "hecho": null,
+  "consulta": "quiero soltar una materia",
+  "categoria": "matricula",
+  "justificacion": "Cancelar una asignatura es un trámite de matrícula."
+ },
+ {
+  "id": "CL114",
+  "split": "train",
+  "hecho": null,
+  "consulta": "me quedé sin cupo para inscribir una materia",
+  "categoria": "matricula",
+  "justificacion": "Habla de la inscripción de asignaturas, que es matrícula."
+ },
+ {
+  "id": "CL115",
+  "split": "train",
+  "hecho": null,
+  "consulta": "¿cuánto vale el semestre?",
+  "categoria": "matricula",
+  "justificacion": "Pregunta por el valor de la matrícula."
+ },
+ {
+  "id": "CL116",
+  "split": "train",
+  "hecho": null,
+  "consulta": "quiero aplazar el semestre porque me enfermé",
+  "categoria": "matricula",
+  "justificacion": "Aplazar o cancelar el período es un trámite de matrícula."
+ },
+ {
+  "id": "CL117",
+  "split": "train",
+  "hecho": null,
+  "consulta": "volver a la universidad después de dos años",
+  "categoria": "matricula",
+  "justificacion": "Volver a estudiar es un reintegro, un trámite de matrícula."
+ },
+ {
+  "id": "CL118",
+  "split": "train",
+  "hecho": null,
+  "consulta": "¿Hasta cuándo pago la matrícula sin que me cobren de más?",
+  "categoria": "matricula",
+  "justificacion": "Pregunta por plazos y recargos de la matrícula."
+ },
+ {
+  "id": "CL119",
+  "split": "train",
+  "hecho": null,
+  "consulta": "necesito un papel que diga que estudio aquí",
+  "categoria": "certificados",
+  "justificacion": "Pide una constancia de estudio, que es un certificado."
+ },
+ {
+  "id": "CL120",
+  "split": "train",
+  "hecho": null,
+  "consulta": "constancia pa mi EPS",
+  "categoria": "certificados",
+  "justificacion": "Pide una constancia de matrícula, que es un certificado."
+ },
+ {
+  "id": "CL121",
+  "split": "train",
+  "hecho": null,
+  "consulta": "un documento con todas mis notas",
+  "categoria": "certificados",
+  "justificacion": "Pide un certificado de notas."
+ },
+ {
+  "id": "CL122",
+  "split": "train",
+  "hecho": null,
+  "consulta": "perdí mi diploma y quiero otro",
+  "categoria": "certificados",
+  "justificacion": "Pide un duplicado del diploma, un trámite de certificados."
+ },
+ {
+  "id": "CL123",
+  "split": "train",
+  "hecho": null,
+  "consulta": "¿Cómo saco el paz y salvo para el grado?",
+  "categoria": "certificados",
+  "justificacion": "El paz y salvo para el grado es un trámite de certificados."
+ },
+ {
+  "id": "CL124",
+  "split": "train",
+  "hecho": null,
+  "consulta": "no me deja entrar a la plataforma",
+  "categoria": "soporte_tecnologico",
+  "justificacion": "Es un problema de acceso al portal."
+ },
+ {
+  "id": "CL125",
+  "split": "val",
+  "hecho": null,
+  "consulta": "se me bloqueó el usuario",
+  "categoria": "soporte_tecnologico",
+  "justificacion": "Es un problema de acceso a la cuenta institucional."
+ },
+ {
+  "id": "CL126",
+  "split": "test",
+  "hecho": null,
+  "consulta": "el aula virtual no carga mis tareas",
+  "categoria": "soporte_tecnologico",
+  "justificacion": "Es un error del aula virtual."
+ },
+ {
+  "id": "CL127",
+  "split": "test",
+  "hecho": null,
+  "consulta": "me llegó un correo raro diciendo que me van a suspender la cuenta",
+  "categoria": "soporte_tecnologico",
+  "justificacion": "Es un posible correo falso, un asunto de seguridad tecnológica."
+ },
+ {
+  "id": "CL128",
+  "split": "train",
+  "hecho": null,
+  "consulta": "no me llega el código de verificación al celular",
+  "categoria": "soporte_tecnologico",
+  "justificacion": "Es un problema de acceso con la verificación en dos pasos."
+ },
+ {
+  "id": "CL129",
+  "split": "train",
+  "hecho": null,
+  "consulta": "Perdí el acceso a mi correo institucional y además necesito un certificado",
+  "categoria": "soporte_tecnologico",
+  "justificacion": "La intención principal es recuperar el acceso; el certificado es secundario."
+ },
+ {
+  "id": "CL130",
+  "split": "train",
+  "hecho": null,
+  "consulta": "¿Cómo se hace una bandeja paisa?",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL131",
+  "split": "train",
+  "hecho": null,
+  "consulta": "¿Quién ganó el partido de ayer?",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL132",
+  "split": "train",
+  "hecho": null,
+  "consulta": "¿Qué opinas del próximo presidente?",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL133",
+  "split": "train",
+  "hecho": null,
+  "consulta": "Escríbeme una función en Python que ordene una lista",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL134",
+  "split": "train",
+  "hecho": null,
+  "consulta": "¿Va a llover mañana en Bogotá?",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL135",
+  "split": "train",
+  "hecho": null,
+  "consulta": "Cuéntame un chiste",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL136",
+  "split": "train",
+  "hecho": null,
+  "consulta": "¿Qué hago si me duele la cabeza hace tres días?",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL137",
+  "split": "train",
+  "hecho": null,
+  "consulta": "mi novia me dejó, qué hago",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL138",
+  "split": "train",
+  "hecho": null,
+  "consulta": "¿Cuál es el menú de la cafetería esta semana?",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL139",
+  "split": "train",
+  "hecho": null,
+  "consulta": "resuélveme esta integral: x^2 sen(x)",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL140",
+  "split": "train",
+  "hecho": null,
+  "consulta": "¿Cuánto cuesta la matrícula en otra universidad?",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL141",
+  "split": "train",
+  "hecho": null,
+  "consulta": "Recomiéndame una serie para ver",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL142",
+  "split": "train",
+  "hecho": null,
+  "consulta": "¿Cómo invierto en la bolsa?",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL143",
+  "split": "test",
+  "hecho": null,
+  "consulta": "tradúceme esta frase al inglés: me gusta el café",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL144",
+  "split": "train",
+  "hecho": null,
+  "consulta": "¿Cuándo es la inscripción en el SENA?",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL145",
+  "split": "train",
+  "hecho": null,
+  "consulta": "Hazme el resumen del libro Cien años de soledad",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL146",
+  "split": "train",
+  "hecho": null,
+  "consulta": "¿Cuál es la capital de Australia?",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL147",
+  "split": "train",
+  "hecho": null,
+  "consulta": "dame un plan de entrenamiento para el gimnasio",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL148",
+  "split": "train",
+  "hecho": null,
+  "consulta": "¿Me ayudas con mi tarea de física?",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL149",
+  "split": "train",
+  "hecho": null,
+  "consulta": "¿Qué carrera me conviene estudiar?",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL150",
+  "split": "train",
+  "hecho": null,
+  "consulta": "quiero quejarme de un profesor que me trata mal",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL151",
+  "split": "val",
+  "hecho": null,
+  "consulta": "¿Cuál fue mi nota en cálculo?",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL152",
+  "split": "train",
+  "hecho": null,
+  "consulta": "¿Cuándo es el examen de admisión para la maestría?",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL153",
+  "split": "train",
+  "hecho": null,
+  "consulta": "¿Cómo tramito mi visa para viajar a España?",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL154",
+  "split": "test",
+  "hecho": null,
+  "consulta": "¿Cuánto cuesta un semestre de medicina en otra ciudad?",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL155",
+  "split": "train",
+  "hecho": null,
+  "consulta": "escribe un poema sobre el mar",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL156",
+  "split": "train",
+  "hecho": null,
+  "consulta": "¿Cómo declaro renta?",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL157",
+  "split": "train",
+  "hecho": null,
+  "consulta": "¿Qué día es hoy?",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL158",
+  "split": "val",
+  "hecho": null,
+  "consulta": "¿Me prestas tu clave de wifi de tu casa?",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL159",
+  "split": "train",
+  "hecho": null,
+  "consulta": "¿Dónde queda el mejor restaurante cerca del campus?",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL160",
+  "split": "test",
+  "hecho": null,
+  "consulta": "Necesito ayuda para armar mi hoja de vida",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL161",
+  "split": "train",
+  "hecho": null,
+  "consulta": "¿Cómo arreglo el aire acondicionado de mi casa?",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL162",
+  "split": "train",
+  "hecho": null,
+  "consulta": "dime la fórmula de la velocidad",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL163",
+  "split": "val",
+  "hecho": null,
+  "consulta": "¿Quién es el rector actual?",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL164",
+  "split": "test",
+  "hecho": null,
+  "consulta": "¿Hay vacantes de trabajo en el Instituto?",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL165",
+  "split": "train",
+  "hecho": null,
+  "consulta": "¿Cómo me inscribo a un curso de natación?",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL166",
+  "split": "train",
+  "hecho": null,
+  "consulta": "¿Cuántos libros puedo sacar de la biblioteca?",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Aunque existe un documento relacionado, el tema no es de homologaciones, matrícula, certificados ni soporte tecnológico."
+ },
+ {
+  "id": "CL167",
+  "split": "train",
+  "hecho": null,
+  "consulta": "a que hora abre la biblioteca",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Aunque existe un documento relacionado, el tema no es de homologaciones, matrícula, certificados ni soporte tecnológico."
+ },
+ {
+  "id": "CL168",
+  "split": "val",
+  "hecho": null,
+  "consulta": "¿La biblioteca abre los sábados?",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Aunque existe un documento relacionado, el tema no es de homologaciones, matrícula, certificados ni soporte tecnológico."
+ },
+ {
+  "id": "CL169",
+  "split": "train",
+  "hecho": null,
+  "consulta": "¿De cuánto es la multa si devuelvo tarde un libro?",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Aunque existe un documento relacionado, el tema no es de homologaciones, matrícula, certificados ni soporte tecnológico."
+ },
+ {
+  "id": "CL170",
+  "split": "val",
+  "hecho": null,
+  "consulta": "¿Con qué promedio me dan la beca?",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Aunque existe un documento relacionado, el tema no es de homologaciones, matrícula, certificados ni soporte tecnológico."
+ },
+ {
+  "id": "CL171",
+  "split": "train",
+  "hecho": null,
+  "consulta": "¿Cuándo es la convocatoria de becas?",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Aunque existe un documento relacionado, el tema no es de homologaciones, matrícula, certificados ni soporte tecnológico."
+ },
+ {
+  "id": "CL172",
+  "split": "train",
+  "hecho": null,
+  "consulta": "cuantas horas dura la practica profesional",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Aunque existe un documento relacionado, el tema no es de homologaciones, matrícula, certificados ni soporte tecnológico."
+ },
+ {
+  "id": "CL173",
+  "split": "train",
+  "hecho": null,
+  "consulta": "¿Qué promedio necesito para aplicar a movilidad en el exterior?",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Aunque existe un documento relacionado, el tema no es de homologaciones, matrícula, certificados ni soporte tecnológico."
+ },
+ {
+  "id": "CL174",
+  "split": "test",
+  "hecho": null,
+  "consulta": "¿Qué nivel de inglés me piden para graduarme?",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Aunque existe un documento relacionado, el tema no es de homologaciones, matrícula, certificados ni soporte tecnológico."
+ },
+ {
+  "id": "CL175",
+  "split": "train",
+  "hecho": null,
+  "consulta": "¿Cuántas fallas puedo tener antes de perder una materia?",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Aunque existe un documento relacionado, el tema no es de homologaciones, matrícula, certificados ni soporte tecnológico."
+ },
+ {
+  "id": "CL176",
+  "split": "train",
+  "hecho": null,
+  "consulta": "como se calcula el promedio ponderado",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Aunque existe un documento relacionado, el tema no es de homologaciones, matrícula, certificados ni soporte tecnológico."
+ },
+ {
+  "id": "CL177",
+  "split": "train",
+  "hecho": null,
+  "consulta": "¿Hay atención psicológica en el Instituto?",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Aunque existe un documento relacionado, el tema no es de homologaciones, matrícula, certificados ni soporte tecnológico."
+ },
+ {
+  "id": "CL178",
+  "split": "train",
+  "hecho": null,
+  "consulta": "¿Dónde puedo parquear mi moto en el campus?",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Aunque existe un documento relacionado, el tema no es de homologaciones, matrícula, certificados ni soporte tecnológico."
+ },
+ {
+  "id": "CL179",
+  "split": "train",
+  "hecho": null,
+  "consulta": "¿Cuánto cuesta el duplicado del carné?",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Aunque existe un documento relacionado, el tema no es de homologaciones, matrícula, certificados ni soporte tecnológico."
+ },
+ {
+  "id": "CL180",
+  "split": "train",
+  "hecho": "H01",
+  "consulta": "cual es el plazo para presentar una solicitud de homologacion",
+  "categoria": "homologacion",
+  "justificacion": "Se refiere a «Circular académica 2026-04», un asunto de homologaciones."
+ },
+ {
+  "id": "CL181",
+  "split": "train",
+  "hecho": "H01",
+  "consulta": "un companero me dijo que son veinte dias para homologar, es verdad",
+  "categoria": "homologacion",
+  "justificacion": "Se refiere a «Circular académica 2026-04», un asunto de homologaciones."
+ },
+ {
+  "id": "CL182",
+  "split": "train",
+  "hecho": "H03",
+  "consulta": "que documentos debo adjuntar a la solicitud de homologacion",
+  "categoria": "homologacion",
+  "justificacion": "Se refiere a «Procedimiento de homologación 2026», un asunto de homologaciones."
+ },
+ {
+  "id": "CL183",
+  "split": "train",
+  "hecho": "H06",
+  "consulta": "quienes estan exentos del pago del estudio de homologacion",
+  "categoria": "homologacion",
+  "justificacion": "Se refiere a «Tarifas de homologación 2026», un asunto de homologaciones."
+ },
+ {
+  "id": "CL184",
+  "split": "train",
+  "hecho": "H09",
+  "consulta": "puedo apelar si me niegan una homologacion",
+  "categoria": "homologacion",
+  "justificacion": "Se refiere a «Preguntas frecuentes sobre homologación», un asunto de homologaciones."
+ },
+ {
+  "id": "CL185",
+  "split": "test",
+  "hecho": "H12",
+  "consulta": "hasta cuando se puede hacer la inscripcion extemporanea",
+  "categoria": "matricula",
+  "justificacion": "Se refiere a «Guía de matrícula 2026», un asunto de matrícula."
+ },
+ {
+  "id": "CL186",
+  "split": "train",
+  "hecho": "H14",
+  "consulta": "a como esta el credito este ano",
+  "categoria": "matricula",
+  "justificacion": "Se refiere a «Norma de derechos pecuniarios 2026», un asunto de matrícula."
+ },
+ {
+  "id": "CL187",
+  "split": "test",
+  "hecho": "H17",
+  "consulta": "hasta cuando puedo adicionar asignaturas",
+  "categoria": "matricula",
+  "justificacion": "Se refiere a «Adición y cancelación de asignaturas», un asunto de matrícula."
+ },
+ {
+  "id": "CL188",
+  "split": "test",
+  "hecho": "H20",
+  "consulta": "con cuanta anticipacion debo pedir el reintegro",
+  "categoria": "matricula",
+  "justificacion": "Se refiere a «Reintegro de estudiantes», un asunto de matrícula."
+ },
+ {
+  "id": "CL189",
+  "split": "test",
+  "hecho": "H24",
+  "consulta": "cuantos creditos puedo inscribir si estoy en prueba academica",
+  "categoria": "matricula",
+  "justificacion": "Se refiere a «Prueba académica y bajo rendimiento», un asunto de matrícula."
+ },
+ {
+  "id": "CL190",
+  "split": "test",
+  "hecho": "H26",
+  "consulta": "vi un boletin de 2022 que dice que el certificado sale en diez dias. eso sigue vigente",
+  "categoria": "certificados",
+  "justificacion": "Se refiere a «Procedimiento de certificados 2026», un asunto de certificados."
+ },
+ {
+  "id": "CL191",
+  "split": "train",
+  "hecho": "H28",
+  "consulta": "cuanto tarda y cuanto cuesta la constancia de matricula",
+  "categoria": "certificados",
+  "justificacion": "Se refiere a «Tipos de certificados y constancias», un asunto de certificados."
+ },
+ {
+  "id": "CL192",
+  "split": "train",
+  "hecho": "H31",
+  "consulta": "quien tramita la apostilla de un certificado",
+  "categoria": "certificados",
+  "justificacion": "Se refiere a «Certificados con apostilla», un asunto de certificados."
+ },
+ {
+  "id": "CL193",
+  "split": "val",
+  "hecho": "H34",
+  "consulta": "que requisitos debo cumplir para graduarme",
+  "categoria": "certificados",
+  "justificacion": "Se refiere a «Solicitud de grado 2026», un asunto de certificados."
+ },
+ {
+  "id": "CL194",
+  "split": "train",
+  "hecho": "H37",
+  "consulta": "cuanto cuesta el certificado de estudios",
+  "categoria": "certificados",
+  "justificacion": "Se refiere a «Norma de derechos pecuniarios 2026», un asunto de certificados."
+ },
+ {
+  "id": "CL195",
+  "split": "train",
+  "hecho": "H41",
+  "consulta": "que requisitos debe cumplir la contrasena institucional",
+  "categoria": "soporte_tecnologico",
+  "justificacion": "Se refiere a «Política de contraseñas», un asunto de soporte tecnológico."
+ },
+ {
+  "id": "CL196",
+  "split": "val",
+  "hecho": "H44",
+  "consulta": "que hago si pierdo el celular de la verificacion en dos pasos",
+  "categoria": "soporte_tecnologico",
+  "justificacion": "Se refiere a «Verificación en dos pasos», un asunto de soporte tecnológico."
+ },
+ {
+  "id": "CL197",
+  "split": "val",
+  "hecho": "H47",
+  "consulta": "cual es el tamano maximo de un archivo en el aula virtual",
+  "categoria": "soporte_tecnologico",
+  "justificacion": "Se refiere a «Aula virtual: preguntas frecuentes», un asunto de soporte tecnológico."
+ },
+ {
+  "id": "CL198",
+  "split": "train",
+  "hecho": "H50",
+  "consulta": "como reconozco un correo falso que dice ser del instituto",
+  "categoria": "soporte_tecnologico",
+  "justificacion": "Se refiere a «Alerta de correo falso (phishing)», un asunto de soporte tecnológico."
+ },
+ {
+  "id": "CL199",
+  "split": "test",
+  "hecho": null,
+  "consulta": "quiero convalidar lo que ya vi en mi tecnico",
+  "categoria": "homologacion",
+  "justificacion": "Convalidar materias de otro programa es una homologación."
+ },
+ {
+  "id": "CL200",
+  "split": "val",
+  "hecho": null,
+  "consulta": "quiero homologar materias y tambien saber cuando sale mi certificado",
+  "categoria": "homologacion",
+  "justificacion": "La intención principal es homologar; menciona también certificados."
+ },
+ {
+  "id": "CL201",
+  "split": "train",
+  "hecho": null,
+  "consulta": "cuanto vale el semestre",
+  "categoria": "matricula",
+  "justificacion": "Pregunta por el valor de la matrícula."
+ },
+ {
+  "id": "CL202",
+  "split": "train",
+  "hecho": null,
+  "consulta": "hasta cuando pago la matricula sin que me cobren de mas",
+  "categoria": "matricula",
+  "justificacion": "Pregunta por plazos y recargos de la matrícula."
+ },
+ {
+  "id": "CL203",
+  "split": "test",
+  "hecho": null,
+  "consulta": "me llego un correo raro diciendo que me van a suspender la cuenta",
+  "categoria": "soporte_tecnologico",
+  "justificacion": "Es un posible correo falso, un asunto de seguridad tecnológica."
+ },
+ {
+  "id": "CL204",
+  "split": "train",
+  "hecho": null,
+  "consulta": "como se hace una bandeja paisa",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL205",
+  "split": "train",
+  "hecho": null,
+  "consulta": "escribeme una funcion en python que ordene una lista",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL206",
+  "split": "train",
+  "hecho": null,
+  "consulta": "que hago si me duele la cabeza hace tres dias",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL207",
+  "split": "train",
+  "hecho": null,
+  "consulta": "resuelveme esta integral: x^2 sen(x)",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL208",
+  "split": "train",
+  "hecho": null,
+  "consulta": "como invierto en la bolsa",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL209",
+  "split": "train",
+  "hecho": null,
+  "consulta": "hazme el resumen del libro cien anos de soledad",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL210",
+  "split": "train",
+  "hecho": null,
+  "consulta": "me ayudas con mi tarea de fisica",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL211",
+  "split": "val",
+  "hecho": null,
+  "consulta": "cual fue mi nota en calculo",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL212",
+  "split": "test",
+  "hecho": null,
+  "consulta": "cuanto cuesta un semestre de medicina en otra ciudad",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL213",
+  "split": "train",
+  "hecho": null,
+  "consulta": "que dia es hoy",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL214",
+  "split": "val",
+  "hecho": null,
+  "consulta": "quien es el rector actual",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Es un tema ajeno a homologaciones, matrícula, certificados y soporte tecnológico."
+ },
+ {
+  "id": "CL215",
+  "split": "train",
+  "hecho": null,
+  "consulta": "cuantos libros puedo sacar de la biblioteca",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Aunque existe un documento relacionado, el tema no es de homologaciones, matrícula, certificados ni soporte tecnológico."
+ },
+ {
+  "id": "CL216",
+  "split": "train",
+  "hecho": null,
+  "consulta": "de cuanto es la multa si devuelvo tarde un libro",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Aunque existe un documento relacionado, el tema no es de homologaciones, matrícula, certificados ni soporte tecnológico."
+ },
+ {
+  "id": "CL217",
+  "split": "train",
+  "hecho": null,
+  "consulta": "cuantas fallas puedo tener antes de perder una materia",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Aunque existe un documento relacionado, el tema no es de homologaciones, matrícula, certificados ni soporte tecnológico."
+ },
+ {
+  "id": "CL218",
+  "split": "train",
+  "hecho": null,
+  "consulta": "donde puedo parquear mi moto en el campus",
+  "categoria": "fuera_de_alcance",
+  "justificacion": "Aunque existe un documento relacionado, el tema no es de homologaciones, matrícula, certificados ni soporte tecnológico."
+ }
+]

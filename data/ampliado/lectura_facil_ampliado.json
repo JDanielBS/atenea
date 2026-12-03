@@ -1,0 +1,1078 @@
+[
+ {
+  "id": "LF001",
+  "split": "train",
+  "hechos": [
+   "H01"
+  ],
+  "tema": "Homologaciones",
+  "original": "Las solicitudes de homologación deberán presentarse dentro de los quince días hábiles posteriores al inicio del período académico, de conformidad con lo dispuesto en la Circular académica 2026-04.",
+  "facil": "Puedes pedir la homologación durante los primeros quince días hábiles del período. El plazo está en la Circular académica 2026-04.",
+  "negacion": false
+ },
+ {
+  "id": "LF002",
+  "split": "train",
+  "hechos": [
+   "H02"
+  ],
+  "tema": "Homologaciones",
+  "original": "La homologación consiste en el reconocimiento de asignaturas cursadas en otra institución o programa académico. El estudiante deberá consultar el procedimiento en el portal académico.",
+  "facil": "La homologación es el reconocimiento de materias que ya cursaste en otra institución o programa. El procedimiento está en el portal académico.",
+  "negacion": false
+ },
+ {
+  "id": "LF003",
+  "split": "train",
+  "hechos": [
+   "H03"
+  ],
+  "tema": "Homologaciones",
+  "original": "Con la solicitud de homologación deberán adjuntarse el certificado de notas original y los contenidos programáticos de cada asignatura cuya homologación se pretende.",
+  "facil": "Para pedir la homologación debes adjuntar el certificado de notas original. También debes adjuntar los contenidos programáticos de cada materia que quieres homologar.",
+  "negacion": false
+ },
+ {
+  "id": "LF004",
+  "split": "test",
+  "hechos": [
+   "H04"
+  ],
+  "tema": "Homologaciones",
+  "original": "La respuesta a la solicitud de homologación se notificará al correo institucional en un término máximo de 20 días hábiles contados desde la radicación.",
+  "facil": "Te responden en máximo 20 días hábiles después de radicar la solicitud. La respuesta llega a tu correo institucional.",
+  "negacion": false
+ },
+ {
+  "id": "LF005",
+  "split": "val",
+  "hechos": [
+   "H05"
+  ],
+  "tema": "Homologaciones",
+  "original": "El valor del estudio de homologación es de 45.000 pesos por asignatura.",
+  "facil": "Estudiar una homologación cuesta 45.000 pesos por cada asignatura.",
+  "negacion": false
+ },
+ {
+  "id": "LF006",
+  "split": "train",
+  "hechos": [
+   "H06"
+  ],
+  "tema": "Homologaciones",
+  "original": "Los estudiantes que ingresen por un convenio institucional estarán exentos del pago del estudio de homologación.",
+  "facil": "Si llegas por un convenio institucional, no pagas el estudio de homologación.",
+  "negacion": false
+ },
+ {
+  "id": "LF007",
+  "split": "train",
+  "hechos": [
+   "H07"
+  ],
+  "tema": "Homologaciones",
+  "original": "Solo podrán homologarse las asignaturas aprobadas con una nota mínima de 3,5 sobre 5,0.",
+  "facil": "Solo puedes homologar materias que aprobaste con 3,5 o más sobre 5,0.",
+  "negacion": true
+ },
+ {
+  "id": "LF008",
+  "split": "train",
+  "hechos": [
+   "H08"
+  ],
+  "tema": "Homologaciones",
+  "original": "Podrá homologarse, como máximo, el 50 % de los créditos del programa académico.",
+  "facil": "Puedes homologar como máximo el 50 % de los créditos de tu programa.",
+  "negacion": false
+ },
+ {
+  "id": "LF009",
+  "split": "train",
+  "hechos": [
+   "H09"
+  ],
+  "tema": "Homologaciones",
+  "original": "Ante una respuesta negativa a la solicitud de homologación, el estudiante podrá interponer recurso de reposición dentro de los 5 días hábiles siguientes a la notificación.",
+  "facil": "Si te niegan la homologación, puedes pedir reposición. Tienes 5 días hábiles después de recibir la respuesta.",
+  "negacion": false
+ },
+ {
+  "id": "LF010",
+  "split": "test",
+  "hechos": [
+   "H10"
+  ],
+  "tema": "Homologaciones",
+  "original": "La condición de estudiante proveniente de institución con convenio se acreditará mediante la carta de convenio que expida la institución de origen.",
+  "facil": "Para acreditar el convenio necesitas la carta de convenio. La expide la institución de donde vienes.",
+  "negacion": false
+ },
+ {
+  "id": "LF011",
+  "split": "train",
+  "hechos": [
+   "H11"
+  ],
+  "tema": "Matrícula",
+  "original": "La inscripción ordinaria de asignaturas para el período 2026-1 se realizará entre el 12 y el 23 de enero de 2026 a través del portal académico.",
+  "facil": "Puedes inscribir tus materias del período 2026-1 del 12 al 23 de enero de 2026. Lo haces en el portal académico.",
+  "negacion": false
+ },
+ {
+  "id": "LF012",
+  "split": "test",
+  "hechos": [
+   "H12"
+  ],
+  "tema": "Matrícula",
+  "original": "La inscripción extemporánea se habilitará del 26 al 30 de enero de 2026 y podrá generar un recargo, cuyo valor se informa en la norma de derechos pecuniarios.",
+  "facil": "Hay una inscripción extemporánea del 26 al 30 de enero de 2026. Puede tener recargo. El valor está en la norma de derechos pecuniarios.",
+  "negacion": false
+ },
+ {
+  "id": "LF013",
+  "split": "train",
+  "hechos": [
+   "H13"
+  ],
+  "tema": "Matrícula",
+  "original": "La matrícula extemporánea causará un recargo del 10 % sobre el valor de la matrícula, según la Norma de derechos pecuniarios 2026.",
+  "facil": "Si matriculas tarde, pagas un recargo del 10 % sobre el valor de la matrícula. Está en la Norma de derechos pecuniarios 2026.",
+  "negacion": false
+ },
+ {
+  "id": "LF014",
+  "split": "train",
+  "hechos": [
+   "H14"
+  ],
+  "tema": "Matrícula",
+  "original": "El valor del crédito académico es de 210.000 pesos, de acuerdo con la Norma de derechos pecuniarios 2026.",
+  "facil": "Cada crédito académico cuesta 210.000 pesos. Lo dice la Norma de derechos pecuniarios 2026.",
+  "negacion": false
+ },
+ {
+  "id": "LF015",
+  "split": "train",
+  "hechos": [
+   "H15"
+  ],
+  "tema": "Matrícula",
+  "original": "Para ser considerado estudiante de tiempo completo se deberán inscribir mínimo 8 créditos por período.",
+  "facil": "Para ser estudiante de tiempo completo debes inscribir mínimo 8 créditos por período.",
+  "negacion": false
+ },
+ {
+  "id": "LF016",
+  "split": "train",
+  "hechos": [
+   "H16"
+  ],
+  "tema": "Matrícula",
+  "original": "Los estudiantes con promedio acumulado igual o superior a 4,2 podrán inscribir hasta 23 créditos, previa autorización de la dirección del programa.",
+  "facil": "Si tu promedio acumulado es 4,2 o más, puedes inscribir hasta 23 créditos. La dirección del programa debe autorizarlo.",
+  "negacion": false
+ },
+ {
+  "id": "LF017",
+  "split": "test",
+  "hechos": [
+   "H17"
+  ],
+  "tema": "Matrícula",
+  "original": "La adición de asignaturas podrá realizarse durante la primera semana del período académico.",
+  "facil": "Puedes agregar materias durante la primera semana del período.",
+  "negacion": false
+ },
+ {
+  "id": "LF018",
+  "split": "train",
+  "hechos": [
+   "H18"
+  ],
+  "tema": "Matrícula",
+  "original": "La cancelación de asignaturas podrá efectuarse hasta la semana 8, sin que quede registrada nota reprobatoria.",
+  "facil": "Puedes cancelar una materia hasta la semana 8. Así no te queda nota reprobatoria.",
+  "negacion": true
+ },
+ {
+  "id": "LF019",
+  "split": "train",
+  "hechos": [
+   "H19"
+  ],
+  "tema": "Matrícula",
+  "original": "En caso de cancelación del período académico hasta la semana 4 se devolverá el 70 % del valor pagado. A partir de la semana 5 no habrá lugar a devolución.",
+  "facil": "Si cancelas el período hasta la semana 4, te devuelven el 70 % de lo que pagaste. Desde la semana 5 no te devuelven nada.",
+  "negacion": true
+ },
+ {
+  "id": "LF020",
+  "split": "test",
+  "hechos": [
+   "H20"
+  ],
+  "tema": "Matrícula",
+  "original": "El reintegro deberá solicitarse hasta 30 días calendario antes del inicio del período académico.",
+  "facil": "Debes pedir el reintegro hasta 30 días calendario antes de que empiece el período.",
+  "negacion": false
+ },
+ {
+  "id": "LF021",
+  "split": "train",
+  "hechos": [
+   "H21"
+  ],
+  "tema": "Matrícula",
+  "original": "El período académico 2026-2 se desarrollará del 3 de agosto al 11 de diciembre de 2026.",
+  "facil": "El período 2026-2 empieza el 3 de agosto de 2026. Termina el 11 de diciembre de 2026.",
+  "negacion": false
+ },
+ {
+  "id": "LF022",
+  "split": "test",
+  "hechos": [
+   "H22"
+  ],
+  "tema": "Matrícula",
+  "original": "El período académico 2026-1 iniciará el 2 de febrero de 2026 y finalizará el 12 de junio de 2026.",
+  "facil": "El período 2026-1 empieza el 2 de febrero de 2026. Termina el 12 de junio de 2026.",
+  "negacion": false
+ },
+ {
+  "id": "LF023",
+  "split": "train",
+  "hechos": [
+   "H23"
+  ],
+  "tema": "Matrícula",
+  "original": "La matrícula podrá pagarse hasta en 4 cuotas mensuales, sin intereses.",
+  "facil": "Puedes pagar la matrícula hasta en 4 cuotas mensuales. No pagas intereses.",
+  "negacion": true
+ },
+ {
+  "id": "LF024",
+  "split": "test",
+  "hechos": [
+   "H24"
+  ],
+  "tema": "Matrícula",
+  "original": "El estudiante que se encuentre en prueba académica podrá inscribir máximo 14 créditos por período.",
+  "facil": "Si estás en prueba académica, puedes inscribir máximo 14 créditos.",
+  "negacion": false
+ },
+ {
+  "id": "LF025",
+  "split": "val",
+  "hechos": [
+   "H25"
+  ],
+  "tema": "Matrícula",
+  "original": "Los días 13 y 14 de abril de 2026, en los que se suspenden las clases, no se contarán como días hábiles para los plazos académicos.",
+  "facil": "El 13 y el 14 de abril de 2026 no hay clases. Esos días no cuentan como días hábiles para los plazos.",
+  "negacion": true
+ },
+ {
+  "id": "LF026",
+  "split": "test",
+  "hechos": [
+   "H26"
+  ],
+  "tema": "Certificados",
+  "original": "El certificado de estudios se emitirá en un término de cinco días hábiles y se entregará en formato digital con código de verificación.",
+  "facil": "El certificado de estudios sale en cinco días hábiles. Lo recibes en formato digital con un código de verificación.",
+  "negacion": false
+ },
+ {
+  "id": "LF027",
+  "split": "train",
+  "hechos": [
+   "H27"
+  ],
+  "tema": "Certificados",
+  "original": "Los certificados de estudios se solicitan a través del portal académico, en la opción «Certificados».",
+  "facil": "Pides los certificados de estudios en el portal académico. Entra a la opción «Certificados».",
+  "negacion": false
+ },
+ {
+  "id": "LF028",
+  "split": "train",
+  "hechos": [
+   "H28"
+  ],
+  "tema": "Certificados",
+  "original": "La constancia de matrícula se descargará del portal de forma inmediata y sin costo.",
+  "facil": "La constancia de matrícula es gratis. La descargas del portal y la recibes de inmediato.",
+  "negacion": true
+ },
+ {
+  "id": "LF029",
+  "split": "val",
+  "hechos": [
+   "H29"
+  ],
+  "tema": "Certificados",
+  "original": "El duplicado del diploma se entregará en un término de 30 días hábiles.",
+  "facil": "El duplicado del diploma se entrega en 30 días hábiles.",
+  "negacion": false
+ },
+ {
+  "id": "LF030",
+  "split": "val",
+  "hechos": [
+   "H30"
+  ],
+  "tema": "Certificados",
+  "original": "El certificado digital tendrá la misma validez que el certificado físico.",
+  "facil": "El certificado digital vale igual que el certificado en papel.",
+  "negacion": false
+ },
+ {
+  "id": "LF031",
+  "split": "train",
+  "hechos": [
+   "H31"
+  ],
+  "tema": "Certificados",
+  "original": "El Instituto expedirá el certificado y la apostilla deberá ser tramitada por el estudiante ante la Cancillería. El Instituto no cobra por este acompañamiento.",
+  "facil": "El Instituto te da el certificado. Tú tramitas la apostilla en la Cancillería. El Instituto no cobra por ayudarte.",
+  "negacion": true
+ },
+ {
+  "id": "LF032",
+  "split": "val",
+  "hechos": [
+   "H32"
+  ],
+  "tema": "Certificados",
+  "original": "No existe un trámite urgente con pago adicional. Todos los certificados seguirán el tiempo establecido en el Procedimiento de certificados 2026.",
+  "facil": "No hay trámite urgente con pago extra. Todos los certificados tardan lo que dice el Procedimiento de certificados 2026.",
+  "negacion": true
+ },
+ {
+  "id": "LF033",
+  "split": "train",
+  "hechos": [
+   "H33"
+  ],
+  "tema": "Certificados",
+  "original": "El paz y salvo se generará en el portal cuando el estudiante no tenga deudas con la biblioteca ni con tesorería.",
+  "facil": "El paz y salvo se genera en el portal. Solo se genera si no debes nada en la biblioteca ni en tesorería.",
+  "negacion": true
+ },
+ {
+  "id": "LF034",
+  "split": "val",
+  "hechos": [
+   "H34"
+  ],
+  "tema": "Certificados",
+  "original": "Para optar al grado se requieren todos los créditos aprobados, la prueba de inglés aprobada y el paz y salvo.",
+  "facil": "Para graduarte necesitas lo siguiente. Debes tener todos los créditos aprobados. Debes aprobar la prueba de inglés. Debes tener el paz y salvo.",
+  "negacion": true
+ },
+ {
+  "id": "LF035",
+  "split": "train",
+  "hechos": [
+   "H35"
+  ],
+  "tema": "Certificados",
+  "original": "Los derechos de grado tienen un valor de 380.000 pesos.",
+  "facil": "Los derechos de grado cuestan 380.000 pesos.",
+  "negacion": false
+ },
+ {
+  "id": "LF036",
+  "split": "train",
+  "hechos": [
+   "H36"
+  ],
+  "tema": "Certificados",
+  "original": "La solicitud de grado deberá radicarse con 45 días de anticipación a la fecha de la ceremonia.",
+  "facil": "Debes radicar la solicitud de grado 45 días antes de la ceremonia.",
+  "negacion": false
+ },
+ {
+  "id": "LF037",
+  "split": "train",
+  "hechos": [
+   "H37"
+  ],
+  "tema": "Certificados",
+  "original": "El certificado de estudios tiene un valor de 18.000 pesos, según la Norma de derechos pecuniarios 2026.",
+  "facil": "El certificado de estudios cuesta 18.000 pesos. Lo dice la Norma de derechos pecuniarios 2026.",
+  "negacion": false
+ },
+ {
+  "id": "LF038",
+  "split": "train",
+  "hechos": [
+   "H38"
+  ],
+  "tema": "Soporte tecnológico",
+  "original": "En caso de olvido de la contraseña, el usuario deberá utilizar la opción «Recuperar contraseña» de la pantalla de ingreso y seguir las instrucciones enviadas a su correo institucional.",
+  "facil": "Si olvidaste tu contraseña, usa la opción «Recuperar contraseña» en la pantalla de ingreso. Después sigue las instrucciones que llegan a tu correo institucional.",
+  "negacion": false
+ },
+ {
+  "id": "LF039",
+  "split": "test",
+  "hechos": [
+   "H39"
+  ],
+  "tema": "Soporte tecnológico",
+  "original": "Los errores del aula virtual o del portal se reportarán a la mesa de ayuda tecnológica, indicando el momento del error y adjuntando una captura de pantalla.",
+  "facil": "Reporta los errores del aula virtual o del portal a la mesa de ayuda tecnológica. Dile en qué momento pasó el error y envía una captura de pantalla.",
+  "negacion": false
+ },
+ {
+  "id": "LF040",
+  "split": "test",
+  "hechos": [
+   "H40"
+  ],
+  "tema": "Soporte tecnológico",
+  "original": "La cuenta institucional se activará dentro de las 48 horas siguientes a la matrícula.",
+  "facil": "Tu cuenta institucional se activa en las 48 horas siguientes a tu matrícula.",
+  "negacion": false
+ },
+ {
+  "id": "LF041",
+  "split": "train",
+  "hechos": [
+   "H41"
+  ],
+  "tema": "Soporte tecnológico",
+  "original": "La contraseña deberá contener mínimo 12 caracteres, e incluir mayúsculas, minúsculas y números.",
+  "facil": "Tu contraseña debe tener mínimo 12 caracteres. Debe incluir mayúsculas, minúsculas y números.",
+  "negacion": false
+ },
+ {
+  "id": "LF042",
+  "split": "train",
+  "hechos": [
+   "H42"
+  ],
+  "tema": "Soporte tecnológico",
+  "original": "La Oficina de Tecnología nunca solicitará la contraseña a los usuarios por correo electrónico, por teléfono ni por chat.",
+  "facil": "La Oficina de Tecnología nunca te pide la contraseña. No la pide por correo, por teléfono ni por chat.",
+  "negacion": true
+ },
+ {
+  "id": "LF043",
+  "split": "train",
+  "hechos": [
+   "H43"
+  ],
+  "tema": "Soporte tecnológico",
+  "original": "La verificación en dos pasos será de carácter obligatorio a partir del 1 de marzo de 2026.",
+  "facil": "La verificación en dos pasos es obligatoria desde el 1 de marzo de 2026.",
+  "negacion": false
+ },
+ {
+  "id": "LF044",
+  "split": "val",
+  "hechos": [
+   "H44"
+  ],
+  "tema": "Soporte tecnológico",
+  "original": "En caso de pérdida del celular, deberá solicitarse el restablecimiento de la verificación en la mesa de ayuda, presentando el carné.",
+  "facil": "Si pierdes el celular, pide el restablecimiento en la mesa de ayuda. Debes llevar tu carné.",
+  "negacion": false
+ },
+ {
+  "id": "LF045",
+  "split": "train",
+  "hechos": [
+   "H45"
+  ],
+  "tema": "Soporte tecnológico",
+  "original": "La mesa de ayuda tecnológica atenderá de lunes a viernes de 7:00 a. m. a 7:00 p. m. y los sábados de 8:00 a. m. a 12:00 m.",
+  "facil": "La mesa de ayuda atiende de lunes a viernes de 7:00 a. m. a 7:00 p. m. Los sábados atiende de 8:00 a. m. a 12:00 m.",
+  "negacion": false
+ },
+ {
+  "id": "LF046",
+  "split": "train",
+  "hechos": [
+   "H46"
+  ],
+  "tema": "Soporte tecnológico",
+  "original": "La mesa de ayuda atenderá por el correo mesadeayuda@horizonte.edu.co, por la extensión 4500 y por el chat del portal.",
+  "facil": "Puedes contactar a la mesa de ayuda de estas formas. Escribe a mesadeayuda@horizonte.edu.co. Llama a la extensión 4500. También puedes usar el chat del portal.",
+  "negacion": false
+ },
+ {
+  "id": "LF047",
+  "split": "val",
+  "hechos": [
+   "H47"
+  ],
+  "tema": "Soporte tecnológico",
+  "original": "El tamaño máximo permitido para cada archivo cargado en el aula virtual es de 50 MB.",
+  "facil": "En el aula virtual, cada archivo puede pesar máximo 50 MB.",
+  "negacion": false
+ },
+ {
+  "id": "LF048",
+  "split": "train",
+  "hechos": [
+   "H48"
+  ],
+  "tema": "Soporte tecnológico",
+  "original": "Los invitados utilizarán la red «Horizonte-Visitantes», mediante un código diario que entrega la portería.",
+  "facil": "Los invitados usan la red «Horizonte-Visitantes». Necesitan un código diario que da la portería.",
+  "negacion": false
+ },
+ {
+  "id": "LF049",
+  "split": "train",
+  "hechos": [
+   "H49"
+  ],
+  "tema": "Soporte tecnológico",
+  "original": "La licencia de software para estudiantes terminará 30 días después del grado o del retiro.",
+  "facil": "Tu licencia termina 30 días después de tu grado o de tu retiro.",
+  "negacion": false
+ },
+ {
+  "id": "LF050",
+  "split": "train",
+  "hechos": [
+   "H50"
+  ],
+  "tema": "Soporte tecnológico",
+  "original": "El Instituto nunca solicita la contraseña por correo ni a través de enlaces. Los correos sospechosos deben reenviarse a seguridad@horizonte.edu.co.",
+  "facil": "El Instituto nunca te pide la contraseña por correo ni en un enlace. Si recibes un correo sospechoso, reenvíalo a seguridad@horizonte.edu.co.",
+  "negacion": true
+ },
+ {
+  "id": "LF051",
+  "split": "train",
+  "hechos": [
+   "H51"
+  ],
+  "tema": "Datos personales",
+  "original": "Las consultas sobre datos personales se responderán en un máximo de 10 días hábiles y los reclamos en un máximo de 15 días hábiles.",
+  "facil": "Las consultas sobre tus datos se responden en máximo 10 días hábiles. Los reclamos se responden en máximo 15 días hábiles.",
+  "negacion": false
+ },
+ {
+  "id": "LF052",
+  "split": "train",
+  "hechos": [
+   "H52"
+  ],
+  "tema": "Datos personales",
+  "original": "Las conversaciones con ATENEA se conservarán durante 90 días para mejorar el servicio y luego se eliminarán.",
+  "facil": "Las conversaciones con ATENEA se guardan 90 días para mejorar el servicio. Después se eliminan.",
+  "negacion": false
+ },
+ {
+  "id": "LF053",
+  "split": "train",
+  "hechos": [
+   "H07",
+   "H09"
+  ],
+  "tema": "Homologaciones",
+  "original": "Solo podrán homologarse las asignaturas aprobadas con una nota mínima de 3,5 sobre 5,0. Ante una respuesta negativa a la solicitud de homologación, el estudiante podrá interponer recurso de reposición dentro de los 5 días hábiles siguientes a la notificación.",
+  "facil": "Solo puedes homologar materias que aprobaste con 3,5 o más sobre 5,0. Si te niegan la homologación, puedes pedir reposición. Tienes 5 días hábiles después de recibir la respuesta.",
+  "negacion": true
+ },
+ {
+  "id": "LF054",
+  "split": "train",
+  "hechos": [
+   "H01",
+   "H09"
+  ],
+  "tema": "Homologaciones",
+  "original": "Las solicitudes de homologación deberán presentarse dentro de los quince días hábiles posteriores al inicio del período académico, de conformidad con lo dispuesto en la Circular académica 2026-04. Ante una respuesta negativa a la solicitud de homologación, el estudiante podrá interponer recurso de reposición dentro de los 5 días hábiles siguientes a la notificación.",
+  "facil": "Puedes pedir la homologación durante los primeros quince días hábiles del período. El plazo está en la Circular académica 2026-04. Si te niegan la homologación, puedes pedir reposición. Tienes 5 días hábiles después de recibir la respuesta.",
+  "negacion": false
+ },
+ {
+  "id": "LF055",
+  "split": "train",
+  "hechos": [
+   "H03",
+   "H09"
+  ],
+  "tema": "Homologaciones",
+  "original": "Con la solicitud de homologación deberán adjuntarse el certificado de notas original y los contenidos programáticos de cada asignatura cuya homologación se pretende. Ante una respuesta negativa a la solicitud de homologación, el estudiante podrá interponer recurso de reposición dentro de los 5 días hábiles siguientes a la notificación.",
+  "facil": "Para pedir la homologación debes adjuntar el certificado de notas original. También debes adjuntar los contenidos programáticos de cada materia que quieres homologar. Si te niegan la homologación, puedes pedir reposición. Tienes 5 días hábiles después de recibir la respuesta.",
+  "negacion": false
+ },
+ {
+  "id": "LF056",
+  "split": "train",
+  "hechos": [
+   "H01",
+   "H08"
+  ],
+  "tema": "Homologaciones",
+  "original": "Las solicitudes de homologación deberán presentarse dentro de los quince días hábiles posteriores al inicio del período académico, de conformidad con lo dispuesto en la Circular académica 2026-04. Podrá homologarse, como máximo, el 50 % de los créditos del programa académico.",
+  "facil": "Puedes pedir la homologación durante los primeros quince días hábiles del período. El plazo está en la Circular académica 2026-04. Puedes homologar como máximo el 50 % de los créditos de tu programa.",
+  "negacion": false
+ },
+ {
+  "id": "LF057",
+  "split": "train",
+  "hechos": [
+   "H02",
+   "H08"
+  ],
+  "tema": "Homologaciones",
+  "original": "La homologación consiste en el reconocimiento de asignaturas cursadas en otra institución o programa académico. El estudiante deberá consultar el procedimiento en el portal académico. Podrá homologarse, como máximo, el 50 % de los créditos del programa académico.",
+  "facil": "La homologación es el reconocimiento de materias que ya cursaste en otra institución o programa. El procedimiento está en el portal académico. Puedes homologar como máximo el 50 % de los créditos de tu programa.",
+  "negacion": false
+ },
+ {
+  "id": "LF058",
+  "split": "train",
+  "hechos": [
+   "H03",
+   "H08"
+  ],
+  "tema": "Homologaciones",
+  "original": "Con la solicitud de homologación deberán adjuntarse el certificado de notas original y los contenidos programáticos de cada asignatura cuya homologación se pretende. Podrá homologarse, como máximo, el 50 % de los créditos del programa académico.",
+  "facil": "Para pedir la homologación debes adjuntar el certificado de notas original. También debes adjuntar los contenidos programáticos de cada materia que quieres homologar. Puedes homologar como máximo el 50 % de los créditos de tu programa.",
+  "negacion": false
+ },
+ {
+  "id": "LF059",
+  "split": "train",
+  "hechos": [
+   "H06",
+   "H07"
+  ],
+  "tema": "Homologaciones",
+  "original": "Los estudiantes que ingresen por un convenio institucional estarán exentos del pago del estudio de homologación. Solo podrán homologarse las asignaturas aprobadas con una nota mínima de 3,5 sobre 5,0.",
+  "facil": "Si llegas por un convenio institucional, no pagas el estudio de homologación. Solo puedes homologar materias que aprobaste con 3,5 o más sobre 5,0.",
+  "negacion": true
+ },
+ {
+  "id": "LF060",
+  "split": "train",
+  "hechos": [
+   "H07",
+   "H08"
+  ],
+  "tema": "Homologaciones",
+  "original": "Solo podrán homologarse las asignaturas aprobadas con una nota mínima de 3,5 sobre 5,0. Podrá homologarse, como máximo, el 50 % de los créditos del programa académico.",
+  "facil": "Solo puedes homologar materias que aprobaste con 3,5 o más sobre 5,0. Puedes homologar como máximo el 50 % de los créditos de tu programa.",
+  "negacion": true
+ },
+ {
+  "id": "LF061",
+  "split": "train",
+  "hechos": [
+   "H02",
+   "H03"
+  ],
+  "tema": "Homologaciones",
+  "original": "La homologación consiste en el reconocimiento de asignaturas cursadas en otra institución o programa académico. El estudiante deberá consultar el procedimiento en el portal académico. Con la solicitud de homologación deberán adjuntarse el certificado de notas original y los contenidos programáticos de cada asignatura cuya homologación se pretende.",
+  "facil": "La homologación es el reconocimiento de materias que ya cursaste en otra institución o programa. El procedimiento está en el portal académico. Para pedir la homologación debes adjuntar el certificado de notas original. También debes adjuntar los contenidos programáticos de cada materia que quieres homologar.",
+  "negacion": false
+ },
+ {
+  "id": "LF062",
+  "split": "train",
+  "hechos": [
+   "H18",
+   "H23"
+  ],
+  "tema": "Matrícula",
+  "original": "La cancelación de asignaturas podrá efectuarse hasta la semana 8, sin que quede registrada nota reprobatoria. La matrícula podrá pagarse hasta en 4 cuotas mensuales, sin intereses.",
+  "facil": "Puedes cancelar una materia hasta la semana 8. Así no te queda nota reprobatoria. Puedes pagar la matrícula hasta en 4 cuotas mensuales. No pagas intereses.",
+  "negacion": true
+ },
+ {
+  "id": "LF063",
+  "split": "train",
+  "hechos": [
+   "H15",
+   "H19"
+  ],
+  "tema": "Matrícula",
+  "original": "Para ser considerado estudiante de tiempo completo se deberán inscribir mínimo 8 créditos por período. En caso de cancelación del período académico hasta la semana 4 se devolverá el 70 % del valor pagado. A partir de la semana 5 no habrá lugar a devolución.",
+  "facil": "Para ser estudiante de tiempo completo debes inscribir mínimo 8 créditos por período. Si cancelas el período hasta la semana 4, te devuelven el 70 % de lo que pagaste. Desde la semana 5 no te devuelven nada.",
+  "negacion": true
+ },
+ {
+  "id": "LF064",
+  "split": "train",
+  "hechos": [
+   "H14",
+   "H15"
+  ],
+  "tema": "Matrícula",
+  "original": "El valor del crédito académico es de 210.000 pesos, de acuerdo con la Norma de derechos pecuniarios 2026. Para ser considerado estudiante de tiempo completo se deberán inscribir mínimo 8 créditos por período.",
+  "facil": "Cada crédito académico cuesta 210.000 pesos. Lo dice la Norma de derechos pecuniarios 2026. Para ser estudiante de tiempo completo debes inscribir mínimo 8 créditos por período.",
+  "negacion": false
+ },
+ {
+  "id": "LF065",
+  "split": "train",
+  "hechos": [
+   "H13",
+   "H18"
+  ],
+  "tema": "Matrícula",
+  "original": "La matrícula extemporánea causará un recargo del 10 % sobre el valor de la matrícula, según la Norma de derechos pecuniarios 2026. La cancelación de asignaturas podrá efectuarse hasta la semana 8, sin que quede registrada nota reprobatoria.",
+  "facil": "Si matriculas tarde, pagas un recargo del 10 % sobre el valor de la matrícula. Está en la Norma de derechos pecuniarios 2026. Puedes cancelar una materia hasta la semana 8. Así no te queda nota reprobatoria.",
+  "negacion": true
+ },
+ {
+  "id": "LF066",
+  "split": "train",
+  "hechos": [
+   "H14",
+   "H16"
+  ],
+  "tema": "Matrícula",
+  "original": "El valor del crédito académico es de 210.000 pesos, de acuerdo con la Norma de derechos pecuniarios 2026. Los estudiantes con promedio acumulado igual o superior a 4,2 podrán inscribir hasta 23 créditos, previa autorización de la dirección del programa.",
+  "facil": "Cada crédito académico cuesta 210.000 pesos. Lo dice la Norma de derechos pecuniarios 2026. Si tu promedio acumulado es 4,2 o más, puedes inscribir hasta 23 créditos. La dirección del programa debe autorizarlo.",
+  "negacion": false
+ },
+ {
+  "id": "LF067",
+  "split": "train",
+  "hechos": [
+   "H14",
+   "H23"
+  ],
+  "tema": "Matrícula",
+  "original": "El valor del crédito académico es de 210.000 pesos, de acuerdo con la Norma de derechos pecuniarios 2026. La matrícula podrá pagarse hasta en 4 cuotas mensuales, sin intereses.",
+  "facil": "Cada crédito académico cuesta 210.000 pesos. Lo dice la Norma de derechos pecuniarios 2026. Puedes pagar la matrícula hasta en 4 cuotas mensuales. No pagas intereses.",
+  "negacion": true
+ },
+ {
+  "id": "LF068",
+  "split": "train",
+  "hechos": [
+   "H14",
+   "H18"
+  ],
+  "tema": "Matrícula",
+  "original": "El valor del crédito académico es de 210.000 pesos, de acuerdo con la Norma de derechos pecuniarios 2026. La cancelación de asignaturas podrá efectuarse hasta la semana 8, sin que quede registrada nota reprobatoria.",
+  "facil": "Cada crédito académico cuesta 210.000 pesos. Lo dice la Norma de derechos pecuniarios 2026. Puedes cancelar una materia hasta la semana 8. Así no te queda nota reprobatoria.",
+  "negacion": true
+ },
+ {
+  "id": "LF069",
+  "split": "train",
+  "hechos": [
+   "H11",
+   "H23"
+  ],
+  "tema": "Matrícula",
+  "original": "La inscripción ordinaria de asignaturas para el período 2026-1 se realizará entre el 12 y el 23 de enero de 2026 a través del portal académico. La matrícula podrá pagarse hasta en 4 cuotas mensuales, sin intereses.",
+  "facil": "Puedes inscribir tus materias del período 2026-1 del 12 al 23 de enero de 2026. Lo haces en el portal académico. Puedes pagar la matrícula hasta en 4 cuotas mensuales. No pagas intereses.",
+  "negacion": true
+ },
+ {
+  "id": "LF070",
+  "split": "train",
+  "hechos": [
+   "H19",
+   "H21"
+  ],
+  "tema": "Matrícula",
+  "original": "En caso de cancelación del período académico hasta la semana 4 se devolverá el 70 % del valor pagado. A partir de la semana 5 no habrá lugar a devolución. El período académico 2026-2 se desarrollará del 3 de agosto al 11 de diciembre de 2026.",
+  "facil": "Si cancelas el período hasta la semana 4, te devuelven el 70 % de lo que pagaste. Desde la semana 5 no te devuelven nada. El período 2026-2 empieza el 3 de agosto de 2026. Termina el 11 de diciembre de 2026.",
+  "negacion": true
+ },
+ {
+  "id": "LF071",
+  "split": "train",
+  "hechos": [
+   "H27",
+   "H28"
+  ],
+  "tema": "Certificados",
+  "original": "Los certificados de estudios se solicitan a través del portal académico, en la opción «Certificados». La constancia de matrícula se descargará del portal de forma inmediata y sin costo.",
+  "facil": "Pides los certificados de estudios en el portal académico. Entra a la opción «Certificados». La constancia de matrícula es gratis. La descargas del portal y la recibes de inmediato.",
+  "negacion": true
+ },
+ {
+  "id": "LF072",
+  "split": "train",
+  "hechos": [
+   "H35",
+   "H36"
+  ],
+  "tema": "Certificados",
+  "original": "Los derechos de grado tienen un valor de 380.000 pesos. La solicitud de grado deberá radicarse con 45 días de anticipación a la fecha de la ceremonia.",
+  "facil": "Los derechos de grado cuestan 380.000 pesos. Debes radicar la solicitud de grado 45 días antes de la ceremonia.",
+  "negacion": false
+ },
+ {
+  "id": "LF073",
+  "split": "train",
+  "hechos": [
+   "H27",
+   "H37"
+  ],
+  "tema": "Certificados",
+  "original": "Los certificados de estudios se solicitan a través del portal académico, en la opción «Certificados». El certificado de estudios tiene un valor de 18.000 pesos, según la Norma de derechos pecuniarios 2026.",
+  "facil": "Pides los certificados de estudios en el portal académico. Entra a la opción «Certificados». El certificado de estudios cuesta 18.000 pesos. Lo dice la Norma de derechos pecuniarios 2026.",
+  "negacion": false
+ },
+ {
+  "id": "LF074",
+  "split": "train",
+  "hechos": [
+   "H28",
+   "H35"
+  ],
+  "tema": "Certificados",
+  "original": "La constancia de matrícula se descargará del portal de forma inmediata y sin costo. Los derechos de grado tienen un valor de 380.000 pesos.",
+  "facil": "La constancia de matrícula es gratis. La descargas del portal y la recibes de inmediato. Los derechos de grado cuestan 380.000 pesos.",
+  "negacion": true
+ },
+ {
+  "id": "LF075",
+  "split": "train",
+  "hechos": [
+   "H28",
+   "H33"
+  ],
+  "tema": "Certificados",
+  "original": "La constancia de matrícula se descargará del portal de forma inmediata y sin costo. El paz y salvo se generará en el portal cuando el estudiante no tenga deudas con la biblioteca ni con tesorería.",
+  "facil": "La constancia de matrícula es gratis. La descargas del portal y la recibes de inmediato. El paz y salvo se genera en el portal. Solo se genera si no debes nada en la biblioteca ni en tesorería.",
+  "negacion": true
+ },
+ {
+  "id": "LF076",
+  "split": "train",
+  "hechos": [
+   "H28",
+   "H36"
+  ],
+  "tema": "Certificados",
+  "original": "La constancia de matrícula se descargará del portal de forma inmediata y sin costo. La solicitud de grado deberá radicarse con 45 días de anticipación a la fecha de la ceremonia.",
+  "facil": "La constancia de matrícula es gratis. La descargas del portal y la recibes de inmediato. Debes radicar la solicitud de grado 45 días antes de la ceremonia.",
+  "negacion": true
+ },
+ {
+  "id": "LF077",
+  "split": "train",
+  "hechos": [
+   "H33",
+   "H36"
+  ],
+  "tema": "Certificados",
+  "original": "El paz y salvo se generará en el portal cuando el estudiante no tenga deudas con la biblioteca ni con tesorería. La solicitud de grado deberá radicarse con 45 días de anticipación a la fecha de la ceremonia.",
+  "facil": "El paz y salvo se genera en el portal. Solo se genera si no debes nada en la biblioteca ni en tesorería. Debes radicar la solicitud de grado 45 días antes de la ceremonia.",
+  "negacion": true
+ },
+ {
+  "id": "LF078",
+  "split": "train",
+  "hechos": [
+   "H33",
+   "H37"
+  ],
+  "tema": "Certificados",
+  "original": "El paz y salvo se generará en el portal cuando el estudiante no tenga deudas con la biblioteca ni con tesorería. El certificado de estudios tiene un valor de 18.000 pesos, según la Norma de derechos pecuniarios 2026.",
+  "facil": "El paz y salvo se genera en el portal. Solo se genera si no debes nada en la biblioteca ni en tesorería. El certificado de estudios cuesta 18.000 pesos. Lo dice la Norma de derechos pecuniarios 2026.",
+  "negacion": true
+ },
+ {
+  "id": "LF079",
+  "split": "train",
+  "hechos": [
+   "H31",
+   "H37"
+  ],
+  "tema": "Certificados",
+  "original": "El Instituto expedirá el certificado y la apostilla deberá ser tramitada por el estudiante ante la Cancillería. El Instituto no cobra por este acompañamiento. El certificado de estudios tiene un valor de 18.000 pesos, según la Norma de derechos pecuniarios 2026.",
+  "facil": "El Instituto te da el certificado. Tú tramitas la apostilla en la Cancillería. El Instituto no cobra por ayudarte. El certificado de estudios cuesta 18.000 pesos. Lo dice la Norma de derechos pecuniarios 2026.",
+  "negacion": true
+ },
+ {
+  "id": "LF080",
+  "split": "train",
+  "hechos": [
+   "H48",
+   "H49"
+  ],
+  "tema": "Soporte tecnológico",
+  "original": "Los invitados utilizarán la red «Horizonte-Visitantes», mediante un código diario que entrega la portería. La licencia de software para estudiantes terminará 30 días después del grado o del retiro.",
+  "facil": "Los invitados usan la red «Horizonte-Visitantes». Necesitan un código diario que da la portería. Tu licencia termina 30 días después de tu grado o de tu retiro.",
+  "negacion": false
+ },
+ {
+  "id": "LF081",
+  "split": "train",
+  "hechos": [
+   "H46",
+   "H49"
+  ],
+  "tema": "Soporte tecnológico",
+  "original": "La mesa de ayuda atenderá por el correo mesadeayuda@horizonte.edu.co, por la extensión 4500 y por el chat del portal. La licencia de software para estudiantes terminará 30 días después del grado o del retiro.",
+  "facil": "Puedes contactar a la mesa de ayuda de estas formas. Escribe a mesadeayuda@horizonte.edu.co. Llama a la extensión 4500. También puedes usar el chat del portal. Tu licencia termina 30 días después de tu grado o de tu retiro.",
+  "negacion": false
+ },
+ {
+  "id": "LF082",
+  "split": "train",
+  "hechos": [
+   "H38",
+   "H41"
+  ],
+  "tema": "Soporte tecnológico",
+  "original": "En caso de olvido de la contraseña, el usuario deberá utilizar la opción «Recuperar contraseña» de la pantalla de ingreso y seguir las instrucciones enviadas a su correo institucional. La contraseña deberá contener mínimo 12 caracteres, e incluir mayúsculas, minúsculas y números.",
+  "facil": "Si olvidaste tu contraseña, usa la opción «Recuperar contraseña» en la pantalla de ingreso. Después sigue las instrucciones que llegan a tu correo institucional. Tu contraseña debe tener mínimo 12 caracteres. Debe incluir mayúsculas, minúsculas y números.",
+  "negacion": false
+ },
+ {
+  "id": "LF083",
+  "split": "train",
+  "hechos": [
+   "H38",
+   "H43"
+  ],
+  "tema": "Soporte tecnológico",
+  "original": "En caso de olvido de la contraseña, el usuario deberá utilizar la opción «Recuperar contraseña» de la pantalla de ingreso y seguir las instrucciones enviadas a su correo institucional. La verificación en dos pasos será de carácter obligatorio a partir del 1 de marzo de 2026.",
+  "facil": "Si olvidaste tu contraseña, usa la opción «Recuperar contraseña» en la pantalla de ingreso. Después sigue las instrucciones que llegan a tu correo institucional. La verificación en dos pasos es obligatoria desde el 1 de marzo de 2026.",
+  "negacion": false
+ },
+ {
+  "id": "LF084",
+  "split": "train",
+  "hechos": [
+   "H45",
+   "H50"
+  ],
+  "tema": "Soporte tecnológico",
+  "original": "La mesa de ayuda tecnológica atenderá de lunes a viernes de 7:00 a. m. a 7:00 p. m. y los sábados de 8:00 a. m. a 12:00 m. El Instituto nunca solicita la contraseña por correo ni a través de enlaces. Los correos sospechosos deben reenviarse a seguridad@horizonte.edu.co.",
+  "facil": "La mesa de ayuda atiende de lunes a viernes de 7:00 a. m. a 7:00 p. m. Los sábados atiende de 8:00 a. m. a 12:00 m. El Instituto nunca te pide la contraseña por correo ni en un enlace. Si recibes un correo sospechoso, reenvíalo a seguridad@horizonte.edu.co.",
+  "negacion": true
+ },
+ {
+  "id": "LF085",
+  "split": "train",
+  "hechos": [
+   "H42",
+   "H45"
+  ],
+  "tema": "Soporte tecnológico",
+  "original": "La Oficina de Tecnología nunca solicitará la contraseña a los usuarios por correo electrónico, por teléfono ni por chat. La mesa de ayuda tecnológica atenderá de lunes a viernes de 7:00 a. m. a 7:00 p. m. y los sábados de 8:00 a. m. a 12:00 m.",
+  "facil": "La Oficina de Tecnología nunca te pide la contraseña. No la pide por correo, por teléfono ni por chat. La mesa de ayuda atiende de lunes a viernes de 7:00 a. m. a 7:00 p. m. Los sábados atiende de 8:00 a. m. a 12:00 m.",
+  "negacion": true
+ },
+ {
+  "id": "LF086",
+  "split": "train",
+  "hechos": [
+   "H43",
+   "H49"
+  ],
+  "tema": "Soporte tecnológico",
+  "original": "La verificación en dos pasos será de carácter obligatorio a partir del 1 de marzo de 2026. La licencia de software para estudiantes terminará 30 días después del grado o del retiro.",
+  "facil": "La verificación en dos pasos es obligatoria desde el 1 de marzo de 2026. Tu licencia termina 30 días después de tu grado o de tu retiro.",
+  "negacion": false
+ },
+ {
+  "id": "LF087",
+  "split": "train",
+  "hechos": [
+   "H38",
+   "H49"
+  ],
+  "tema": "Soporte tecnológico",
+  "original": "En caso de olvido de la contraseña, el usuario deberá utilizar la opción «Recuperar contraseña» de la pantalla de ingreso y seguir las instrucciones enviadas a su correo institucional. La licencia de software para estudiantes terminará 30 días después del grado o del retiro.",
+  "facil": "Si olvidaste tu contraseña, usa la opción «Recuperar contraseña» en la pantalla de ingreso. Después sigue las instrucciones que llegan a tu correo institucional. Tu licencia termina 30 días después de tu grado o de tu retiro.",
+  "negacion": false
+ },
+ {
+  "id": "LF088",
+  "split": "train",
+  "hechos": [
+   "H42",
+   "H49"
+  ],
+  "tema": "Soporte tecnológico",
+  "original": "La Oficina de Tecnología nunca solicitará la contraseña a los usuarios por correo electrónico, por teléfono ni por chat. La licencia de software para estudiantes terminará 30 días después del grado o del retiro.",
+  "facil": "La Oficina de Tecnología nunca te pide la contraseña. No la pide por correo, por teléfono ni por chat. Tu licencia termina 30 días después de tu grado o de tu retiro.",
+  "negacion": true
+ },
+ {
+  "id": "LF089",
+  "split": "train",
+  "hechos": [
+   "H51",
+   "H52"
+  ],
+  "tema": "Datos personales",
+  "original": "Las consultas sobre datos personales se responderán en un máximo de 10 días hábiles y los reclamos en un máximo de 15 días hábiles. Las conversaciones con ATENEA se conservarán durante 90 días para mejorar el servicio y luego se eliminarán.",
+  "facil": "Las consultas sobre tus datos se responden en máximo 10 días hábiles. Los reclamos se responden en máximo 15 días hábiles. Las conversaciones con ATENEA se guardan 90 días para mejorar el servicio. Después se eliminan.",
+  "negacion": false
+ },
+ {
+  "id": "LF090",
+  "split": "val",
+  "hechos": [
+   "H29",
+   "H30"
+  ],
+  "tema": "Certificados",
+  "original": "El duplicado del diploma se entregará en un término de 30 días hábiles. El certificado digital tendrá la misma validez que el certificado físico.",
+  "facil": "El duplicado del diploma se entrega en 30 días hábiles. El certificado digital vale igual que el certificado en papel.",
+  "negacion": false
+ },
+ {
+  "id": "LF091",
+  "split": "val",
+  "hechos": [
+   "H44",
+   "H47"
+  ],
+  "tema": "Soporte tecnológico",
+  "original": "En caso de pérdida del celular, deberá solicitarse el restablecimiento de la verificación en la mesa de ayuda, presentando el carné. El tamaño máximo permitido para cada archivo cargado en el aula virtual es de 50 MB.",
+  "facil": "Si pierdes el celular, pide el restablecimiento en la mesa de ayuda. Debes llevar tu carné. En el aula virtual, cada archivo puede pesar máximo 50 MB.",
+  "negacion": false
+ },
+ {
+  "id": "LF092",
+  "split": "test",
+  "hechos": [
+   "H04",
+   "H10"
+  ],
+  "tema": "Homologaciones",
+  "original": "La respuesta a la solicitud de homologación se notificará al correo institucional en un término máximo de 20 días hábiles contados desde la radicación. La condición de estudiante proveniente de institución con convenio se acreditará mediante la carta de convenio que expida la institución de origen.",
+  "facil": "Te responden en máximo 20 días hábiles después de radicar la solicitud. La respuesta llega a tu correo institucional. Para acreditar el convenio necesitas la carta de convenio. La expide la institución de donde vienes.",
+  "negacion": false
+ },
+ {
+  "id": "LF093",
+  "split": "test",
+  "hechos": [
+   "H20",
+   "H22"
+  ],
+  "tema": "Matrícula",
+  "original": "El reintegro deberá solicitarse hasta 30 días calendario antes del inicio del período académico. El período académico 2026-1 iniciará el 2 de febrero de 2026 y finalizará el 12 de junio de 2026.",
+  "facil": "Debes pedir el reintegro hasta 30 días calendario antes de que empiece el período. El período 2026-1 empieza el 2 de febrero de 2026. Termina el 12 de junio de 2026.",
+  "negacion": false
+ },
+ {
+  "id": "LF094",
+  "split": "test",
+  "hechos": [
+   "H39",
+   "H40"
+  ],
+  "tema": "Soporte tecnológico",
+  "original": "Los errores del aula virtual o del portal se reportarán a la mesa de ayuda tecnológica, indicando el momento del error y adjuntando una captura de pantalla. La cuenta institucional se activará dentro de las 48 horas siguientes a la matrícula.",
+  "facil": "Reporta los errores del aula virtual o del portal a la mesa de ayuda tecnológica. Dile en qué momento pasó el error y envía una captura de pantalla. Tu cuenta institucional se activa en las 48 horas siguientes a tu matrícula.",
+  "negacion": false
+ }
+]

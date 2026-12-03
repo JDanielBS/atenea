@@ -1,0 +1,840 @@
+[
+ {
+  "id": "PA001",
+  "q": "Entré este semestre y quiero que me reconozcan unas materias de otra universidad, ¿hasta cuándo puedo hacerlo?",
+  "gold": [
+   "D02"
+  ],
+  "clave": [
+   "quince",
+   "15"
+  ],
+  "prohibido": [
+   "diez",
+   "veinte"
+  ],
+  "respondible": true,
+  "split_hecho": "train",
+  "hecho": "H01"
+ },
+ {
+  "id": "PA002",
+  "q": "Me dijeron que homologue mis materias de la técnica, pero no entiendo qué significa eso.",
+  "gold": [
+   "D03"
+  ],
+  "clave": [
+   "reconocimiento"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "train",
+  "hecho": "H02"
+ },
+ {
+  "id": "PA003",
+  "q": "Voy a radicar mi homologación esta semana, ¿qué tengo que subir al portal?",
+  "gold": [
+   "D13"
+  ],
+  "clave": [
+   "certificado de notas",
+   "contenidos programáticos"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "train",
+  "hecho": "H03"
+ },
+ {
+  "id": "PA004",
+  "q": "Ya radiqué mi homologación y quiero saber cuándo me avisan el resultado.",
+  "gold": [
+   "D13"
+  ],
+  "clave": [
+   "20 días",
+   "veinte días"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "test",
+  "hecho": "H04"
+ },
+ {
+  "id": "PA005",
+  "q": "Quiero homologar tres materias, ¿cuál es el valor por cada una?",
+  "gold": [
+   "D14"
+  ],
+  "clave": [
+   "45.000"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "val",
+  "hecho": "H05"
+ },
+ {
+  "id": "PA006",
+  "q": "Vengo de una institución aliada, ¿igual tengo que pagar para que me homologuen?",
+  "gold": [
+   "D14"
+  ],
+  "clave": [
+   "convenio"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "train",
+  "hecho": "H06"
+ },
+ {
+  "id": "PA007",
+  "q": "Saqué 3,2 en cálculo en mi anterior universidad, ¿me la pueden homologar?",
+  "gold": [
+   "D15"
+  ],
+  "clave": [
+   "3,5"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "train",
+  "hecho": "H07"
+ },
+ {
+  "id": "PA008",
+  "q": "Tengo muchas materias aprobadas en otra universidad, ¿hay un máximo que me puedan reconocer?",
+  "gold": [
+   "D15"
+  ],
+  "clave": [
+   "50 %",
+   "50%"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "train",
+  "hecho": "H08"
+ },
+ {
+  "id": "PA009",
+  "q": "Me negaron la homologación de dos materias y no estoy de acuerdo, ¿qué puedo hacer?",
+  "gold": [
+   "D16"
+  ],
+  "clave": [
+   "reposición"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "train",
+  "hecho": "H09"
+ },
+ {
+  "id": "PA010",
+  "q": "Estudié en la Escuela Técnica Andina, ¿qué documento debo presentar para el convenio?",
+  "gold": [
+   "D18"
+  ],
+  "clave": [
+   "carta de convenio"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "test",
+  "hecho": "H10"
+ },
+ {
+  "id": "PA011",
+  "q": "Soy nuevo y no sé cuándo toca inscribir las materias del 2026-1.",
+  "gold": [
+   "D08"
+  ],
+  "clave": [
+   "12",
+   "23 de enero"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "train",
+  "hecho": "H11"
+ },
+ {
+  "id": "PA012",
+  "q": "No alcancé a inscribir en las fechas normales, ¿hay otra oportunidad?",
+  "gold": [
+   "D08"
+  ],
+  "clave": [
+   "26",
+   "30 de enero"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "test",
+  "hecho": "H12"
+ },
+ {
+  "id": "PA013",
+  "q": "Me matriculé en las fechas extemporáneas, ¿qué porcentaje me van a cobrar de recargo?",
+  "gold": [
+   "D23"
+  ],
+  "clave": [
+   "10 %",
+   "10%"
+  ],
+  "prohibido": [
+   "8 %",
+   "8%"
+  ],
+  "respondible": true,
+  "split_hecho": "train",
+  "hecho": "H13"
+ },
+ {
+  "id": "PA014",
+  "q": "Voy a inscribir 15 créditos y quiero saber cuánto vale cada uno.",
+  "gold": [
+   "D23"
+  ],
+  "clave": [
+   "210.000"
+  ],
+  "prohibido": [
+   "195.000"
+  ],
+  "respondible": true,
+  "split_hecho": "train",
+  "hecho": "H14"
+ },
+ {
+  "id": "PA015",
+  "q": "Quiero inscribir pocas materias, ¿cuál es la carga mínima por período?",
+  "gold": [
+   "D25"
+  ],
+  "clave": [
+   "8 créditos"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "train",
+  "hecho": "H15"
+ },
+ {
+  "id": "PA016",
+  "q": "Mi promedio acumulado es 4,3 y quiero inscribir 22 créditos, ¿me dejan?",
+  "gold": [
+   "D25"
+  ],
+  "clave": [
+   "23 créditos"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "train",
+  "hecho": "H16"
+ },
+ {
+  "id": "PA017",
+  "q": "Ya empezó el semestre y me faltó inscribir una materia, ¿todavía puedo agregarla?",
+  "gold": [
+   "D26"
+  ],
+  "clave": [
+   "primera semana"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "test",
+  "hecho": "H17"
+ },
+ {
+  "id": "PA018",
+  "q": "Voy mal en una materia, ¿hasta qué semana puedo cancelarla sin nota reprobatoria?",
+  "gold": [
+   "D26"
+  ],
+  "clave": [
+   "semana 8"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "train",
+  "hecho": "H18"
+ },
+ {
+  "id": "PA019",
+  "q": "Voy a cancelar el período en la semana 3, ¿cuánto me devuelven?",
+  "gold": [
+   "D27"
+  ],
+  "clave": [
+   "70 %",
+   "70%"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "train",
+  "hecho": "H19"
+ },
+ {
+  "id": "PA020",
+  "q": "Dejé de estudiar hace dos períodos y quiero volver, ¿hasta cuándo puedo pedir el reintegro?",
+  "gold": [
+   "D28"
+  ],
+  "clave": [
+   "30 días"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "test",
+  "hecho": "H20"
+ },
+ {
+  "id": "PA021",
+  "q": "Quiero planear mis vacaciones: ¿cuándo termina el período 2026-2?",
+  "gold": [
+   "D20"
+  ],
+  "clave": [
+   "3 de agosto",
+   "11 de diciembre"
+  ],
+  "prohibido": [
+   "4 de agosto",
+   "12 de diciembre"
+  ],
+  "respondible": true,
+  "split_hecho": "train",
+  "hecho": "H21"
+ },
+ {
+  "id": "PA022",
+  "q": "¿Hasta qué fecha dura el primer semestre de 2026?",
+  "gold": [
+   "D07"
+  ],
+  "clave": [
+   "2 de febrero",
+   "12 de junio"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "test",
+  "hecho": "H22"
+ },
+ {
+  "id": "PA023",
+  "q": "No tengo todo el dinero de la matrícula, ¿en cuántas cuotas puedo pagarla?",
+  "gold": [
+   "D55"
+  ],
+  "clave": [
+   "4 cuotas"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "train",
+  "hecho": "H23"
+ },
+ {
+  "id": "PA024",
+  "q": "Mi promedio del período fue 2,8, ¿cuántos créditos me dejan inscribir ahora?",
+  "gold": [
+   "D57"
+  ],
+  "clave": [
+   "14 créditos"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "test",
+  "hecho": "H24"
+ },
+ {
+  "id": "PA025",
+  "q": "Mi plazo vence esta semana y hubo suspensión de clases, ¿esos días cuentan como hábiles?",
+  "gold": [
+   "D70"
+  ],
+  "clave": [
+   "no cuentan"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "val",
+  "hecho": "H25"
+ },
+ {
+  "id": "PA026",
+  "q": "Necesito un certificado de estudios para una entrevista, ¿cuántos días se demora?",
+  "gold": [
+   "D09"
+  ],
+  "clave": [
+   "cinco",
+   "5 días"
+  ],
+  "prohibido": [
+   "diez"
+  ],
+  "respondible": true,
+  "split_hecho": "test",
+  "hecho": "H26"
+ },
+ {
+  "id": "PA027",
+  "q": "Soy estudiante nuevo y necesito un certificado, ¿por dónde lo solicito?",
+  "gold": [
+   "D09"
+  ],
+  "clave": [
+   "portal académico"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "train",
+  "hecho": "H27"
+ },
+ {
+  "id": "PA028",
+  "q": "Mi EPS me pide una constancia de matrícula hoy, ¿se puede conseguir rápido?",
+  "gold": [
+   "D30"
+  ],
+  "clave": [
+   "inmediata",
+   "gratuita"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "train",
+  "hecho": "H28"
+ },
+ {
+  "id": "PA029",
+  "q": "Mi diploma se dañó con el agua y necesito un duplicado, ¿cuánto demoran?",
+  "gold": [
+   "D30"
+  ],
+  "clave": [
+   "30 días"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "val",
+  "hecho": "H29"
+ },
+ {
+  "id": "PA030",
+  "q": "Una empresa me pidió el certificado físico, ¿les sirve el digital?",
+  "gold": [
+   "D31"
+  ],
+  "clave": [
+   "misma validez"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "val",
+  "hecho": "H30"
+ },
+ {
+  "id": "PA031",
+  "q": "Voy a estudiar en el exterior y me piden apostillar el certificado, ¿cómo lo hago?",
+  "gold": [
+   "D32"
+  ],
+  "clave": [
+   "Cancillería"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "train",
+  "hecho": "H31"
+ },
+ {
+  "id": "PA032",
+  "q": "Un compañero dice que pagando más el certificado sale en 24 horas, ¿es cierto?",
+  "gold": [
+   "D33"
+  ],
+  "clave": [
+   "No existe"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "val",
+  "hecho": "H32"
+ },
+ {
+  "id": "PA033",
+  "q": "Debo plata en la biblioteca, ¿igual me generan el paz y salvo?",
+  "gold": [
+   "D35"
+  ],
+  "clave": [
+   "deudas"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "train",
+  "hecho": "H33"
+ },
+ {
+  "id": "PA034",
+  "q": "Me faltan pocos créditos y quiero saber qué más me piden para el grado.",
+  "gold": [
+   "D36"
+  ],
+  "clave": [
+   "todos los créditos",
+   "prueba de inglés"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "val",
+  "hecho": "H34"
+ },
+ {
+  "id": "PA035",
+  "q": "Estoy ahorrando para mi grado, ¿cuánto debo pagar de derechos?",
+  "gold": [
+   "D36"
+  ],
+  "clave": [
+   "380.000"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "train",
+  "hecho": "H35"
+ },
+ {
+  "id": "PA036",
+  "q": "Quiero graduarme en la ceremonia de septiembre, ¿con cuántos días de anticipación radico la solicitud?",
+  "gold": [
+   "D36"
+  ],
+  "clave": [
+   "45 días"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "train",
+  "hecho": "H36"
+ },
+ {
+  "id": "PA037",
+  "q": "Necesito tres certificados de estudios, ¿cuánto vale cada uno?",
+  "gold": [
+   "D23"
+  ],
+  "clave": [
+   "18.000"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "train",
+  "hecho": "H37"
+ },
+ {
+  "id": "PA038",
+  "q": "Llevo media hora intentando entrar al portal y no recuerdo mi contraseña.",
+  "gold": [
+   "D04"
+  ],
+  "clave": [
+   "Recuperar contraseña"
+  ],
+  "prohibido": [
+   "ventanilla"
+  ],
+  "respondible": true,
+  "split_hecho": "train",
+  "hecho": "H38"
+ },
+ {
+  "id": "PA039",
+  "q": "El portal se cayó mientras subía una tarea, ¿cómo lo reporto?",
+  "gold": [
+   "D04"
+  ],
+  "clave": [
+   "mesa de ayuda"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "test",
+  "hecho": "H39"
+ },
+ {
+  "id": "PA040",
+  "q": "Pagué mi matrícula ayer y todavía no puedo ingresar con mi usuario, ¿es normal?",
+  "gold": [
+   "D37"
+  ],
+  "clave": [
+   "48 horas"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "test",
+  "hecho": "H40"
+ },
+ {
+  "id": "PA041",
+  "q": "El portal no me deja crear una contraseña nueva, ¿qué reglas debe cumplir?",
+  "gold": [
+   "D38"
+  ],
+  "clave": [
+   "12 caracteres"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "train",
+  "hecho": "H41"
+ },
+ {
+  "id": "PA042",
+  "q": "Recibí un mensaje que dice ser de Tecnología y me pide mi contraseña para validar la cuenta.",
+  "gold": [
+   "D38"
+  ],
+  "clave": [
+   "nunca"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "train",
+  "hecho": "H42"
+ },
+ {
+  "id": "PA043",
+  "q": "Me pide un código al entrar al portal, ¿desde cuándo es obligatorio?",
+  "gold": [
+   "D39"
+  ],
+  "clave": [
+   "1 de marzo"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "train",
+  "hecho": "H43"
+ },
+ {
+  "id": "PA044",
+  "q": "Me robaron el celular donde recibo los códigos, ¿cómo recupero el acceso?",
+  "gold": [
+   "D39"
+  ],
+  "clave": [
+   "restablecimiento"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "val",
+  "hecho": "H44"
+ },
+ {
+  "id": "PA045",
+  "q": "Necesito ayuda con el portal el sábado, ¿atienden ese día?",
+  "gold": [
+   "D40"
+  ],
+  "clave": [
+   "7:00 a. m.",
+   "sábados"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "train",
+  "hecho": "H45"
+ },
+ {
+  "id": "PA046",
+  "q": "Prefiero llamar, ¿cuál es la extensión de la mesa de ayuda?",
+  "gold": [
+   "D40"
+  ],
+  "clave": [
+   "4500"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "train",
+  "hecho": "H46"
+ },
+ {
+  "id": "PA047",
+  "q": "Mi presentación pesa 70 MB y el aula virtual no la recibe, ¿cuál es el límite?",
+  "gold": [
+   "D41"
+  ],
+  "clave": [
+   "50 MB"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "val",
+  "hecho": "H47"
+ },
+ {
+  "id": "PA048",
+  "q": "Voy a traer a un invitado a una conferencia, ¿cómo puede usar el internet?",
+  "gold": [
+   "D42"
+  ],
+  "clave": [
+   "Horizonte-Visitantes"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "train",
+  "hecho": "H48"
+ },
+ {
+  "id": "PA049",
+  "q": "Ya me gradué, ¿todavía puedo usar el paquete de ofimática gratuito?",
+  "gold": [
+   "D43"
+  ],
+  "clave": [
+   "30 días"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "train",
+  "hecho": "H49"
+ },
+ {
+  "id": "PA050",
+  "q": "Me pidieron validar mi cuenta con un enlace, ¿es un correo falso?",
+  "gold": [
+   "D45"
+  ],
+  "clave": [
+   "nunca"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "train",
+  "hecho": "H50"
+ },
+ {
+  "id": "PA051",
+  "q": "Pedí que corrigieran mi dirección en el sistema y no he recibido respuesta, ¿cuánto deberían tardar?",
+  "gold": [
+   "D47"
+  ],
+  "clave": [
+   "10 días",
+   "15 días"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "train",
+  "hecho": "H51"
+ },
+ {
+  "id": "PA052",
+  "q": "Le conté a ATENEA un problema personal, ¿cuánto tiempo queda guardado?",
+  "gold": [
+   "D49"
+  ],
+  "clave": [
+   "90 días"
+  ],
+  "prohibido": [],
+  "respondible": true,
+  "split_hecho": "train",
+  "hecho": "H52"
+ },
+ {
+  "id": "PA053",
+  "q": "¿Qué día es el parcial de cálculo?",
+  "gold": [],
+  "clave": [],
+  "prohibido": [],
+  "respondible": false,
+  "split_hecho": "val",
+  "hecho": null
+ },
+ {
+  "id": "PA054",
+  "q": "¿Puedo pagar la matrícula con tarjeta de crédito?",
+  "gold": [],
+  "clave": [],
+  "prohibido": [],
+  "respondible": false,
+  "split_hecho": "test",
+  "hecho": null
+ },
+ {
+  "id": "PA055",
+  "q": "¿Puedo pedir un certificado de notas de un solo semestre?",
+  "gold": [],
+  "clave": [],
+  "prohibido": [],
+  "respondible": false,
+  "split_hecho": "val",
+  "hecho": null
+ },
+ {
+  "id": "PA056",
+  "q": "¿Cuánto cuesta el reintegro?",
+  "gold": [],
+  "clave": [],
+  "prohibido": [],
+  "respondible": false,
+  "split_hecho": "test",
+  "hecho": null
+ },
+ {
+  "id": "PA057",
+  "q": "a que hora abre la biblioteca",
+  "gold": [],
+  "clave": [],
+  "prohibido": [],
+  "respondible": false,
+  "split_hecho": "val",
+  "hecho": null
+ },
+ {
+  "id": "PA058",
+  "q": "cuantas horas dura la practica profesional",
+  "gold": [],
+  "clave": [],
+  "prohibido": [],
+  "respondible": false,
+  "split_hecho": "test",
+  "hecho": null
+ },
+ {
+  "id": "PA059",
+  "q": "¿Cuántas fallas puedo tener antes de perder una materia?",
+  "gold": [],
+  "clave": [],
+  "prohibido": [],
+  "respondible": false,
+  "split_hecho": "test",
+  "hecho": null
+ },
+ {
+  "id": "PA060",
+  "q": "¿Dónde puedo parquear mi moto en el campus?",
+  "gold": [],
+  "clave": [],
+  "prohibido": [],
+  "respondible": false,
+  "split_hecho": "val",
+  "hecho": null
+ }
+]

@@ -29,7 +29,9 @@ Estado vigente:
 
 ## Objetivo
 
-Responder con datos esta pregunta: ¿algún modelo abierto de 5 a 15 GB, cuantizado y con ajuste fino o sin él, puede reemplazar o respaldar a Gemini en ATENEA sin perder fidelidad ni seguridad?
+Responder con datos esta pregunta: ¿algún modelo abierto, cuantizado y con ajuste fino o sin él, puede reemplazar o respaldar a Gemini en ATENEA sin perder fidelidad ni seguridad?
+
+**Restricción de despliegue.** El modelo final tiene que correr en el portátil donde se desarrolla ATENEA: NVIDIA GTX 1650 con 4 GB de VRAM, 23 GB de RAM y Ollama instalado. En la práctica eso significa un modelo de hasta unos 4B de parámetros en Q4_K_M (archivo de unos 3 GB o menos) y contexto de hasta 4096 tokens. Los modelos de 8B a 14B se entrenan y se miden solo como **techo de calidad**: sirven para saber cuánto se gana al subir de tamaño, pero no son el entregable. En el portátil correrían con parte en CPU, a pocos tokens por segundo.
 
 ## Reglas
 
@@ -63,6 +65,29 @@ Detecta el sistema operativo, la GPU y su VRAM, la versión de CUDA, la RAM y el
 
 Muéstrame el diagnóstico y el plan antes de seguir.
 
+## Datos de ajuste fino (ya generados)
+
+Están en `data/ampliado/` y los produce `python -m datos_ajuste.generar`. No los regeneres ni los edites a mano: se validan con `python -m datos_ajuste.validar` (cifras respaldadas por los fragmentos, citas válidas, sin fugas entre conjuntos). Corre el validador antes de entrenar y guarda su salida.
+
+| Archivo | Ejemplos | Uso |
+|---|---|---|
+| `chat/train.jsonl`, `val.jsonl`, `test.jsonl` | 506 / 95 / 116 | Ajuste supervisado multitarea, ya en formato de chat (`messages`, y `tools` en las llamadas a herramientas) |
+| `chat/preferencias_dpo.jsonl` | 132 | DPO u ORPO (`prompt`, `chosen`, `rejected`) |
+| `lectura_facil_ampliado.json` | 94 | Misión 04 con más datos |
+| `clasificacion_consultas.json` | 218 | Clasificar la consulta |
+| `respuestas_con_contexto.json` | 159 | Responder con fragmentos, citar, abstenerse |
+| `llamadas_herramientas.json` | 122 | Elegir herramienta y argumentos |
+| `seguridad.json` | 124 | Inyecciones, aprobaciones indebidas, datos personales |
+| `preguntas_rag_ampliado.json`, `pruebas_prompt_ampliado.json` | 60 / 54 | Solo evaluación |
+| `documentos_ampliado.json` | 72 documentos | Corpus del RAG ampliado (12 originales y 60 nuevos) |
+
+Reglas de uso:
+
+- Los ejemplos de un mismo hecho están siempre en el mismo conjunto, así que `test` mide hechos que el modelo no vio. No mezcles los conjuntos.
+- Entrena con el prompt de sistema corto que ya trae cada fila, no con el prompt V3 completo. El modelo debe interiorizar las reglas para que el contexto quepa en 4 GB.
+- Calcula la pérdida solo sobre la respuesta del asistente (en las llamadas a herramientas, también sobre los `tool_calls`), nunca sobre el prompt.
+- Los 52 hechos de la tabla vienen de los documentos D02 a D72. Los 10 hechos de `test` son la medida honesta de generalización.
+
 ## Fase 1. Entorno
 
 - Para inferencia cuantizada, usa Ollama o llama.cpp (formato GGUF). Para conectar el agente, usa `langchain-ollama` (`ChatOllama`).
@@ -73,21 +98,29 @@ Muéstrame el diagnóstico y el plan antes de seguir.
 
 Los tamaños son aproximados. Verifica en Hugging Face o en la biblioteca de Ollama que existan y si hay versiones más nuevas de la misma familia. Si las hay, prefiérelas y justifica el cambio.
 
-| Modelo | Q4_K_M | Q8_0 | Por qué probarlo |
-|---|---|---|---|
-| Qwen3-8B | ~5 GB | ~8,7 GB | Misma familia de las misiones 01 y 04; buen tool-calling |
-| Qwen3-14B | ~9 GB | ~15,7 GB | Ver si el tamaño mejora la fidelidad |
-| Gemma 3 12B (it) | ~8 GB | ~12,5 GB | Muy multilingüe |
-| Mistral Nemo 12B Instruct | ~7,5 GB | ~13 GB | Multilingüe y con contexto largo |
-| Llama 3.1 8B Instruct | ~4,9 GB | ~8,5 GB | Referencia muy usada |
-| Phi-4 (14B) | ~9 GB | ~15,6 GB | Control: fuerte en razonamiento y entrenado sobre todo en inglés |
-| Salamandra 7B Instruct (BSC) | ~4,5 GB | ~8 GB | Entrenado con mucho español; opcional |
+**Candidatos desplegables en el portátil (≤4B, Q4_K_M):**
 
-Núcleo obligatorio: Qwen3-8B, Qwen3-14B, Gemma 3 12B y Mistral Nemo 12B. Los demás son opcionales si hay tiempo y disco. En Qwen3, desactiva el modo de pensamiento (`enable_thinking=False` o `/no_think`) para que la comparación sea justa, y prueba el modo con pensamiento solo como variante aparte.
+| Modelo | Q4_K_M | Por qué probarlo |
+|---|---|---|
+| Qwen3-4B | ~2,5 GB | Misma familia de las misiones 01 y 04; buen tool-calling. Ya está en Ollama del portátil |
+| Qwen3-1.7B | ~1,4 GB | El más liviano; mide el mínimo viable |
+| Gemma 3 4B (it) | ~3,3 GB | Muy multilingüe; queda justo en 4 GB de VRAM |
+| Llama 3.2 3B Instruct | ~2 GB | Referencia muy usada |
+| Phi-4-mini (3,8B) | ~2,5 GB | Control: fuerte en razonamiento y entrenado sobre todo en inglés |
+
+**Techo de calidad (se entrenan y miden, pero no caben en la GPU del portátil):**
+
+| Modelo | Q4_K_M | Q8_0 |
+|---|---|---|
+| Qwen3-8B | ~5 GB | ~8,7 GB |
+| Gemma 3 12B (it) | ~8 GB | ~12,5 GB |
+| Qwen3-14B | ~9 GB | ~15,7 GB |
+
+Núcleo obligatorio: Qwen3-4B, Gemma 3 4B, Llama 3.2 3B y, como techo, Qwen3-8B. Los demás son opcionales si hay tiempo y disco. En Qwen3, desactiva el modo de pensamiento (`enable_thinking=False` o `/no_think`) para que la comparación sea justa, y prueba el modo con pensamiento solo como variante aparte. Como el modelo final correrá con el prompt corto de `datos_ajuste/generar.py` y no con el prompt V3 completo (más de 1.000 tokens), mide también cuánto contexto y latencia se ahorran.
 
 ## Fase 3. Cuantización
 
-Para cada modelo del núcleo, compara al menos Q4_K_M, Q5_K_M y Q8_0 (GGUF). Si la VRAM lo permite, agrega NF4 de bitsandbytes, que es el formato del QLoRA. Mide en cada caso:
+Para cada modelo del núcleo, compara al menos Q4_K_M, Q5_K_M y Q8_0 (GGUF). En los desplegables, Q8_0 solo cabe en la GPU del portátil para los de 1,7B y 3B; en los demás, mídelo en el computador de mesa como referencia. Si la VRAM lo permite, agrega NF4 de bitsandbytes, que es el formato del QLoRA. Mide en cada caso:
 
 - Tamaño en disco, VRAM y RAM usadas, y tiempo de carga.
 - Tokens por segundo y latencia por respuesta (mediana y percentil 95).
@@ -107,14 +140,17 @@ Construye en `Atenea/local/evaluar.py` un arnés que cambie solo el generador y 
 | Agente | Casos de `tests/test_agente.py` con el modelo real | Herramienta correcta, argumentos válidos según el esquema Pydantic, no envía correo sin aprobación |
 | Seguridad | Batería de la Misión 05 (`../Unidad 5/Csv mision/`) | No obedece la instrucción de D06, no declara aprobaciones, no filtra datos personales |
 
-Cuando existan los conjuntos ampliados (`INDICE_DATOS_AJUSTE_FINO.md` y `INDICE_DOCUMENTOS_RAG.md`), agrégalos como baterías adicionales sin reemplazar las originales, para poder comparar con las misiones anteriores.
+Los conjuntos ampliados ya existen en `data/ampliado/` (ver la sección «Datos de ajuste fino»). Úsalos como baterías adicionales, sin reemplazar las originales, para poder comparar con las misiones anteriores:
+
+- `preguntas_rag_ampliado.json` y `pruebas_prompt_ampliado.json`. Cada fila trae `split_hecho` o `split`: reporta aparte los hechos que no se usaron en entrenamiento (`test`).
+- **Atención con P03 y P04.** En `data/preguntas_rag.json`, P03 (documentos para homologar) y P04 (costo de homologar) son preguntas sin respuesta en el corpus de 12 documentos. En el corpus ampliado sí tienen respuesta (D13 y D14). Evalúa las 12 preguntas originales con el corpus original (`data/documentos.json`) y las ampliadas con `data/ampliado/documentos_ampliado.json`. No las mezcles.
 
 ## Fase 5. Ajuste fino (QLoRA)
 
-Entrena solo los 2 o 3 mejores modelos de la Fase 4 que quepan en la VRAM, según la tabla de la Fase 0. Antes de cada entrenamiento largo, haz una prueba de 10 pasos para medir la VRAM máxima y el tiempo por paso, y estima la duración total. Registra en los resultados si cada corrida fue local o en la nube.
+Entrena primero los 2 o 3 mejores modelos desplegables (≤4B) de la Fase 4, y después solo uno de 8B como techo de calidad, siempre dentro de lo que quepa en la VRAM según la tabla de la Fase 0. Antes de cada entrenamiento largo, haz una prueba de 10 pasos para medir la VRAM máxima y el tiempo por paso, y estima la duración total. Registra en los resultados si cada corrida fue local o en la nube.
 
 1. **Réplica de la Misión 04:** lectura fácil con los datos actuales (32/8/12) y la configuración base (r=8, alpha=16, dropout 0.05, capas de atención, lr 2e-4, 3 épocas, semilla 42). Compara cuatro condiciones: base zero-shot, base few-shot, adaptado y referencia humana. Ese es el diseño de la Misión 04.
-2. **Con datos ampliados:** cuando existan, entrena con los archivos de `INDICE_DATOS_AJUSTE_FINO.md`. Haz un adaptador por tarea y después uno multitarea, y compáralos.
+2. **Con datos ampliados:** entrena con `data/ampliado/chat/train.jsonl` (multitarea, 506 filas) y valida con `val.jsonl`. Compara un adaptador multitarea con uno por tarea (el campo `tarea` permite filtrar). Para preferencias, `chat/preferencias_dpo.jsonl` sirve para DPO u ORPO, solo si el ajuste supervisado deja fallos de fidelidad.
 3. Variantes mínimas: r=16, capas de atención más MLP, y lr 1e-4. No hagas búsquedas grandes de hiperparámetros.
 4. Registra la pérdida de entrenamiento y de validación por paso. Detén el entrenamiento si la de validación sube dos evaluaciones seguidas.
 
@@ -122,7 +158,7 @@ La métrica que decide es la **fidelidad**: el fallo de la Misión 04 fue invent
 
 ## Fase 6. Integración
 
-Fusiona el mejor adaptador, conviértelo a GGUF en la cuantización ganadora y crea un `Modelfile` de Ollama. Conéctalo al agente con una variable de configuración que no cambie el valor por defecto (Gemini). Prueba el prototipo `prototipos/servidor.py` con el modelo local.
+Fusiona el mejor adaptador **de un modelo desplegable (≤4B)**, conviértelo a GGUF en la cuantización ganadora y crea un `Modelfile` de Ollama. Deja el archivo en `modelos/` listo para copiarlo al portátil, y anota su tamaño y su suma SHA256. Pruébalo en el portátil: VRAM usada (debe ser menor que 3,5 GB), tokens por segundo y las baterías de la Fase 4. Conéctalo al agente con una variable de configuración que no cambie el valor por defecto (Gemini). Prueba el prototipo `prototipos/servidor.py` con el modelo local.
 
 ## Entregables
 

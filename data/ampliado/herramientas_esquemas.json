@@ -1,0 +1,73 @@
+[
+ {
+  "type": "function",
+  "function": {
+   "name": "consultar_documento",
+   "description": "Busca en los documentos institucionales vigentes y devuelve fragmentos con su identificador para citar.",
+   "parameters": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "consulta"
+    ],
+    "properties": {
+     "consulta": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 300,
+      "description": "Pregunta autocontenida o palabras clave."
+     }
+    }
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "calcular",
+   "description": "Evalúa una expresión aritmética con + - * / ** y paréntesis.",
+   "parameters": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "expresion"
+    ],
+    "properties": {
+     "expresion": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80,
+      "description": "Expresión aritmética, por ejemplo (18+7)*12/5"
+     }
+    }
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "redactar_correo",
+   "description": "Crea un borrador de correo; no lo envía. Requiere aprobación de la persona.",
+   "parameters": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "destinatario",
+     "asunto"
+    ],
+    "properties": {
+     "destinatario": {
+      "type": "string",
+      "pattern": "^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$",
+      "maxLength": 80
+     },
+     "asunto": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120
+     }
+    }
+   }
+  }
+ }
+]

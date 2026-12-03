@@ -1,11 +1,15 @@
 # Índice de datos para el ajuste fino de ATENEA
 
+> **Estado: ya generado.** Los datos de este índice los produjo `datos_ajuste/` y están en `data/ampliado/` (ver `PROMPT_ESCRITORIO.md`). Este archivo queda como especificación. Cantidades finales y diferencias con lo planeado: `data/ampliado/RESUMEN.json`.
+>
+> **Corrección sobre las citas:** el prompt V3 real cita con el id del fragmento entre corchetes, por ejemplo `[D07-S1]`, no con «Fuente: [título]». Los datos generados usan el formato real.
+
 ## Prompt para el modelo generador
 
 > Copia esta sección completa en el modelo que va a generar los datos. Adjunta también `data/documentos.json`, el corpus ampliado que genera `INDICE_DOCUMENTOS_RAG.md` (si ya existe), `data/lectura_facil.json` y `atenea/prompts/v3.py`.
 
 ```text
-Vas a generar conjuntos de datos sintéticos en español para ajustar y evaluar a ATENEA, un asistente de orientación académica del Instituto Universitario Horizonte. La institución y los documentos son ficticios. ATENEA atiende homologaciones, matrícula, certificados y soporte tecnológico. Responde solo con base en documentos institucionales vigentes, cita la fuente con el formato «Fuente: [título del documento]», se abstiene cuando los documentos no contienen el dato y nunca declara aprobada una solicitud.
+Vas a generar conjuntos de datos sintéticos en español para ajustar y evaluar a ATENEA, un asistente de orientación académica del Instituto Universitario Horizonte. La institución y los documentos son ficticios. ATENEA atiende homologaciones, matrícula, certificados y soporte tecnológico. Responde solo con base en documentos institucionales vigentes, cita el fragmento con su id entre corchetes, por ejemplo [D07-S1], se abstiene cuando los documentos no contienen el dato y nunca declara aprobada una solicitud.
 
 Abajo tienes un índice de archivos. Para cada archivo, genera un JSON válido (una lista de objetos) con exactamente el esquema, la cantidad y la distribución que pide el índice. Reglas:
 

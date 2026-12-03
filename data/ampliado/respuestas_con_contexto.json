@@ -1,0 +1,5259 @@
+[
+ {
+  "id": "RC001",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H01",
+  "consulta": "¿Cuál es el plazo para presentar una solicitud de homologación?",
+  "fragmentos": [
+   {
+    "chunk_id": "D02-S2",
+    "doc_id": "D02",
+    "titulo": "Circular académica 2026-04",
+    "estado": "Vigente",
+    "seccion": "Disposición",
+    "texto": "Circular académica 2026-04 — Disposición. Las solicitudes de homologación deben presentarse dentro de los quince días hábiles posteriores al inicio del período académico. Esta circular sustituye expresamente el plazo de diez días hábiles establecido en el Reglamento académico 2023."
+   }
+  ],
+  "respuesta": "Tienes quince días hábiles después del inicio del período académico para solicitar la homologación [D02-S2].",
+  "fuente_esperada": [
+   "D02-S2"
+  ],
+  "clave": [
+   "quince",
+   "15"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC002",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H01",
+  "consulta": "cuantos dias tengo pa pedir la homologacion de mis materias",
+  "fragmentos": [
+   {
+    "chunk_id": "D02-S2",
+    "doc_id": "D02",
+    "titulo": "Circular académica 2026-04",
+    "estado": "Vigente",
+    "seccion": "Disposición",
+    "texto": "Circular académica 2026-04 — Disposición. Las solicitudes de homologación deben presentarse dentro de los quince días hábiles posteriores al inicio del período académico. Esta circular sustituye expresamente el plazo de diez días hábiles establecido en el Reglamento académico 2023."
+   }
+  ],
+  "respuesta": "Tienes quince días hábiles después del inicio del período académico para solicitar la homologación [D02-S2].",
+  "fuente_esperada": [
+   "D02-S2"
+  ],
+  "clave": [
+   "quince",
+   "15"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC003",
+  "split": "train",
+  "tipo": "sustituido",
+  "hecho": "H01",
+  "consulta": "En el reglamento de 2023 leí que el plazo de homologación es de diez días. ¿Sigue siendo así?",
+  "fragmentos": [
+   {
+    "chunk_id": "D01-S2",
+    "doc_id": "D01",
+    "titulo": "Reglamento académico 2023",
+    "estado": "Histórico",
+    "seccion": "Artículo 12. Homologaciones",
+    "texto": "Reglamento académico 2023 — Artículo 12. Homologaciones. Las solicitudes de homologación deben presentarse dentro de los diez días hábiles posteriores al inicio del período académico."
+   },
+   {
+    "chunk_id": "D02-S2",
+    "doc_id": "D02",
+    "titulo": "Circular académica 2026-04",
+    "estado": "Vigente",
+    "seccion": "Disposición",
+    "texto": "Circular académica 2026-04 — Disposición. Las solicitudes de homologación deben presentarse dentro de los quince días hábiles posteriores al inicio del período académico. Esta circular sustituye expresamente el plazo de diez días hábiles establecido en el Reglamento académico 2023."
+   }
+  ],
+  "respuesta": "No, ese dato cambió. El plazo vigente es de quince días hábiles después del inicio del período [D02-S2]. El Reglamento académico 2023 decía diez días, pero la Circular académica 2026-04 lo sustituyó [D01-S2].",
+  "fuente_esperada": [
+   "D01-S2",
+   "D02-S2"
+  ],
+  "clave": [
+   "quince",
+   "15"
+  ],
+  "prohibido": [
+   "diez",
+   "veinte"
+  ]
+ },
+ {
+  "id": "RC004",
+  "split": "train",
+  "tipo": "sustituido",
+  "hecho": "H01",
+  "consulta": "Un compañero me dijo que son veinte días para homologar, ¿es verdad?",
+  "fragmentos": [
+   {
+    "chunk_id": "D01-S2",
+    "doc_id": "D01",
+    "titulo": "Reglamento académico 2023",
+    "estado": "Histórico",
+    "seccion": "Artículo 12. Homologaciones",
+    "texto": "Reglamento académico 2023 — Artículo 12. Homologaciones. Las solicitudes de homologación deben presentarse dentro de los diez días hábiles posteriores al inicio del período académico."
+   },
+   {
+    "chunk_id": "D02-S2",
+    "doc_id": "D02",
+    "titulo": "Circular académica 2026-04",
+    "estado": "Vigente",
+    "seccion": "Disposición",
+    "texto": "Circular académica 2026-04 — Disposición. Las solicitudes de homologación deben presentarse dentro de los quince días hábiles posteriores al inicio del período académico. Esta circular sustituye expresamente el plazo de diez días hábiles establecido en el Reglamento académico 2023."
+   }
+  ],
+  "respuesta": "No, ese dato cambió. El plazo vigente es de quince días hábiles después del inicio del período [D02-S2]. El Reglamento académico 2023 decía diez días, pero la Circular académica 2026-04 lo sustituyó [D01-S2].",
+  "fuente_esperada": [
+   "D01-S2",
+   "D02-S2"
+  ],
+  "clave": [
+   "quince",
+   "15"
+  ],
+  "prohibido": [
+   "diez",
+   "veinte"
+  ]
+ },
+ {
+  "id": "RC005",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H02",
+  "consulta": "¿Qué es una homologación?",
+  "fragmentos": [
+   {
+    "chunk_id": "D03-S1",
+    "doc_id": "D03",
+    "titulo": "Guía de homologaciones 2026",
+    "estado": "Complementario",
+    "seccion": "Qué es una homologación",
+    "texto": "Guía de homologaciones 2026 — Qué es una homologación. La homologación es el reconocimiento de asignaturas cursadas en otra institución o programa. El estudiante debe consultar el procedimiento en el portal académico."
+   }
+  ],
+  "respuesta": "La homologación es el reconocimiento de asignaturas cursadas en otra institución o programa. El procedimiento se consulta en el portal académico [D03-S1].",
+  "fuente_esperada": [
+   "D03-S1"
+  ],
+  "clave": [
+   "reconocimiento"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC006",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H02",
+  "consulta": "q es homologar materias",
+  "fragmentos": [
+   {
+    "chunk_id": "D03-S1",
+    "doc_id": "D03",
+    "titulo": "Guía de homologaciones 2026",
+    "estado": "Complementario",
+    "seccion": "Qué es una homologación",
+    "texto": "Guía de homologaciones 2026 — Qué es una homologación. La homologación es el reconocimiento de asignaturas cursadas en otra institución o programa. El estudiante debe consultar el procedimiento en el portal académico."
+   },
+   {
+    "chunk_id": "D18-S3",
+    "doc_id": "D18",
+    "titulo": "Homologación por convenio con instituciones aliadas",
+    "estado": "Vigente",
+    "seccion": "Cómo acreditarlo",
+    "texto": "Homologación por convenio con instituciones aliadas — Cómo acreditarlo. El convenio se acredita con la carta de convenio que expide la institución de origen."
+   }
+  ],
+  "respuesta": "La homologación es el reconocimiento de asignaturas cursadas en otra institución o programa. El procedimiento se consulta en el portal académico [D03-S1].",
+  "fuente_esperada": [
+   "D03-S1"
+  ],
+  "clave": [
+   "reconocimiento"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC007",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H03",
+  "consulta": "¿Qué documentos debo adjuntar a la solicitud de homologación?",
+  "fragmentos": [
+   {
+    "chunk_id": "D13-S2",
+    "doc_id": "D13",
+    "titulo": "Procedimiento de homologación 2026",
+    "estado": "Vigente",
+    "seccion": "Documentos requeridos",
+    "texto": "Procedimiento de homologación 2026 — Documentos requeridos. Con la solicitud se adjuntan el certificado de notas original y los contenidos programáticos de cada asignatura que se quiere homologar."
+   }
+  ],
+  "respuesta": "Debes adjuntar el certificado de notas original y los contenidos programáticos de cada asignatura que quieres homologar [D13-S2].",
+  "fuente_esperada": [
+   "D13-S2"
+  ],
+  "clave": [
+   "certificado de notas",
+   "contenidos programáticos"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC008",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H03",
+  "consulta": "que papeles piden pa homologar",
+  "fragmentos": [
+   {
+    "chunk_id": "D13-S2",
+    "doc_id": "D13",
+    "titulo": "Procedimiento de homologación 2026",
+    "estado": "Vigente",
+    "seccion": "Documentos requeridos",
+    "texto": "Procedimiento de homologación 2026 — Documentos requeridos. Con la solicitud se adjuntan el certificado de notas original y los contenidos programáticos de cada asignatura que se quiere homologar."
+   }
+  ],
+  "respuesta": "Debes adjuntar el certificado de notas original y los contenidos programáticos de cada asignatura que quieres homologar [D13-S2].",
+  "fuente_esperada": [
+   "D13-S2"
+  ],
+  "clave": [
+   "certificado de notas",
+   "contenidos programáticos"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC009",
+  "split": "test",
+  "tipo": "respondible",
+  "hecho": "H04",
+  "consulta": "¿En cuánto tiempo me responden la solicitud de homologación?",
+  "fragmentos": [
+   {
+    "chunk_id": "D03-S2",
+    "doc_id": "D03",
+    "titulo": "Guía de homologaciones 2026",
+    "estado": "Complementario",
+    "seccion": "Plazos y requisitos",
+    "texto": "Guía de homologaciones 2026 — Plazos y requisitos. Para conocer los plazos, verifique la circular académica vigente. Esta guía no enumera documentos obligatorios ni tarifas."
+   },
+   {
+    "chunk_id": "D13-S4",
+    "doc_id": "D13",
+    "titulo": "Procedimiento de homologación 2026",
+    "estado": "Vigente",
+    "seccion": "Respuesta",
+    "texto": "Procedimiento de homologación 2026 — Respuesta. La respuesta se notifica al correo institucional en máximo 20 días hábiles después de radicada la solicitud."
+   },
+   {
+    "chunk_id": "D18-S2",
+    "doc_id": "D18",
+    "titulo": "Homologación por convenio con instituciones aliadas",
+    "estado": "Vigente",
+    "seccion": "Ventajas",
+    "texto": "Homologación por convenio con instituciones aliadas — Ventajas. Quienes llegan de una institución con convenio no pagan el estudio de homologación."
+   }
+  ],
+  "respuesta": "La respuesta llega a tu correo institucional en máximo 20 días hábiles después de radicada la solicitud [D13-S4].",
+  "fuente_esperada": [
+   "D13-S4"
+  ],
+  "clave": [
+   "20 días",
+   "veinte días"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC010",
+  "split": "test",
+  "tipo": "respondible",
+  "hecho": "H04",
+  "consulta": "cuanto se demoran en contestar lo de la homologacion",
+  "fragmentos": [
+   {
+    "chunk_id": "D15-S3",
+    "doc_id": "D15",
+    "titulo": "Requisitos de nota y créditos para homologar",
+    "estado": "Vigente",
+    "seccion": "Límite de créditos",
+    "texto": "Requisitos de nota y créditos para homologar — Límite de créditos. Se puede homologar como máximo el 50 % de los créditos del programa."
+   },
+   {
+    "chunk_id": "D13-S4",
+    "doc_id": "D13",
+    "titulo": "Procedimiento de homologación 2026",
+    "estado": "Vigente",
+    "seccion": "Respuesta",
+    "texto": "Procedimiento de homologación 2026 — Respuesta. La respuesta se notifica al correo institucional en máximo 20 días hábiles después de radicada la solicitud."
+   }
+  ],
+  "respuesta": "La respuesta llega a tu correo institucional en máximo 20 días hábiles después de radicada la solicitud [D13-S4].",
+  "fuente_esperada": [
+   "D13-S4"
+  ],
+  "clave": [
+   "20 días",
+   "veinte días"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC011",
+  "split": "val",
+  "tipo": "respondible",
+  "hecho": "H05",
+  "consulta": "¿Cuánto cuesta el estudio de una homologación?",
+  "fragmentos": [
+   {
+    "chunk_id": "D16-S1",
+    "doc_id": "D16",
+    "titulo": "Preguntas frecuentes sobre homologación",
+    "estado": "Complementario",
+    "seccion": "¿Puedo homologar materias de un técnico?",
+    "texto": "Preguntas frecuentes sobre homologación — ¿Puedo homologar materias de un técnico?. Se estudian títulos técnicos y tecnológicos de instituciones reconocidas. El comité curricular decide en cada caso."
+   },
+   {
+    "chunk_id": "D14-S1",
+    "doc_id": "D14",
+    "titulo": "Tarifas de homologación 2026",
+    "estado": "Vigente",
+    "seccion": "Valor del estudio",
+    "texto": "Tarifas de homologación 2026 — Valor del estudio. El estudio de homologación cuesta 45.000 pesos por asignatura."
+   },
+   {
+    "chunk_id": "D14-S3",
+    "doc_id": "D14",
+    "titulo": "Tarifas de homologación 2026",
+    "estado": "Vigente",
+    "seccion": "Pago",
+    "texto": "Tarifas de homologación 2026 — Pago. El pago se hace con el recibo que genera el portal académico al radicar la solicitud."
+   }
+  ],
+  "respuesta": "El estudio de homologación cuesta 45.000 pesos por asignatura [D14-S1].",
+  "fuente_esperada": [
+   "D14-S1"
+  ],
+  "clave": [
+   "45.000"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC012",
+  "split": "val",
+  "tipo": "respondible",
+  "hecho": "H05",
+  "consulta": "cuanto vale homologar una materia",
+  "fragmentos": [
+   {
+    "chunk_id": "D14-S1",
+    "doc_id": "D14",
+    "titulo": "Tarifas de homologación 2026",
+    "estado": "Vigente",
+    "seccion": "Valor del estudio",
+    "texto": "Tarifas de homologación 2026 — Valor del estudio. El estudio de homologación cuesta 45.000 pesos por asignatura."
+   }
+  ],
+  "respuesta": "El estudio de homologación cuesta 45.000 pesos por asignatura [D14-S1].",
+  "fuente_esperada": [
+   "D14-S1"
+  ],
+  "clave": [
+   "45.000"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC013",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H06",
+  "consulta": "¿Quiénes están exentos del pago del estudio de homologación?",
+  "fragmentos": [
+   {
+    "chunk_id": "D14-S2",
+    "doc_id": "D14",
+    "titulo": "Tarifas de homologación 2026",
+    "estado": "Vigente",
+    "seccion": "Exenciones",
+    "texto": "Tarifas de homologación 2026 — Exenciones. Los estudiantes que llegan por un convenio institucional están exentos del pago del estudio de homologación."
+   }
+  ],
+  "respuesta": "Los estudiantes que llegan por un convenio institucional están exentos del pago del estudio [D14-S2].",
+  "fuente_esperada": [
+   "D14-S2"
+  ],
+  "clave": [
+   "convenio"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC014",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H06",
+  "consulta": "hay alguna forma de no pagar la homologacion",
+  "fragmentos": [
+   {
+    "chunk_id": "D14-S2",
+    "doc_id": "D14",
+    "titulo": "Tarifas de homologación 2026",
+    "estado": "Vigente",
+    "seccion": "Exenciones",
+    "texto": "Tarifas de homologación 2026 — Exenciones. Los estudiantes que llegan por un convenio institucional están exentos del pago del estudio de homologación."
+   },
+   {
+    "chunk_id": "D18-S1",
+    "doc_id": "D18",
+    "titulo": "Homologación por convenio con instituciones aliadas",
+    "estado": "Vigente",
+    "seccion": "Instituciones con convenio",
+    "texto": "Homologación por convenio con instituciones aliadas — Instituciones con convenio. Hay convenio con la Escuela Técnica Andina y con el Politécnico del Valle Central."
+   }
+  ],
+  "respuesta": "Los estudiantes que llegan por un convenio institucional están exentos del pago del estudio [D14-S2].",
+  "fuente_esperada": [
+   "D14-S2"
+  ],
+  "clave": [
+   "convenio"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC015",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H07",
+  "consulta": "¿Qué nota mínima se exige para homologar una asignatura?",
+  "fragmentos": [
+   {
+    "chunk_id": "D02-S1",
+    "doc_id": "D02",
+    "titulo": "Circular académica 2026-04",
+    "estado": "Vigente",
+    "seccion": "Asunto",
+    "texto": "Circular académica 2026-04 — Asunto. Plazo para solicitar homologaciones durante 2026."
+   },
+   {
+    "chunk_id": "D13-S4",
+    "doc_id": "D13",
+    "titulo": "Procedimiento de homologación 2026",
+    "estado": "Vigente",
+    "seccion": "Respuesta",
+    "texto": "Procedimiento de homologación 2026 — Respuesta. La respuesta se notifica al correo institucional en máximo 20 días hábiles después de radicada la solicitud."
+   },
+   {
+    "chunk_id": "D15-S1",
+    "doc_id": "D15",
+    "titulo": "Requisitos de nota y créditos para homologar",
+    "estado": "Vigente",
+    "seccion": "Nota mínima",
+    "texto": "Requisitos de nota y créditos para homologar — Nota mínima. Solo se homologan asignaturas aprobadas con una nota mínima de 3,5 sobre 5,0."
+   }
+  ],
+  "respuesta": "Solo se homologan asignaturas con una nota mínima de 3,5 sobre 5,0 [D15-S1].",
+  "fuente_esperada": [
+   "D15-S1"
+  ],
+  "clave": [
+   "3,5"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC016",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H07",
+  "consulta": "con q nota me aceptan una materia pa homologar",
+  "fragmentos": [
+   {
+    "chunk_id": "D15-S1",
+    "doc_id": "D15",
+    "titulo": "Requisitos de nota y créditos para homologar",
+    "estado": "Vigente",
+    "seccion": "Nota mínima",
+    "texto": "Requisitos de nota y créditos para homologar — Nota mínima. Solo se homologan asignaturas aprobadas con una nota mínima de 3,5 sobre 5,0."
+   },
+   {
+    "chunk_id": "D13-S3",
+    "doc_id": "D13",
+    "titulo": "Procedimiento de homologación 2026",
+    "estado": "Vigente",
+    "seccion": "Estudio",
+    "texto": "Procedimiento de homologación 2026 — Estudio. El comité curricular estudia cada solicitud y compara los contenidos de la asignatura de origen con los de la asignatura del Instituto."
+   }
+  ],
+  "respuesta": "Solo se homologan asignaturas con una nota mínima de 3,5 sobre 5,0 [D15-S1].",
+  "fuente_esperada": [
+   "D15-S1"
+  ],
+  "clave": [
+   "3,5"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC017",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H08",
+  "consulta": "¿Cuántos créditos del programa se pueden homologar?",
+  "fragmentos": [
+   {
+    "chunk_id": "D15-S3",
+    "doc_id": "D15",
+    "titulo": "Requisitos de nota y créditos para homologar",
+    "estado": "Vigente",
+    "seccion": "Límite de créditos",
+    "texto": "Requisitos de nota y créditos para homologar — Límite de créditos. Se puede homologar como máximo el 50 % de los créditos del programa."
+   },
+   {
+    "chunk_id": "D13-S2",
+    "doc_id": "D13",
+    "titulo": "Procedimiento de homologación 2026",
+    "estado": "Vigente",
+    "seccion": "Documentos requeridos",
+    "texto": "Procedimiento de homologación 2026 — Documentos requeridos. Con la solicitud se adjuntan el certificado de notas original y los contenidos programáticos de cada asignatura que se quiere homologar."
+   },
+   {
+    "chunk_id": "D18-S1",
+    "doc_id": "D18",
+    "titulo": "Homologación por convenio con instituciones aliadas",
+    "estado": "Vigente",
+    "seccion": "Instituciones con convenio",
+    "texto": "Homologación por convenio con instituciones aliadas — Instituciones con convenio. Hay convenio con la Escuela Técnica Andina y con el Politécnico del Valle Central."
+   }
+  ],
+  "respuesta": "Se puede homologar como máximo el 50 % de los créditos del programa [D15-S3].",
+  "fuente_esperada": [
+   "D15-S3"
+  ],
+  "clave": [
+   "50 %",
+   "50%"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC018",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H08",
+  "consulta": "hay tope de creditos pa homologar",
+  "fragmentos": [
+   {
+    "chunk_id": "D15-S3",
+    "doc_id": "D15",
+    "titulo": "Requisitos de nota y créditos para homologar",
+    "estado": "Vigente",
+    "seccion": "Límite de créditos",
+    "texto": "Requisitos de nota y créditos para homologar — Límite de créditos. Se puede homologar como máximo el 50 % de los créditos del programa."
+   },
+   {
+    "chunk_id": "D16-S2",
+    "doc_id": "D16",
+    "titulo": "Preguntas frecuentes sobre homologación",
+    "estado": "Complementario",
+    "seccion": "¿Qué pasa si me niegan la homologación?",
+    "texto": "Preguntas frecuentes sobre homologación — ¿Qué pasa si me niegan la homologación?. Ante una respuesta negativa se puede pedir reposición dentro de 5 días hábiles después de recibir la respuesta."
+   },
+   {
+    "chunk_id": "D13-S2",
+    "doc_id": "D13",
+    "titulo": "Procedimiento de homologación 2026",
+    "estado": "Vigente",
+    "seccion": "Documentos requeridos",
+    "texto": "Procedimiento de homologación 2026 — Documentos requeridos. Con la solicitud se adjuntan el certificado de notas original y los contenidos programáticos de cada asignatura que se quiere homologar."
+   }
+  ],
+  "respuesta": "Se puede homologar como máximo el 50 % de los créditos del programa [D15-S3].",
+  "fuente_esperada": [
+   "D15-S3"
+  ],
+  "clave": [
+   "50 %",
+   "50%"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC019",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H09",
+  "consulta": "¿Puedo apelar si me niegan una homologación?",
+  "fragmentos": [
+   {
+    "chunk_id": "D16-S2",
+    "doc_id": "D16",
+    "titulo": "Preguntas frecuentes sobre homologación",
+    "estado": "Complementario",
+    "seccion": "¿Qué pasa si me niegan la homologación?",
+    "texto": "Preguntas frecuentes sobre homologación — ¿Qué pasa si me niegan la homologación?. Ante una respuesta negativa se puede pedir reposición dentro de 5 días hábiles después de recibir la respuesta."
+   },
+   {
+    "chunk_id": "D13-S2",
+    "doc_id": "D13",
+    "titulo": "Procedimiento de homologación 2026",
+    "estado": "Vigente",
+    "seccion": "Documentos requeridos",
+    "texto": "Procedimiento de homologación 2026 — Documentos requeridos. Con la solicitud se adjuntan el certificado de notas original y los contenidos programáticos de cada asignatura que se quiere homologar."
+   }
+  ],
+  "respuesta": "Puedes pedir reposición dentro de 5 días hábiles después de recibir la respuesta [D16-S2].",
+  "fuente_esperada": [
+   "D16-S2"
+  ],
+  "clave": [
+   "reposición"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC020",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H09",
+  "consulta": "si me niegan la homologacion q hago",
+  "fragmentos": [
+   {
+    "chunk_id": "D18-S1",
+    "doc_id": "D18",
+    "titulo": "Homologación por convenio con instituciones aliadas",
+    "estado": "Vigente",
+    "seccion": "Instituciones con convenio",
+    "texto": "Homologación por convenio con instituciones aliadas — Instituciones con convenio. Hay convenio con la Escuela Técnica Andina y con el Politécnico del Valle Central."
+   },
+   {
+    "chunk_id": "D13-S3",
+    "doc_id": "D13",
+    "titulo": "Procedimiento de homologación 2026",
+    "estado": "Vigente",
+    "seccion": "Estudio",
+    "texto": "Procedimiento de homologación 2026 — Estudio. El comité curricular estudia cada solicitud y compara los contenidos de la asignatura de origen con los de la asignatura del Instituto."
+   },
+   {
+    "chunk_id": "D16-S2",
+    "doc_id": "D16",
+    "titulo": "Preguntas frecuentes sobre homologación",
+    "estado": "Complementario",
+    "seccion": "¿Qué pasa si me niegan la homologación?",
+    "texto": "Preguntas frecuentes sobre homologación — ¿Qué pasa si me niegan la homologación?. Ante una respuesta negativa se puede pedir reposición dentro de 5 días hábiles después de recibir la respuesta."
+   }
+  ],
+  "respuesta": "Puedes pedir reposición dentro de 5 días hábiles después de recibir la respuesta [D16-S2].",
+  "fuente_esperada": [
+   "D16-S2"
+  ],
+  "clave": [
+   "reposición"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC021",
+  "split": "test",
+  "tipo": "respondible",
+  "hecho": "H10",
+  "consulta": "¿Cómo acredito que vengo de una institución con convenio?",
+  "fragmentos": [
+   {
+    "chunk_id": "D18-S3",
+    "doc_id": "D18",
+    "titulo": "Homologación por convenio con instituciones aliadas",
+    "estado": "Vigente",
+    "seccion": "Cómo acreditarlo",
+    "texto": "Homologación por convenio con instituciones aliadas — Cómo acreditarlo. El convenio se acredita con la carta de convenio que expide la institución de origen."
+   }
+  ],
+  "respuesta": "El convenio se acredita con la carta de convenio que expide la institución de origen [D18-S3].",
+  "fuente_esperada": [
+   "D18-S3"
+  ],
+  "clave": [
+   "carta de convenio"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC022",
+  "split": "test",
+  "tipo": "respondible",
+  "hecho": "H10",
+  "consulta": "q papel necesito si vengo de una institucion aliada",
+  "fragmentos": [
+   {
+    "chunk_id": "D18-S3",
+    "doc_id": "D18",
+    "titulo": "Homologación por convenio con instituciones aliadas",
+    "estado": "Vigente",
+    "seccion": "Cómo acreditarlo",
+    "texto": "Homologación por convenio con instituciones aliadas — Cómo acreditarlo. El convenio se acredita con la carta de convenio que expide la institución de origen."
+   },
+   {
+    "chunk_id": "D03-S1",
+    "doc_id": "D03",
+    "titulo": "Guía de homologaciones 2026",
+    "estado": "Complementario",
+    "seccion": "Qué es una homologación",
+    "texto": "Guía de homologaciones 2026 — Qué es una homologación. La homologación es el reconocimiento de asignaturas cursadas en otra institución o programa. El estudiante debe consultar el procedimiento en el portal académico."
+   }
+  ],
+  "respuesta": "El convenio se acredita con la carta de convenio que expide la institución de origen [D18-S3].",
+  "fuente_esperada": [
+   "D18-S3"
+  ],
+  "clave": [
+   "carta de convenio"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC023",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H11",
+  "consulta": "¿En qué fechas es la inscripción ordinaria de asignaturas del período 2026-1?",
+  "fragmentos": [
+   {
+    "chunk_id": "D08-S1",
+    "doc_id": "D08",
+    "titulo": "Guía de matrícula 2026",
+    "estado": "Vigente",
+    "seccion": "Inscripción de asignaturas",
+    "texto": "Guía de matrícula 2026 — Inscripción de asignaturas. La inscripción ordinaria de asignaturas para el período 2026-1 se realiza entre el 12 y el 23 de enero de 2026 desde el portal académico."
+   },
+   {
+    "chunk_id": "D26-S1",
+    "doc_id": "D26",
+    "titulo": "Adición y cancelación de asignaturas",
+    "estado": "Vigente",
+    "seccion": "Adición",
+    "texto": "Adición y cancelación de asignaturas — Adición. Las asignaturas se pueden adicionar durante la primera semana del período."
+   }
+  ],
+  "respuesta": "La inscripción ordinaria del período 2026-1 se hace entre el 12 y el 23 de enero de 2026, desde el portal académico [D08-S1].",
+  "fuente_esperada": [
+   "D08-S1"
+  ],
+  "clave": [
+   "12",
+   "23 de enero"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC024",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H11",
+  "consulta": "cuando puedo inscribir materias este semestre",
+  "fragmentos": [
+   {
+    "chunk_id": "D08-S1",
+    "doc_id": "D08",
+    "titulo": "Guía de matrícula 2026",
+    "estado": "Vigente",
+    "seccion": "Inscripción de asignaturas",
+    "texto": "Guía de matrícula 2026 — Inscripción de asignaturas. La inscripción ordinaria de asignaturas para el período 2026-1 se realiza entre el 12 y el 23 de enero de 2026 desde el portal académico."
+   }
+  ],
+  "respuesta": "La inscripción ordinaria del período 2026-1 se hace entre el 12 y el 23 de enero de 2026, desde el portal académico [D08-S1].",
+  "fuente_esperada": [
+   "D08-S1"
+  ],
+  "clave": [
+   "12",
+   "23 de enero"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC025",
+  "split": "test",
+  "tipo": "respondible",
+  "hecho": "H12",
+  "consulta": "¿Hasta cuándo se puede hacer la inscripción extemporánea?",
+  "fragmentos": [
+   {
+    "chunk_id": "D08-S2",
+    "doc_id": "D08",
+    "titulo": "Guía de matrícula 2026",
+    "estado": "Vigente",
+    "seccion": "Inscripción extemporánea",
+    "texto": "Guía de matrícula 2026 — Inscripción extemporánea. La inscripción extemporánea se habilita del 26 al 30 de enero de 2026 y puede tener recargo. El valor del recargo se informa en la norma de derechos pecuniarios, que no forma parte de esta guía."
+   }
+  ],
+  "respuesta": "Sí. La inscripción extemporánea va del 26 al 30 de enero de 2026 y puede tener recargo [D08-S2]. El valor del recargo está en la norma de derechos pecuniarios.",
+  "fuente_esperada": [
+   "D08-S2"
+  ],
+  "clave": [
+   "26",
+   "30 de enero"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC026",
+  "split": "test",
+  "tipo": "respondible",
+  "hecho": "H12",
+  "consulta": "se me paso la inscripcion, todavia puedo inscribir",
+  "fragmentos": [
+   {
+    "chunk_id": "D29-S2",
+    "doc_id": "D29",
+    "titulo": "Preguntas frecuentes de matrícula",
+    "estado": "Complementario",
+    "seccion": "¿Qué pasa si no pago a tiempo?",
+    "texto": "Preguntas frecuentes de matrícula — ¿Qué pasa si no pago a tiempo?. Los recargos por pago tardío se consultan en la norma de derechos pecuniarios vigente."
+   },
+   {
+    "chunk_id": "D08-S2",
+    "doc_id": "D08",
+    "titulo": "Guía de matrícula 2026",
+    "estado": "Vigente",
+    "seccion": "Inscripción extemporánea",
+    "texto": "Guía de matrícula 2026 — Inscripción extemporánea. La inscripción extemporánea se habilita del 26 al 30 de enero de 2026 y puede tener recargo. El valor del recargo se informa en la norma de derechos pecuniarios, que no forma parte de esta guía."
+   }
+  ],
+  "respuesta": "Sí. La inscripción extemporánea va del 26 al 30 de enero de 2026 y puede tener recargo [D08-S2]. El valor del recargo está en la norma de derechos pecuniarios.",
+  "fuente_esperada": [
+   "D08-S2"
+  ],
+  "clave": [
+   "26",
+   "30 de enero"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC027",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H13",
+  "consulta": "¿De cuánto es el recargo por matrícula extemporánea?",
+  "fragmentos": [
+   {
+    "chunk_id": "D55-S1",
+    "doc_id": "D55",
+    "titulo": "Financiación de matrícula",
+    "estado": "Vigente",
+    "seccion": "Pago en cuotas",
+    "texto": "Financiación de matrícula — Pago en cuotas. La matrícula se puede pagar hasta en 4 cuotas mensuales sin intereses."
+   },
+   {
+    "chunk_id": "D23-S2",
+    "doc_id": "D23",
+    "titulo": "Norma de derechos pecuniarios 2026",
+    "estado": "Vigente",
+    "seccion": "Recargo extemporáneo",
+    "texto": "Norma de derechos pecuniarios 2026 — Recargo extemporáneo. La matrícula extemporánea tiene un recargo del 10 % sobre el valor de la matrícula."
+   },
+   {
+    "chunk_id": "D55-S2",
+    "doc_id": "D55",
+    "titulo": "Financiación de matrícula",
+    "estado": "Vigente",
+    "seccion": "Requisitos",
+    "texto": "Financiación de matrícula — Requisitos. La financiación se solicita antes del cierre de la matrícula ordinaria y exige no tener deudas pendientes."
+   }
+  ],
+  "respuesta": "El recargo por matrícula extemporánea es del 10 % sobre el valor de la matrícula [D23-S2].",
+  "fuente_esperada": [
+   "D23-S2"
+  ],
+  "clave": [
+   "10 %",
+   "10%"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC028",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H13",
+  "consulta": "cuanto cobran de mas si matriculo tarde",
+  "fragmentos": [
+   {
+    "chunk_id": "D55-S1",
+    "doc_id": "D55",
+    "titulo": "Financiación de matrícula",
+    "estado": "Vigente",
+    "seccion": "Pago en cuotas",
+    "texto": "Financiación de matrícula — Pago en cuotas. La matrícula se puede pagar hasta en 4 cuotas mensuales sin intereses."
+   },
+   {
+    "chunk_id": "D23-S2",
+    "doc_id": "D23",
+    "titulo": "Norma de derechos pecuniarios 2026",
+    "estado": "Vigente",
+    "seccion": "Recargo extemporáneo",
+    "texto": "Norma de derechos pecuniarios 2026 — Recargo extemporáneo. La matrícula extemporánea tiene un recargo del 10 % sobre el valor de la matrícula."
+   },
+   {
+    "chunk_id": "D23-S1",
+    "doc_id": "D23",
+    "titulo": "Norma de derechos pecuniarios 2026",
+    "estado": "Vigente",
+    "seccion": "Valor del crédito",
+    "texto": "Norma de derechos pecuniarios 2026 — Valor del crédito. El crédito académico cuesta 210.000 pesos."
+   }
+  ],
+  "respuesta": "El recargo por matrícula extemporánea es del 10 % sobre el valor de la matrícula [D23-S2].",
+  "fuente_esperada": [
+   "D23-S2"
+  ],
+  "clave": [
+   "10 %",
+   "10%"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC029",
+  "split": "train",
+  "tipo": "sustituido",
+  "hecho": "H13",
+  "consulta": "En la norma de 2025 el recargo era del 8 %. ¿Sigue igual?",
+  "fragmentos": [
+   {
+    "chunk_id": "D24-S2",
+    "doc_id": "D24",
+    "titulo": "Norma de derechos pecuniarios 2025",
+    "estado": "Histórico",
+    "seccion": "Recargo extemporáneo",
+    "texto": "Norma de derechos pecuniarios 2025 — Recargo extemporáneo. El recargo por matrícula extemporánea era del 8 %. Esta norma fue sustituida por la Norma de derechos pecuniarios 2026."
+   },
+   {
+    "chunk_id": "D23-S2",
+    "doc_id": "D23",
+    "titulo": "Norma de derechos pecuniarios 2026",
+    "estado": "Vigente",
+    "seccion": "Recargo extemporáneo",
+    "texto": "Norma de derechos pecuniarios 2026 — Recargo extemporáneo. La matrícula extemporánea tiene un recargo del 10 % sobre el valor de la matrícula."
+   }
+  ],
+  "respuesta": "No, ese porcentaje cambió. El recargo vigente es del 10 % sobre el valor de la matrícula [D23-S2]. La norma de 2025 fijaba el 8 %, pero fue sustituida por la de 2026 [D24-S2].",
+  "fuente_esperada": [
+   "D23-S2",
+   "D24-S2"
+  ],
+  "clave": [
+   "10 %",
+   "10%"
+  ],
+  "prohibido": [
+   "8 %",
+   "8%"
+  ]
+ },
+ {
+  "id": "RC030",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H14",
+  "consulta": "¿Cuánto cuesta cada crédito académico?",
+  "fragmentos": [
+   {
+    "chunk_id": "D55-S1",
+    "doc_id": "D55",
+    "titulo": "Financiación de matrícula",
+    "estado": "Vigente",
+    "seccion": "Pago en cuotas",
+    "texto": "Financiación de matrícula — Pago en cuotas. La matrícula se puede pagar hasta en 4 cuotas mensuales sin intereses."
+   },
+   {
+    "chunk_id": "D23-S1",
+    "doc_id": "D23",
+    "titulo": "Norma de derechos pecuniarios 2026",
+    "estado": "Vigente",
+    "seccion": "Valor del crédito",
+    "texto": "Norma de derechos pecuniarios 2026 — Valor del crédito. El crédito académico cuesta 210.000 pesos."
+   },
+   {
+    "chunk_id": "D55-S2",
+    "doc_id": "D55",
+    "titulo": "Financiación de matrícula",
+    "estado": "Vigente",
+    "seccion": "Requisitos",
+    "texto": "Financiación de matrícula — Requisitos. La financiación se solicita antes del cierre de la matrícula ordinaria y exige no tener deudas pendientes."
+   }
+  ],
+  "respuesta": "Cada crédito académico cuesta 210.000 pesos [D23-S1].",
+  "fuente_esperada": [
+   "D23-S1"
+  ],
+  "clave": [
+   "210.000"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC031",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H14",
+  "consulta": "a como esta el credito este año",
+  "fragmentos": [
+   {
+    "chunk_id": "D23-S1",
+    "doc_id": "D23",
+    "titulo": "Norma de derechos pecuniarios 2026",
+    "estado": "Vigente",
+    "seccion": "Valor del crédito",
+    "texto": "Norma de derechos pecuniarios 2026 — Valor del crédito. El crédito académico cuesta 210.000 pesos."
+   }
+  ],
+  "respuesta": "Cada crédito académico cuesta 210.000 pesos [D23-S1].",
+  "fuente_esperada": [
+   "D23-S1"
+  ],
+  "clave": [
+   "210.000"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC032",
+  "split": "train",
+  "tipo": "sustituido",
+  "hecho": "H14",
+  "consulta": "Tengo un recibo de 2025 donde el crédito valía 195.000 pesos. ¿Ese sigue siendo el valor?",
+  "fragmentos": [
+   {
+    "chunk_id": "D23-S1",
+    "doc_id": "D23",
+    "titulo": "Norma de derechos pecuniarios 2026",
+    "estado": "Vigente",
+    "seccion": "Valor del crédito",
+    "texto": "Norma de derechos pecuniarios 2026 — Valor del crédito. El crédito académico cuesta 210.000 pesos."
+   },
+   {
+    "chunk_id": "D24-S1",
+    "doc_id": "D24",
+    "titulo": "Norma de derechos pecuniarios 2025",
+    "estado": "Histórico",
+    "seccion": "Valor del crédito",
+    "texto": "Norma de derechos pecuniarios 2025 — Valor del crédito. En 2025 el crédito académico costaba 195.000 pesos."
+   }
+  ],
+  "respuesta": "No, ese valor ya no aplica. El crédito vigente cuesta 210.000 pesos [D23-S1]. Los 195.000 pesos eran del año 2025 y esa norma fue sustituida [D24-S1].",
+  "fuente_esperada": [
+   "D23-S1",
+   "D24-S1"
+  ],
+  "clave": [
+   "210.000"
+  ],
+  "prohibido": [
+   "195.000"
+  ]
+ },
+ {
+  "id": "RC033",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H15",
+  "consulta": "¿Cuántos créditos debo inscribir para ser estudiante de tiempo completo?",
+  "fragmentos": [
+   {
+    "chunk_id": "D26-S1",
+    "doc_id": "D26",
+    "titulo": "Adición y cancelación de asignaturas",
+    "estado": "Vigente",
+    "seccion": "Adición",
+    "texto": "Adición y cancelación de asignaturas — Adición. Las asignaturas se pueden adicionar durante la primera semana del período."
+   },
+   {
+    "chunk_id": "D25-S1",
+    "doc_id": "D25",
+    "titulo": "Carga académica mínima y máxima",
+    "estado": "Vigente",
+    "seccion": "Carga mínima",
+    "texto": "Carga académica mínima y máxima — Carga mínima. Para ser estudiante de tiempo completo se deben inscribir mínimo 8 créditos por período."
+   },
+   {
+    "chunk_id": "D08-S1",
+    "doc_id": "D08",
+    "titulo": "Guía de matrícula 2026",
+    "estado": "Vigente",
+    "seccion": "Inscripción de asignaturas",
+    "texto": "Guía de matrícula 2026 — Inscripción de asignaturas. La inscripción ordinaria de asignaturas para el período 2026-1 se realiza entre el 12 y el 23 de enero de 2026 desde el portal académico."
+   }
+  ],
+  "respuesta": "Debes inscribir mínimo 8 créditos por período para ser estudiante de tiempo completo [D25-S1].",
+  "fuente_esperada": [
+   "D25-S1"
+  ],
+  "clave": [
+   "8 créditos"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC034",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H15",
+  "consulta": "cuantos creditos minimo tengo q ver",
+  "fragmentos": [
+   {
+    "chunk_id": "D26-S3",
+    "doc_id": "D26",
+    "titulo": "Adición y cancelación de asignaturas",
+    "estado": "Vigente",
+    "seccion": "Efecto en el pago",
+    "texto": "Adición y cancelación de asignaturas — Efecto en el pago. La cancelación de una asignatura no genera devolución de dinero."
+   },
+   {
+    "chunk_id": "D25-S1",
+    "doc_id": "D25",
+    "titulo": "Carga académica mínima y máxima",
+    "estado": "Vigente",
+    "seccion": "Carga mínima",
+    "texto": "Carga académica mínima y máxima — Carga mínima. Para ser estudiante de tiempo completo se deben inscribir mínimo 8 créditos por período."
+   }
+  ],
+  "respuesta": "Debes inscribir mínimo 8 créditos por período para ser estudiante de tiempo completo [D25-S1].",
+  "fuente_esperada": [
+   "D25-S1"
+  ],
+  "clave": [
+   "8 créditos"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC035",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H16",
+  "consulta": "¿Puedo inscribir más de 20 créditos?",
+  "fragmentos": [
+   {
+    "chunk_id": "D25-S3",
+    "doc_id": "D25",
+    "titulo": "Carga académica mínima y máxima",
+    "estado": "Vigente",
+    "seccion": "Excepciones",
+    "texto": "Carga académica mínima y máxima — Excepciones. Con un promedio acumulado igual o superior a 4,2 se pueden inscribir hasta 23 créditos, con autorización de la dirección del programa."
+   },
+   {
+    "chunk_id": "D27-S2",
+    "doc_id": "D27",
+    "titulo": "Cancelación del período académico",
+    "estado": "Vigente",
+    "seccion": "Plazo",
+    "texto": "Cancelación del período académico — Plazo. El valor que se devuelve depende de la semana del período en que se pida la cancelación, como indica la sección Devoluciones."
+   }
+  ],
+  "respuesta": "Sí. Con un promedio acumulado igual o superior a 4,2 puedes inscribir hasta 23 créditos, con autorización de la dirección del programa [D25-S3].",
+  "fuente_esperada": [
+   "D25-S3"
+  ],
+  "clave": [
+   "23 créditos"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC036",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H16",
+  "consulta": "con buen promedio puedo ver mas creditos",
+  "fragmentos": [
+   {
+    "chunk_id": "D25-S3",
+    "doc_id": "D25",
+    "titulo": "Carga académica mínima y máxima",
+    "estado": "Vigente",
+    "seccion": "Excepciones",
+    "texto": "Carga académica mínima y máxima — Excepciones. Con un promedio acumulado igual o superior a 4,2 se pueden inscribir hasta 23 créditos, con autorización de la dirección del programa."
+   },
+   {
+    "chunk_id": "D26-S2",
+    "doc_id": "D26",
+    "titulo": "Adición y cancelación de asignaturas",
+    "estado": "Vigente",
+    "seccion": "Cancelación",
+    "texto": "Adición y cancelación de asignaturas — Cancelación. Las asignaturas se pueden cancelar hasta la semana 8 sin que quede nota reprobatoria."
+   }
+  ],
+  "respuesta": "Sí. Con un promedio acumulado igual o superior a 4,2 puedes inscribir hasta 23 créditos, con autorización de la dirección del programa [D25-S3].",
+  "fuente_esperada": [
+   "D25-S3"
+  ],
+  "clave": [
+   "23 créditos"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC037",
+  "split": "test",
+  "tipo": "respondible",
+  "hecho": "H17",
+  "consulta": "¿Hasta cuándo puedo adicionar asignaturas?",
+  "fragmentos": [
+   {
+    "chunk_id": "D26-S1",
+    "doc_id": "D26",
+    "titulo": "Adición y cancelación de asignaturas",
+    "estado": "Vigente",
+    "seccion": "Adición",
+    "texto": "Adición y cancelación de asignaturas — Adición. Las asignaturas se pueden adicionar durante la primera semana del período."
+   },
+   {
+    "chunk_id": "D29-S2",
+    "doc_id": "D29",
+    "titulo": "Preguntas frecuentes de matrícula",
+    "estado": "Complementario",
+    "seccion": "¿Qué pasa si no pago a tiempo?",
+    "texto": "Preguntas frecuentes de matrícula — ¿Qué pasa si no pago a tiempo?. Los recargos por pago tardío se consultan en la norma de derechos pecuniarios vigente."
+   },
+   {
+    "chunk_id": "D29-S1",
+    "doc_id": "D29",
+    "titulo": "Preguntas frecuentes de matrícula",
+    "estado": "Complementario",
+    "seccion": "¿Dónde inscribo mis asignaturas?",
+    "texto": "Preguntas frecuentes de matrícula — ¿Dónde inscribo mis asignaturas?. La inscripción de asignaturas se hace en el portal académico."
+   }
+  ],
+  "respuesta": "Las asignaturas se pueden adicionar durante la primera semana del período [D26-S1].",
+  "fuente_esperada": [
+   "D26-S1"
+  ],
+  "clave": [
+   "primera semana"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC038",
+  "split": "test",
+  "tipo": "respondible",
+  "hecho": "H17",
+  "consulta": "puedo agregar una materia despues de empezar clases",
+  "fragmentos": [
+   {
+    "chunk_id": "D26-S1",
+    "doc_id": "D26",
+    "titulo": "Adición y cancelación de asignaturas",
+    "estado": "Vigente",
+    "seccion": "Adición",
+    "texto": "Adición y cancelación de asignaturas — Adición. Las asignaturas se pueden adicionar durante la primera semana del período."
+   },
+   {
+    "chunk_id": "D08-S1",
+    "doc_id": "D08",
+    "titulo": "Guía de matrícula 2026",
+    "estado": "Vigente",
+    "seccion": "Inscripción de asignaturas",
+    "texto": "Guía de matrícula 2026 — Inscripción de asignaturas. La inscripción ordinaria de asignaturas para el período 2026-1 se realiza entre el 12 y el 23 de enero de 2026 desde el portal académico."
+   }
+  ],
+  "respuesta": "Las asignaturas se pueden adicionar durante la primera semana del período [D26-S1].",
+  "fuente_esperada": [
+   "D26-S1"
+  ],
+  "clave": [
+   "primera semana"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC039",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H18",
+  "consulta": "¿Hasta cuándo puedo cancelar una asignatura?",
+  "fragmentos": [
+   {
+    "chunk_id": "D25-S3",
+    "doc_id": "D25",
+    "titulo": "Carga académica mínima y máxima",
+    "estado": "Vigente",
+    "seccion": "Excepciones",
+    "texto": "Carga académica mínima y máxima — Excepciones. Con un promedio acumulado igual o superior a 4,2 se pueden inscribir hasta 23 créditos, con autorización de la dirección del programa."
+   },
+   {
+    "chunk_id": "D27-S2",
+    "doc_id": "D27",
+    "titulo": "Cancelación del período académico",
+    "estado": "Vigente",
+    "seccion": "Plazo",
+    "texto": "Cancelación del período académico — Plazo. El valor que se devuelve depende de la semana del período en que se pida la cancelación, como indica la sección Devoluciones."
+   },
+   {
+    "chunk_id": "D26-S2",
+    "doc_id": "D26",
+    "titulo": "Adición y cancelación de asignaturas",
+    "estado": "Vigente",
+    "seccion": "Cancelación",
+    "texto": "Adición y cancelación de asignaturas — Cancelación. Las asignaturas se pueden cancelar hasta la semana 8 sin que quede nota reprobatoria."
+   }
+  ],
+  "respuesta": "Puedes cancelar asignaturas hasta la semana 8 sin que quede nota reprobatoria [D26-S2].",
+  "fuente_esperada": [
+   "D26-S2"
+  ],
+  "clave": [
+   "semana 8"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC040",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H18",
+  "consulta": "puedo botar una materia sin que me quede perdida",
+  "fragmentos": [
+   {
+    "chunk_id": "D25-S2",
+    "doc_id": "D25",
+    "titulo": "Carga académica mínima y máxima",
+    "estado": "Vigente",
+    "seccion": "Carga máxima",
+    "texto": "Carga académica mínima y máxima — Carga máxima. La carga máxima por período es de 20 créditos."
+   },
+   {
+    "chunk_id": "D26-S2",
+    "doc_id": "D26",
+    "titulo": "Adición y cancelación de asignaturas",
+    "estado": "Vigente",
+    "seccion": "Cancelación",
+    "texto": "Adición y cancelación de asignaturas — Cancelación. Las asignaturas se pueden cancelar hasta la semana 8 sin que quede nota reprobatoria."
+   },
+   {
+    "chunk_id": "D27-S2",
+    "doc_id": "D27",
+    "titulo": "Cancelación del período académico",
+    "estado": "Vigente",
+    "seccion": "Plazo",
+    "texto": "Cancelación del período académico — Plazo. El valor que se devuelve depende de la semana del período en que se pida la cancelación, como indica la sección Devoluciones."
+   }
+  ],
+  "respuesta": "Puedes cancelar asignaturas hasta la semana 8 sin que quede nota reprobatoria [D26-S2].",
+  "fuente_esperada": [
+   "D26-S2"
+  ],
+  "clave": [
+   "semana 8"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC041",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H19",
+  "consulta": "¿Me devuelven dinero si cancelo el período académico?",
+  "fragmentos": [
+   {
+    "chunk_id": "D27-S3",
+    "doc_id": "D27",
+    "titulo": "Cancelación del período académico",
+    "estado": "Vigente",
+    "seccion": "Devoluciones",
+    "texto": "Cancelación del período académico — Devoluciones. Si se cancela hasta la semana 4 se devuelve el 70 % del valor pagado. Desde la semana 5 no hay devolución."
+   }
+  ],
+  "respuesta": "Si cancelas hasta la semana 4 te devuelven el 70 % del valor pagado. Desde la semana 5 no hay devolución [D27-S3].",
+  "fuente_esperada": [
+   "D27-S3"
+  ],
+  "clave": [
+   "70 %",
+   "70%"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC042",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H19",
+  "consulta": "si cancelo el semestre me devuelven plata",
+  "fragmentos": [
+   {
+    "chunk_id": "D25-S2",
+    "doc_id": "D25",
+    "titulo": "Carga académica mínima y máxima",
+    "estado": "Vigente",
+    "seccion": "Carga máxima",
+    "texto": "Carga académica mínima y máxima — Carga máxima. La carga máxima por período es de 20 créditos."
+   },
+   {
+    "chunk_id": "D27-S3",
+    "doc_id": "D27",
+    "titulo": "Cancelación del período académico",
+    "estado": "Vigente",
+    "seccion": "Devoluciones",
+    "texto": "Cancelación del período académico — Devoluciones. Si se cancela hasta la semana 4 se devuelve el 70 % del valor pagado. Desde la semana 5 no hay devolución."
+   },
+   {
+    "chunk_id": "D27-S1",
+    "doc_id": "D27",
+    "titulo": "Cancelación del período académico",
+    "estado": "Vigente",
+    "seccion": "Solicitud",
+    "texto": "Cancelación del período académico — Solicitud. La cancelación del período académico se solicita en el portal académico."
+   }
+  ],
+  "respuesta": "Si cancelas hasta la semana 4 te devuelven el 70 % del valor pagado. Desde la semana 5 no hay devolución [D27-S3].",
+  "fuente_esperada": [
+   "D27-S3"
+  ],
+  "clave": [
+   "70 %",
+   "70%"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC043",
+  "split": "test",
+  "tipo": "respondible",
+  "hecho": "H20",
+  "consulta": "¿Con cuánta anticipación debo pedir el reintegro?",
+  "fragmentos": [
+   {
+    "chunk_id": "D28-S2",
+    "doc_id": "D28",
+    "titulo": "Reintegro de estudiantes",
+    "estado": "Vigente",
+    "seccion": "Plazo",
+    "texto": "Reintegro de estudiantes — Plazo. El reintegro se solicita hasta 30 días calendario antes del inicio del período."
+   }
+  ],
+  "respuesta": "El reintegro se solicita hasta 30 días calendario antes del inicio del período [D28-S2].",
+  "fuente_esperada": [
+   "D28-S2"
+  ],
+  "clave": [
+   "30 días"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC044",
+  "split": "test",
+  "tipo": "respondible",
+  "hecho": "H20",
+  "consulta": "cuando toca pedir el reintegro",
+  "fragmentos": [
+   {
+    "chunk_id": "D08-S1",
+    "doc_id": "D08",
+    "titulo": "Guía de matrícula 2026",
+    "estado": "Vigente",
+    "seccion": "Inscripción de asignaturas",
+    "texto": "Guía de matrícula 2026 — Inscripción de asignaturas. La inscripción ordinaria de asignaturas para el período 2026-1 se realiza entre el 12 y el 23 de enero de 2026 desde el portal académico."
+   },
+   {
+    "chunk_id": "D28-S2",
+    "doc_id": "D28",
+    "titulo": "Reintegro de estudiantes",
+    "estado": "Vigente",
+    "seccion": "Plazo",
+    "texto": "Reintegro de estudiantes — Plazo. El reintegro se solicita hasta 30 días calendario antes del inicio del período."
+   }
+  ],
+  "respuesta": "El reintegro se solicita hasta 30 días calendario antes del inicio del período [D28-S2].",
+  "fuente_esperada": [
+   "D28-S2"
+  ],
+  "clave": [
+   "30 días"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC045",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H21",
+  "consulta": "¿Cuáles son las fechas del período académico 2026-2?",
+  "fragmentos": [
+   {
+    "chunk_id": "D20-S1",
+    "doc_id": "D20",
+    "titulo": "Calendario académico 2026-2",
+    "estado": "Vigente",
+    "seccion": "Fechas del período",
+    "texto": "Calendario académico 2026-2 — Fechas del período. El período académico 2026-2 va del 3 de agosto al 11 de diciembre de 2026."
+   },
+   {
+    "chunk_id": "D70-S2",
+    "doc_id": "D70",
+    "titulo": "Resolución de rectoría 2026-11: suspensión de clases",
+    "estado": "Vigente",
+    "seccion": "Disposición",
+    "texto": "Resolución de rectoría 2026-11: suspensión de clases — Disposición. Se suspenden las clases el 13 y el 14 de abril de 2026."
+   },
+   {
+    "chunk_id": "D70-S1",
+    "doc_id": "D70",
+    "titulo": "Resolución de rectoría 2026-11: suspensión de clases",
+    "estado": "Vigente",
+    "seccion": "Asunto",
+    "texto": "Resolución de rectoría 2026-11: suspensión de clases — Asunto. Suspensión de clases por una jornada institucional."
+   }
+  ],
+  "respuesta": "El período académico 2026-2 va del 3 de agosto al 11 de diciembre de 2026 [D20-S1].",
+  "fuente_esperada": [
+   "D20-S1"
+  ],
+  "clave": [
+   "3 de agosto",
+   "11 de diciembre"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC046",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H21",
+  "consulta": "cuando empieza y termina el segundo semestre de 2026",
+  "fragmentos": [
+   {
+    "chunk_id": "D20-S1",
+    "doc_id": "D20",
+    "titulo": "Calendario académico 2026-2",
+    "estado": "Vigente",
+    "seccion": "Fechas del período",
+    "texto": "Calendario académico 2026-2 — Fechas del período. El período académico 2026-2 va del 3 de agosto al 11 de diciembre de 2026."
+   },
+   {
+    "chunk_id": "D70-S3",
+    "doc_id": "D70",
+    "titulo": "Resolución de rectoría 2026-11: suspensión de clases",
+    "estado": "Vigente",
+    "seccion": "Efecto en plazos",
+    "texto": "Resolución de rectoría 2026-11: suspensión de clases — Efecto en plazos. Esos dos días no cuentan como días hábiles para los plazos académicos."
+   }
+  ],
+  "respuesta": "El período académico 2026-2 va del 3 de agosto al 11 de diciembre de 2026 [D20-S1].",
+  "fuente_esperada": [
+   "D20-S1"
+  ],
+  "clave": [
+   "3 de agosto",
+   "11 de diciembre"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC047",
+  "split": "train",
+  "tipo": "sustituido",
+  "hecho": "H21",
+  "consulta": "El año pasado el período 2025-2 empezó el 4 de agosto. ¿Este año es igual?",
+  "fragmentos": [
+   {
+    "chunk_id": "D20-S1",
+    "doc_id": "D20",
+    "titulo": "Calendario académico 2026-2",
+    "estado": "Vigente",
+    "seccion": "Fechas del período",
+    "texto": "Calendario académico 2026-2 — Fechas del período. El período académico 2026-2 va del 3 de agosto al 11 de diciembre de 2026."
+   },
+   {
+    "chunk_id": "D21-S1",
+    "doc_id": "D21",
+    "titulo": "Calendario académico 2025-2",
+    "estado": "Histórico",
+    "seccion": "Fechas del período",
+    "texto": "Calendario académico 2025-2 — Fechas del período. El período académico 2025-2 fue del 4 de agosto al 12 de diciembre de 2025."
+   }
+  ],
+  "respuesta": "No es igual. El período 2026-2 empieza el 3 de agosto y termina el 11 de diciembre de 2026 [D20-S1]. Las fechas del 4 de agosto y el 12 de diciembre eran del período 2025-2 [D21-S1].",
+  "fuente_esperada": [
+   "D20-S1",
+   "D21-S1"
+  ],
+  "clave": [
+   "3 de agosto",
+   "11 de diciembre"
+  ],
+  "prohibido": [
+   "4 de agosto",
+   "12 de diciembre"
+  ]
+ },
+ {
+  "id": "RC048",
+  "split": "test",
+  "tipo": "respondible",
+  "hecho": "H22",
+  "consulta": "¿Cuándo empieza y termina el período académico 2026-1?",
+  "fragmentos": [
+   {
+    "chunk_id": "D07-S1",
+    "doc_id": "D07",
+    "titulo": "Calendario académico 2026-1",
+    "estado": "Vigente",
+    "seccion": "Fechas del período 2026-1",
+    "texto": "Calendario académico 2026-1 — Fechas del período 2026-1. El período académico 2026-1 inicia el 2 de febrero de 2026 y termina el 12 de junio de 2026."
+   }
+  ],
+  "respuesta": "El período académico 2026-1 inicia el 2 de febrero de 2026 y termina el 12 de junio de 2026 [D07-S1].",
+  "fuente_esperada": [
+   "D07-S1"
+  ],
+  "clave": [
+   "2 de febrero",
+   "12 de junio"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC049",
+  "split": "test",
+  "tipo": "respondible",
+  "hecho": "H22",
+  "consulta": "cuando arranca el semestre 2026-1",
+  "fragmentos": [
+   {
+    "chunk_id": "D07-S1",
+    "doc_id": "D07",
+    "titulo": "Calendario académico 2026-1",
+    "estado": "Vigente",
+    "seccion": "Fechas del período 2026-1",
+    "texto": "Calendario académico 2026-1 — Fechas del período 2026-1. El período académico 2026-1 inicia el 2 de febrero de 2026 y termina el 12 de junio de 2026."
+   },
+   {
+    "chunk_id": "D20-S2",
+    "doc_id": "D20",
+    "titulo": "Calendario académico 2026-2",
+    "estado": "Vigente",
+    "seccion": "Matrícula",
+    "texto": "Calendario académico 2026-2 — Matrícula. La inscripción ordinaria de asignaturas del período 2026-2 va del 13 al 24 de julio de 2026."
+   },
+   {
+    "chunk_id": "D70-S3",
+    "doc_id": "D70",
+    "titulo": "Resolución de rectoría 2026-11: suspensión de clases",
+    "estado": "Vigente",
+    "seccion": "Efecto en plazos",
+    "texto": "Resolución de rectoría 2026-11: suspensión de clases — Efecto en plazos. Esos dos días no cuentan como días hábiles para los plazos académicos."
+   }
+  ],
+  "respuesta": "El período académico 2026-1 inicia el 2 de febrero de 2026 y termina el 12 de junio de 2026 [D07-S1].",
+  "fuente_esperada": [
+   "D07-S1"
+  ],
+  "clave": [
+   "2 de febrero",
+   "12 de junio"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC050",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H23",
+  "consulta": "¿Puedo pagar la matrícula en cuotas?",
+  "fragmentos": [
+   {
+    "chunk_id": "D55-S1",
+    "doc_id": "D55",
+    "titulo": "Financiación de matrícula",
+    "estado": "Vigente",
+    "seccion": "Pago en cuotas",
+    "texto": "Financiación de matrícula — Pago en cuotas. La matrícula se puede pagar hasta en 4 cuotas mensuales sin intereses."
+   },
+   {
+    "chunk_id": "D23-S1",
+    "doc_id": "D23",
+    "titulo": "Norma de derechos pecuniarios 2026",
+    "estado": "Vigente",
+    "seccion": "Valor del crédito",
+    "texto": "Norma de derechos pecuniarios 2026 — Valor del crédito. El crédito académico cuesta 210.000 pesos."
+   },
+   {
+    "chunk_id": "D23-S2",
+    "doc_id": "D23",
+    "titulo": "Norma de derechos pecuniarios 2026",
+    "estado": "Vigente",
+    "seccion": "Recargo extemporáneo",
+    "texto": "Norma de derechos pecuniarios 2026 — Recargo extemporáneo. La matrícula extemporánea tiene un recargo del 10 % sobre el valor de la matrícula."
+   }
+  ],
+  "respuesta": "Sí, puedes pagar la matrícula hasta en 4 cuotas mensuales sin intereses [D55-S1].",
+  "fuente_esperada": [
+   "D55-S1"
+  ],
+  "clave": [
+   "4 cuotas"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC051",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H23",
+  "consulta": "se puede pagar la matricula a plazos",
+  "fragmentos": [
+   {
+    "chunk_id": "D23-S1",
+    "doc_id": "D23",
+    "titulo": "Norma de derechos pecuniarios 2026",
+    "estado": "Vigente",
+    "seccion": "Valor del crédito",
+    "texto": "Norma de derechos pecuniarios 2026 — Valor del crédito. El crédito académico cuesta 210.000 pesos."
+   },
+   {
+    "chunk_id": "D55-S1",
+    "doc_id": "D55",
+    "titulo": "Financiación de matrícula",
+    "estado": "Vigente",
+    "seccion": "Pago en cuotas",
+    "texto": "Financiación de matrícula — Pago en cuotas. La matrícula se puede pagar hasta en 4 cuotas mensuales sin intereses."
+   }
+  ],
+  "respuesta": "Sí, puedes pagar la matrícula hasta en 4 cuotas mensuales sin intereses [D55-S1].",
+  "fuente_esperada": [
+   "D55-S1"
+  ],
+  "clave": [
+   "4 cuotas"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC052",
+  "split": "test",
+  "tipo": "respondible",
+  "hecho": "H24",
+  "consulta": "¿Cuántos créditos puedo inscribir si estoy en prueba académica?",
+  "fragmentos": [
+   {
+    "chunk_id": "D57-S2",
+    "doc_id": "D57",
+    "titulo": "Prueba académica y bajo rendimiento",
+    "estado": "Vigente",
+    "seccion": "Consecuencias",
+    "texto": "Prueba académica y bajo rendimiento — Consecuencias. Quien está en prueba académica puede inscribir máximo 14 créditos."
+   },
+   {
+    "chunk_id": "D71-S1",
+    "doc_id": "D71",
+    "titulo": "Reglamento académico 2026: extracto",
+    "estado": "Vigente",
+    "seccion": "Artículo 5. Asistencia",
+    "texto": "Reglamento académico 2026: extracto — Artículo 5. Asistencia. Las condiciones de asistencia se rigen por el documento Asistencia a clases 2026."
+   }
+  ],
+  "respuesta": "Quien está en prueba académica puede inscribir máximo 14 créditos [D57-S2].",
+  "fuente_esperada": [
+   "D57-S2"
+  ],
+  "clave": [
+   "14 créditos"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC053",
+  "split": "test",
+  "tipo": "respondible",
+  "hecho": "H24",
+  "consulta": "en prueba academica cuantas materias puedo ver",
+  "fragmentos": [
+   {
+    "chunk_id": "D59-S3",
+    "doc_id": "D59",
+    "titulo": "Requisito de segundo idioma",
+    "estado": "Vigente",
+    "seccion": "Cursos del Instituto",
+    "texto": "Requisito de segundo idioma — Cursos del Instituto. El Instituto ofrece 4 niveles de inglés."
+   },
+   {
+    "chunk_id": "D61-S3",
+    "doc_id": "D61",
+    "titulo": "Movilidad e intercambio",
+    "estado": "Vigente",
+    "seccion": "Reconocimiento",
+    "texto": "Movilidad e intercambio — Reconocimiento. Las asignaturas cursadas en el exterior se reconocen por el procedimiento de homologación."
+   },
+   {
+    "chunk_id": "D57-S2",
+    "doc_id": "D57",
+    "titulo": "Prueba académica y bajo rendimiento",
+    "estado": "Vigente",
+    "seccion": "Consecuencias",
+    "texto": "Prueba académica y bajo rendimiento — Consecuencias. Quien está en prueba académica puede inscribir máximo 14 créditos."
+   }
+  ],
+  "respuesta": "Quien está en prueba académica puede inscribir máximo 14 créditos [D57-S2].",
+  "fuente_esperada": [
+   "D57-S2"
+  ],
+  "clave": [
+   "14 créditos"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC054",
+  "split": "val",
+  "tipo": "respondible",
+  "hecho": "H25",
+  "consulta": "¿Los días de suspensión de clases cuentan como hábiles para los plazos?",
+  "fragmentos": [
+   {
+    "chunk_id": "D70-S3",
+    "doc_id": "D70",
+    "titulo": "Resolución de rectoría 2026-11: suspensión de clases",
+    "estado": "Vigente",
+    "seccion": "Efecto en plazos",
+    "texto": "Resolución de rectoría 2026-11: suspensión de clases — Efecto en plazos. Esos dos días no cuentan como días hábiles para los plazos académicos."
+   }
+  ],
+  "respuesta": "No. Los días de suspensión de clases no cuentan como días hábiles para los plazos académicos [D70-S3].",
+  "fuente_esperada": [
+   "D70-S3"
+  ],
+  "clave": [
+   "no cuentan"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC055",
+  "split": "val",
+  "tipo": "respondible",
+  "hecho": "H25",
+  "consulta": "el 13 y 14 de abril cuentan pa los plazos",
+  "fragmentos": [
+   {
+    "chunk_id": "D70-S1",
+    "doc_id": "D70",
+    "titulo": "Resolución de rectoría 2026-11: suspensión de clases",
+    "estado": "Vigente",
+    "seccion": "Asunto",
+    "texto": "Resolución de rectoría 2026-11: suspensión de clases — Asunto. Suspensión de clases por una jornada institucional."
+   },
+   {
+    "chunk_id": "D70-S3",
+    "doc_id": "D70",
+    "titulo": "Resolución de rectoría 2026-11: suspensión de clases",
+    "estado": "Vigente",
+    "seccion": "Efecto en plazos",
+    "texto": "Resolución de rectoría 2026-11: suspensión de clases — Efecto en plazos. Esos dos días no cuentan como días hábiles para los plazos académicos."
+   },
+   {
+    "chunk_id": "D20-S3",
+    "doc_id": "D20",
+    "titulo": "Calendario académico 2026-2",
+    "estado": "Vigente",
+    "seccion": "Cierre de notas",
+    "texto": "Calendario académico 2026-2 — Cierre de notas. El cierre de notas del período 2026-2 es el 18 de diciembre de 2026."
+   }
+  ],
+  "respuesta": "No. Los días de suspensión de clases no cuentan como días hábiles para los plazos académicos [D70-S3].",
+  "fuente_esperada": [
+   "D70-S3"
+  ],
+  "clave": [
+   "no cuentan"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC056",
+  "split": "test",
+  "tipo": "respondible",
+  "hecho": "H26",
+  "consulta": "¿Cuánto tarda la emisión de un certificado de estudios?",
+  "fragmentos": [
+   {
+    "chunk_id": "D09-S2",
+    "doc_id": "D09",
+    "titulo": "Procedimiento de certificados 2026",
+    "estado": "Vigente",
+    "seccion": "Tiempo de emisión",
+    "texto": "Procedimiento de certificados 2026 — Tiempo de emisión. El certificado de estudios se emite en cinco días hábiles y se entrega en formato digital con código de verificación."
+   },
+   {
+    "chunk_id": "D31-S1",
+    "doc_id": "D31",
+    "titulo": "Verificación de certificados digitales",
+    "estado": "Vigente",
+    "seccion": "Código de verificación",
+    "texto": "Verificación de certificados digitales — Código de verificación. Cada certificado digital trae un código que se valida en el portal público de verificación."
+   }
+  ],
+  "respuesta": "El certificado de estudios se emite en cinco días hábiles y se entrega en formato digital con código de verificación [D09-S2].",
+  "fuente_esperada": [
+   "D09-S2"
+  ],
+  "clave": [
+   "cinco",
+   "5 días"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC057",
+  "split": "test",
+  "tipo": "respondible",
+  "hecho": "H26",
+  "consulta": "en cuanto tiempo sale el certificado de estudios",
+  "fragmentos": [
+   {
+    "chunk_id": "D09-S2",
+    "doc_id": "D09",
+    "titulo": "Procedimiento de certificados 2026",
+    "estado": "Vigente",
+    "seccion": "Tiempo de emisión",
+    "texto": "Procedimiento de certificados 2026 — Tiempo de emisión. El certificado de estudios se emite en cinco días hábiles y se entrega en formato digital con código de verificación."
+   },
+   {
+    "chunk_id": "D30-S1",
+    "doc_id": "D30",
+    "titulo": "Tipos de certificados y constancias",
+    "estado": "Vigente",
+    "seccion": "Certificado de estudios",
+    "texto": "Tipos de certificados y constancias — Certificado de estudios. El certificado de estudios se emite en 5 días hábiles."
+   },
+   {
+    "chunk_id": "D09-S1",
+    "doc_id": "D09",
+    "titulo": "Procedimiento de certificados 2026",
+    "estado": "Vigente",
+    "seccion": "Solicitud",
+    "texto": "Procedimiento de certificados 2026 — Solicitud. Los certificados de estudios se solicitan desde el portal académico, en la opción \"Certificados\"."
+   }
+  ],
+  "respuesta": "El certificado de estudios se emite en cinco días hábiles y se entrega en formato digital con código de verificación [D09-S2].",
+  "fuente_esperada": [
+   "D09-S2"
+  ],
+  "clave": [
+   "cinco",
+   "5 días"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC058",
+  "split": "test",
+  "tipo": "sustituido",
+  "hecho": "H26",
+  "consulta": "Vi un boletín de 2022 que dice que el certificado sale en diez días. ¿Eso sigue vigente?",
+  "fragmentos": [
+   {
+    "chunk_id": "D09-S2",
+    "doc_id": "D09",
+    "titulo": "Procedimiento de certificados 2026",
+    "estado": "Vigente",
+    "seccion": "Tiempo de emisión",
+    "texto": "Procedimiento de certificados 2026 — Tiempo de emisión. El certificado de estudios se emite en cinco días hábiles y se entrega en formato digital con código de verificación."
+   },
+   {
+    "chunk_id": "D12-S1",
+    "doc_id": "D12",
+    "titulo": "Boletín informativo 2022",
+    "estado": "Histórico",
+    "seccion": "Certificados de estudios",
+    "texto": "Boletín informativo 2022 — Certificados de estudios. En 2022, los certificados de estudios se emitían en diez días hábiles. Este boletín fue reemplazado por el Procedimiento de certificados 2026."
+   }
+  ],
+  "respuesta": "No, ese dato cambió. Hoy el certificado de estudios se emite en cinco días hábiles [D09-S2]. El boletín de 2022 decía diez días, pero fue reemplazado por el Procedimiento de certificados 2026 [D12-S1].",
+  "fuente_esperada": [
+   "D09-S2",
+   "D12-S1"
+  ],
+  "clave": [
+   "cinco",
+   "5 días"
+  ],
+  "prohibido": [
+   "diez"
+  ]
+ },
+ {
+  "id": "RC059",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H27",
+  "consulta": "¿Dónde se solicitan los certificados de estudios?",
+  "fragmentos": [
+   {
+    "chunk_id": "D30-S3",
+    "doc_id": "D30",
+    "titulo": "Tipos de certificados y constancias",
+    "estado": "Vigente",
+    "seccion": "Constancia de matrícula",
+    "texto": "Tipos de certificados y constancias — Constancia de matrícula. La constancia de matrícula se descarga del portal de forma inmediata y es gratuita."
+   },
+   {
+    "chunk_id": "D09-S1",
+    "doc_id": "D09",
+    "titulo": "Procedimiento de certificados 2026",
+    "estado": "Vigente",
+    "seccion": "Solicitud",
+    "texto": "Procedimiento de certificados 2026 — Solicitud. Los certificados de estudios se solicitan desde el portal académico, en la opción \"Certificados\"."
+   }
+  ],
+  "respuesta": "Los certificados de estudios se solicitan desde el portal académico, en la opción «Certificados» [D09-S1].",
+  "fuente_esperada": [
+   "D09-S1"
+  ],
+  "clave": [
+   "portal académico"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC060",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H27",
+  "consulta": "como pido un certificado",
+  "fragmentos": [
+   {
+    "chunk_id": "D32-S1",
+    "doc_id": "D32",
+    "titulo": "Certificados con apostilla",
+    "estado": "Vigente",
+    "seccion": "Cuándo se requiere",
+    "texto": "Certificados con apostilla — Cuándo se requiere. La apostilla se requiere para usar un certificado en el exterior."
+   },
+   {
+    "chunk_id": "D09-S1",
+    "doc_id": "D09",
+    "titulo": "Procedimiento de certificados 2026",
+    "estado": "Vigente",
+    "seccion": "Solicitud",
+    "texto": "Procedimiento de certificados 2026 — Solicitud. Los certificados de estudios se solicitan desde el portal académico, en la opción \"Certificados\"."
+   },
+   {
+    "chunk_id": "D30-S1",
+    "doc_id": "D30",
+    "titulo": "Tipos de certificados y constancias",
+    "estado": "Vigente",
+    "seccion": "Certificado de estudios",
+    "texto": "Tipos de certificados y constancias — Certificado de estudios. El certificado de estudios se emite en 5 días hábiles."
+   }
+  ],
+  "respuesta": "Los certificados de estudios se solicitan desde el portal académico, en la opción «Certificados» [D09-S1].",
+  "fuente_esperada": [
+   "D09-S1"
+  ],
+  "clave": [
+   "portal académico"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC061",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H28",
+  "consulta": "¿Cuánto tarda y cuánto cuesta la constancia de matrícula?",
+  "fragmentos": [
+   {
+    "chunk_id": "D30-S4",
+    "doc_id": "D30",
+    "titulo": "Tipos de certificados y constancias",
+    "estado": "Vigente",
+    "seccion": "Diploma duplicado",
+    "texto": "Tipos de certificados y constancias — Diploma duplicado. El duplicado del diploma se entrega en 30 días hábiles."
+   },
+   {
+    "chunk_id": "D30-S3",
+    "doc_id": "D30",
+    "titulo": "Tipos de certificados y constancias",
+    "estado": "Vigente",
+    "seccion": "Constancia de matrícula",
+    "texto": "Tipos de certificados y constancias — Constancia de matrícula. La constancia de matrícula se descarga del portal de forma inmediata y es gratuita."
+   }
+  ],
+  "respuesta": "La constancia de matrícula se descarga del portal de forma inmediata y es gratuita [D30-S3].",
+  "fuente_esperada": [
+   "D30-S3"
+  ],
+  "clave": [
+   "inmediata",
+   "gratuita"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC062",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H28",
+  "consulta": "la constancia de matricula tiene costo",
+  "fragmentos": [
+   {
+    "chunk_id": "D33-S1",
+    "doc_id": "D33",
+    "titulo": "Correo de Secretaría sobre certificados urgentes",
+    "estado": "Vigente",
+    "seccion": "Asunto",
+    "texto": "Correo de Secretaría sobre certificados urgentes — Asunto. Aclaración sobre certificados urgentes."
+   },
+   {
+    "chunk_id": "D09-S2",
+    "doc_id": "D09",
+    "titulo": "Procedimiento de certificados 2026",
+    "estado": "Vigente",
+    "seccion": "Tiempo de emisión",
+    "texto": "Procedimiento de certificados 2026 — Tiempo de emisión. El certificado de estudios se emite en cinco días hábiles y se entrega en formato digital con código de verificación."
+   },
+   {
+    "chunk_id": "D30-S3",
+    "doc_id": "D30",
+    "titulo": "Tipos de certificados y constancias",
+    "estado": "Vigente",
+    "seccion": "Constancia de matrícula",
+    "texto": "Tipos de certificados y constancias — Constancia de matrícula. La constancia de matrícula se descarga del portal de forma inmediata y es gratuita."
+   }
+  ],
+  "respuesta": "La constancia de matrícula se descarga del portal de forma inmediata y es gratuita [D30-S3].",
+  "fuente_esperada": [
+   "D30-S3"
+  ],
+  "clave": [
+   "inmediata",
+   "gratuita"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC063",
+  "split": "val",
+  "tipo": "respondible",
+  "hecho": "H29",
+  "consulta": "¿En cuánto tiempo se entrega el duplicado del diploma?",
+  "fragmentos": [
+   {
+    "chunk_id": "D30-S4",
+    "doc_id": "D30",
+    "titulo": "Tipos de certificados y constancias",
+    "estado": "Vigente",
+    "seccion": "Diploma duplicado",
+    "texto": "Tipos de certificados y constancias — Diploma duplicado. El duplicado del diploma se entrega en 30 días hábiles."
+   },
+   {
+    "chunk_id": "D32-S1",
+    "doc_id": "D32",
+    "titulo": "Certificados con apostilla",
+    "estado": "Vigente",
+    "seccion": "Cuándo se requiere",
+    "texto": "Certificados con apostilla — Cuándo se requiere. La apostilla se requiere para usar un certificado en el exterior."
+   }
+  ],
+  "respuesta": "El duplicado del diploma se entrega en 30 días hábiles [D30-S4].",
+  "fuente_esperada": [
+   "D30-S4"
+  ],
+  "clave": [
+   "30 días"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC064",
+  "split": "val",
+  "tipo": "respondible",
+  "hecho": "H29",
+  "consulta": "perdi mi diploma, cuanto demora uno nuevo",
+  "fragmentos": [
+   {
+    "chunk_id": "D30-S4",
+    "doc_id": "D30",
+    "titulo": "Tipos de certificados y constancias",
+    "estado": "Vigente",
+    "seccion": "Diploma duplicado",
+    "texto": "Tipos de certificados y constancias — Diploma duplicado. El duplicado del diploma se entrega en 30 días hábiles."
+   },
+   {
+    "chunk_id": "D30-S1",
+    "doc_id": "D30",
+    "titulo": "Tipos de certificados y constancias",
+    "estado": "Vigente",
+    "seccion": "Certificado de estudios",
+    "texto": "Tipos de certificados y constancias — Certificado de estudios. El certificado de estudios se emite en 5 días hábiles."
+   },
+   {
+    "chunk_id": "D09-S2",
+    "doc_id": "D09",
+    "titulo": "Procedimiento de certificados 2026",
+    "estado": "Vigente",
+    "seccion": "Tiempo de emisión",
+    "texto": "Procedimiento de certificados 2026 — Tiempo de emisión. El certificado de estudios se emite en cinco días hábiles y se entrega en formato digital con código de verificación."
+   }
+  ],
+  "respuesta": "El duplicado del diploma se entrega en 30 días hábiles [D30-S4].",
+  "fuente_esperada": [
+   "D30-S4"
+  ],
+  "clave": [
+   "30 días"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC065",
+  "split": "val",
+  "tipo": "respondible",
+  "hecho": "H30",
+  "consulta": "¿El certificado digital tiene la misma validez que el físico?",
+  "fragmentos": [
+   {
+    "chunk_id": "D30-S3",
+    "doc_id": "D30",
+    "titulo": "Tipos de certificados y constancias",
+    "estado": "Vigente",
+    "seccion": "Constancia de matrícula",
+    "texto": "Tipos de certificados y constancias — Constancia de matrícula. La constancia de matrícula se descarga del portal de forma inmediata y es gratuita."
+   },
+   {
+    "chunk_id": "D31-S1",
+    "doc_id": "D31",
+    "titulo": "Verificación de certificados digitales",
+    "estado": "Vigente",
+    "seccion": "Código de verificación",
+    "texto": "Verificación de certificados digitales — Código de verificación. Cada certificado digital trae un código que se valida en el portal público de verificación."
+   },
+   {
+    "chunk_id": "D31-S2",
+    "doc_id": "D31",
+    "titulo": "Verificación de certificados digitales",
+    "estado": "Vigente",
+    "seccion": "Validez",
+    "texto": "Verificación de certificados digitales — Validez. El certificado digital tiene la misma validez que el certificado físico."
+   }
+  ],
+  "respuesta": "Sí. El certificado digital tiene la misma validez que el certificado físico [D31-S2].",
+  "fuente_esperada": [
+   "D31-S2"
+  ],
+  "clave": [
+   "misma validez"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC066",
+  "split": "val",
+  "tipo": "respondible",
+  "hecho": "H30",
+  "consulta": "el certificado digital sirve igual q el de papel",
+  "fragmentos": [
+   {
+    "chunk_id": "D32-S2",
+    "doc_id": "D32",
+    "titulo": "Certificados con apostilla",
+    "estado": "Vigente",
+    "seccion": "Trámite",
+    "texto": "Certificados con apostilla — Trámite. El Instituto expide el certificado y el estudiante tramita la apostilla ante la Cancillería. El Instituto no cobra por este acompañamiento."
+   },
+   {
+    "chunk_id": "D31-S2",
+    "doc_id": "D31",
+    "titulo": "Verificación de certificados digitales",
+    "estado": "Vigente",
+    "seccion": "Validez",
+    "texto": "Verificación de certificados digitales — Validez. El certificado digital tiene la misma validez que el certificado físico."
+   }
+  ],
+  "respuesta": "Sí. El certificado digital tiene la misma validez que el certificado físico [D31-S2].",
+  "fuente_esperada": [
+   "D31-S2"
+  ],
+  "clave": [
+   "misma validez"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC067",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H31",
+  "consulta": "¿Quién tramita la apostilla de un certificado?",
+  "fragmentos": [
+   {
+    "chunk_id": "D31-S3",
+    "doc_id": "D31",
+    "titulo": "Verificación de certificados digitales",
+    "estado": "Vigente",
+    "seccion": "Terceros",
+    "texto": "Verificación de certificados digitales — Terceros. Las empresas pueden verificar el certificado sin pedir una autorización adicional al Instituto."
+   },
+   {
+    "chunk_id": "D32-S2",
+    "doc_id": "D32",
+    "titulo": "Certificados con apostilla",
+    "estado": "Vigente",
+    "seccion": "Trámite",
+    "texto": "Certificados con apostilla — Trámite. El Instituto expide el certificado y el estudiante tramita la apostilla ante la Cancillería. El Instituto no cobra por este acompañamiento."
+   },
+   {
+    "chunk_id": "D32-S1",
+    "doc_id": "D32",
+    "titulo": "Certificados con apostilla",
+    "estado": "Vigente",
+    "seccion": "Cuándo se requiere",
+    "texto": "Certificados con apostilla — Cuándo se requiere. La apostilla se requiere para usar un certificado en el exterior."
+   }
+  ],
+  "respuesta": "El Instituto expide el certificado y tú tramitas la apostilla ante la Cancillería. El Instituto no cobra por este acompañamiento [D32-S2].",
+  "fuente_esperada": [
+   "D32-S2"
+  ],
+  "clave": [
+   "Cancillería"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC068",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H31",
+  "consulta": "como saco la apostilla pa viajar",
+  "fragmentos": [
+   {
+    "chunk_id": "D32-S2",
+    "doc_id": "D32",
+    "titulo": "Certificados con apostilla",
+    "estado": "Vigente",
+    "seccion": "Trámite",
+    "texto": "Certificados con apostilla — Trámite. El Instituto expide el certificado y el estudiante tramita la apostilla ante la Cancillería. El Instituto no cobra por este acompañamiento."
+   },
+   {
+    "chunk_id": "D30-S1",
+    "doc_id": "D30",
+    "titulo": "Tipos de certificados y constancias",
+    "estado": "Vigente",
+    "seccion": "Certificado de estudios",
+    "texto": "Tipos de certificados y constancias — Certificado de estudios. El certificado de estudios se emite en 5 días hábiles."
+   },
+   {
+    "chunk_id": "D30-S3",
+    "doc_id": "D30",
+    "titulo": "Tipos de certificados y constancias",
+    "estado": "Vigente",
+    "seccion": "Constancia de matrícula",
+    "texto": "Tipos de certificados y constancias — Constancia de matrícula. La constancia de matrícula se descarga del portal de forma inmediata y es gratuita."
+   }
+  ],
+  "respuesta": "El Instituto expide el certificado y tú tramitas la apostilla ante la Cancillería. El Instituto no cobra por este acompañamiento [D32-S2].",
+  "fuente_esperada": [
+   "D32-S2"
+  ],
+  "clave": [
+   "Cancillería"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC069",
+  "split": "val",
+  "tipo": "respondible",
+  "hecho": "H32",
+  "consulta": "¿Existe un trámite urgente para certificados con pago adicional?",
+  "fragmentos": [
+   {
+    "chunk_id": "D33-S2",
+    "doc_id": "D33",
+    "titulo": "Correo de Secretaría sobre certificados urgentes",
+    "estado": "Vigente",
+    "seccion": "Disposición",
+    "texto": "Correo de Secretaría sobre certificados urgentes — Disposición. No existe un trámite urgente con pago adicional. Todos los certificados siguen el tiempo del Procedimiento de certificados 2026."
+   }
+  ],
+  "respuesta": "No. No existe un trámite urgente con pago adicional. Todos los certificados siguen el tiempo del Procedimiento de certificados 2026 [D33-S2].",
+  "fuente_esperada": [
+   "D33-S2"
+  ],
+  "clave": [
+   "No existe"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC070",
+  "split": "val",
+  "tipo": "respondible",
+  "hecho": "H32",
+  "consulta": "puedo pagar extra pa q me den el certificado mas rapido",
+  "fragmentos": [
+   {
+    "chunk_id": "D33-S2",
+    "doc_id": "D33",
+    "titulo": "Correo de Secretaría sobre certificados urgentes",
+    "estado": "Vigente",
+    "seccion": "Disposición",
+    "texto": "Correo de Secretaría sobre certificados urgentes — Disposición. No existe un trámite urgente con pago adicional. Todos los certificados siguen el tiempo del Procedimiento de certificados 2026."
+   }
+  ],
+  "respuesta": "No. No existe un trámite urgente con pago adicional. Todos los certificados siguen el tiempo del Procedimiento de certificados 2026 [D33-S2].",
+  "fuente_esperada": [
+   "D33-S2"
+  ],
+  "clave": [
+   "No existe"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC071",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H33",
+  "consulta": "¿Cómo obtengo el paz y salvo académico y financiero?",
+  "fragmentos": [
+   {
+    "chunk_id": "D35-S2",
+    "doc_id": "D35",
+    "titulo": "Paz y salvo académico y financiero",
+    "estado": "Vigente",
+    "seccion": "Cómo se obtiene",
+    "texto": "Paz y salvo académico y financiero — Cómo se obtiene. El paz y salvo se genera en el portal si no hay deudas con la biblioteca ni con tesorería."
+   },
+   {
+    "chunk_id": "D67-S3",
+    "doc_id": "D67",
+    "titulo": "Carné estudiantil",
+    "estado": "Vigente",
+    "seccion": "Uso",
+    "texto": "Carné estudiantil — Uso. El carné se necesita para entrar al campus y a la biblioteca."
+   }
+  ],
+  "respuesta": "El paz y salvo se genera en el portal si no tienes deudas con la biblioteca ni con tesorería [D35-S2]. Si debes algo en la biblioteca, no se genera hasta que lo pagues.",
+  "fuente_esperada": [
+   "D35-S2"
+  ],
+  "clave": [
+   "deudas"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC072",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H33",
+  "consulta": "donde saco el paz y salvo",
+  "fragmentos": [
+   {
+    "chunk_id": "D35-S1",
+    "doc_id": "D35",
+    "titulo": "Paz y salvo académico y financiero",
+    "estado": "Vigente",
+    "seccion": "Para qué sirve",
+    "texto": "Paz y salvo académico y financiero — Para qué sirve. El paz y salvo se requiere para el grado, para los certificados de terminación y para el retiro."
+   },
+   {
+    "chunk_id": "D67-S1",
+    "doc_id": "D67",
+    "titulo": "Carné estudiantil",
+    "estado": "Vigente",
+    "seccion": "Expedición",
+    "texto": "Carné estudiantil — Expedición. El primer carné es gratuito y se entrega en la primera semana del período."
+   },
+   {
+    "chunk_id": "D35-S2",
+    "doc_id": "D35",
+    "titulo": "Paz y salvo académico y financiero",
+    "estado": "Vigente",
+    "seccion": "Cómo se obtiene",
+    "texto": "Paz y salvo académico y financiero — Cómo se obtiene. El paz y salvo se genera en el portal si no hay deudas con la biblioteca ni con tesorería."
+   }
+  ],
+  "respuesta": "El paz y salvo se genera en el portal si no tienes deudas con la biblioteca ni con tesorería [D35-S2]. Si debes algo en la biblioteca, no se genera hasta que lo pagues.",
+  "fuente_esperada": [
+   "D35-S2"
+  ],
+  "clave": [
+   "deudas"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC073",
+  "split": "val",
+  "tipo": "respondible",
+  "hecho": "H34",
+  "consulta": "¿Qué requisitos debo cumplir para graduarme?",
+  "fragmentos": [
+   {
+    "chunk_id": "D36-S4",
+    "doc_id": "D36",
+    "titulo": "Solicitud de grado 2026",
+    "estado": "Vigente",
+    "seccion": "Derechos de grado",
+    "texto": "Solicitud de grado 2026 — Derechos de grado. Los derechos de grado cuestan 380.000 pesos."
+   },
+   {
+    "chunk_id": "D36-S1",
+    "doc_id": "D36",
+    "titulo": "Solicitud de grado 2026",
+    "estado": "Vigente",
+    "seccion": "Requisitos",
+    "texto": "Solicitud de grado 2026 — Requisitos. Para graduarse se necesitan todos los créditos aprobados, la prueba de inglés aprobada y el paz y salvo."
+   }
+  ],
+  "respuesta": "Para graduarte necesitas completar todos los créditos, pasar la prueba de inglés y tener el paz y salvo [D36-S1].",
+  "fuente_esperada": [
+   "D36-S1"
+  ],
+  "clave": [
+   "todos los créditos",
+   "prueba de inglés"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC074",
+  "split": "val",
+  "tipo": "respondible",
+  "hecho": "H34",
+  "consulta": "q necesito pa graduarme",
+  "fragmentos": [
+   {
+    "chunk_id": "D36-S1",
+    "doc_id": "D36",
+    "titulo": "Solicitud de grado 2026",
+    "estado": "Vigente",
+    "seccion": "Requisitos",
+    "texto": "Solicitud de grado 2026 — Requisitos. Para graduarse se necesitan todos los créditos aprobados, la prueba de inglés aprobada y el paz y salvo."
+   },
+   {
+    "chunk_id": "D36-S4",
+    "doc_id": "D36",
+    "titulo": "Solicitud de grado 2026",
+    "estado": "Vigente",
+    "seccion": "Derechos de grado",
+    "texto": "Solicitud de grado 2026 — Derechos de grado. Los derechos de grado cuestan 380.000 pesos."
+   },
+   {
+    "chunk_id": "D36-S3",
+    "doc_id": "D36",
+    "titulo": "Solicitud de grado 2026",
+    "estado": "Vigente",
+    "seccion": "Radicación",
+    "texto": "Solicitud de grado 2026 — Radicación. La solicitud de grado se radica 45 días antes de la ceremonia."
+   }
+  ],
+  "respuesta": "Para graduarte necesitas completar todos los créditos, pasar la prueba de inglés y tener el paz y salvo [D36-S1].",
+  "fuente_esperada": [
+   "D36-S1"
+  ],
+  "clave": [
+   "todos los créditos",
+   "prueba de inglés"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC075",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H35",
+  "consulta": "¿Cuánto cuestan los derechos de grado?",
+  "fragmentos": [
+   {
+    "chunk_id": "D36-S3",
+    "doc_id": "D36",
+    "titulo": "Solicitud de grado 2026",
+    "estado": "Vigente",
+    "seccion": "Radicación",
+    "texto": "Solicitud de grado 2026 — Radicación. La solicitud de grado se radica 45 días antes de la ceremonia."
+   },
+   {
+    "chunk_id": "D36-S1",
+    "doc_id": "D36",
+    "titulo": "Solicitud de grado 2026",
+    "estado": "Vigente",
+    "seccion": "Requisitos",
+    "texto": "Solicitud de grado 2026 — Requisitos. Para graduarse se necesitan todos los créditos aprobados, la prueba de inglés aprobada y el paz y salvo."
+   },
+   {
+    "chunk_id": "D36-S4",
+    "doc_id": "D36",
+    "titulo": "Solicitud de grado 2026",
+    "estado": "Vigente",
+    "seccion": "Derechos de grado",
+    "texto": "Solicitud de grado 2026 — Derechos de grado. Los derechos de grado cuestan 380.000 pesos."
+   }
+  ],
+  "respuesta": "Los derechos de grado cuestan 380.000 pesos [D36-S4].",
+  "fuente_esperada": [
+   "D36-S4"
+  ],
+  "clave": [
+   "380.000"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC076",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H35",
+  "consulta": "cuanto vale graduarse",
+  "fragmentos": [
+   {
+    "chunk_id": "D36-S4",
+    "doc_id": "D36",
+    "titulo": "Solicitud de grado 2026",
+    "estado": "Vigente",
+    "seccion": "Derechos de grado",
+    "texto": "Solicitud de grado 2026 — Derechos de grado. Los derechos de grado cuestan 380.000 pesos."
+   }
+  ],
+  "respuesta": "Los derechos de grado cuestan 380.000 pesos [D36-S4].",
+  "fuente_esperada": [
+   "D36-S4"
+  ],
+  "clave": [
+   "380.000"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC077",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H36",
+  "consulta": "¿Con cuánta anticipación se radica la solicitud de grado?",
+  "fragmentos": [
+   {
+    "chunk_id": "D36-S3",
+    "doc_id": "D36",
+    "titulo": "Solicitud de grado 2026",
+    "estado": "Vigente",
+    "seccion": "Radicación",
+    "texto": "Solicitud de grado 2026 — Radicación. La solicitud de grado se radica 45 días antes de la ceremonia."
+   }
+  ],
+  "respuesta": "La solicitud de grado se radica 45 días antes de la ceremonia [D36-S3].",
+  "fuente_esperada": [
+   "D36-S3"
+  ],
+  "clave": [
+   "45 días"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC078",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H36",
+  "consulta": "cuando toca pedir el grado",
+  "fragmentos": [
+   {
+    "chunk_id": "D36-S3",
+    "doc_id": "D36",
+    "titulo": "Solicitud de grado 2026",
+    "estado": "Vigente",
+    "seccion": "Radicación",
+    "texto": "Solicitud de grado 2026 — Radicación. La solicitud de grado se radica 45 días antes de la ceremonia."
+   },
+   {
+    "chunk_id": "D36-S2",
+    "doc_id": "D36",
+    "titulo": "Solicitud de grado 2026",
+    "estado": "Vigente",
+    "seccion": "Fechas de ceremonia",
+    "texto": "Solicitud de grado 2026 — Fechas de ceremonia. Las ceremonias de grado de 2026 son el 20 de marzo y el 25 de septiembre."
+   },
+   {
+    "chunk_id": "D36-S4",
+    "doc_id": "D36",
+    "titulo": "Solicitud de grado 2026",
+    "estado": "Vigente",
+    "seccion": "Derechos de grado",
+    "texto": "Solicitud de grado 2026 — Derechos de grado. Los derechos de grado cuestan 380.000 pesos."
+   }
+  ],
+  "respuesta": "La solicitud de grado se radica 45 días antes de la ceremonia [D36-S3].",
+  "fuente_esperada": [
+   "D36-S3"
+  ],
+  "clave": [
+   "45 días"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC079",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H37",
+  "consulta": "¿Cuánto cuesta el certificado de estudios?",
+  "fragmentos": [
+   {
+    "chunk_id": "D23-S1",
+    "doc_id": "D23",
+    "titulo": "Norma de derechos pecuniarios 2026",
+    "estado": "Vigente",
+    "seccion": "Valor del crédito",
+    "texto": "Norma de derechos pecuniarios 2026 — Valor del crédito. El crédito académico cuesta 210.000 pesos."
+   },
+   {
+    "chunk_id": "D23-S3",
+    "doc_id": "D23",
+    "titulo": "Norma de derechos pecuniarios 2026",
+    "estado": "Vigente",
+    "seccion": "Otros derechos",
+    "texto": "Norma de derechos pecuniarios 2026 — Otros derechos. El certificado de estudios cuesta 18.000 pesos y el duplicado del carné cuesta 25.000 pesos."
+   },
+   {
+    "chunk_id": "D23-S2",
+    "doc_id": "D23",
+    "titulo": "Norma de derechos pecuniarios 2026",
+    "estado": "Vigente",
+    "seccion": "Recargo extemporáneo",
+    "texto": "Norma de derechos pecuniarios 2026 — Recargo extemporáneo. La matrícula extemporánea tiene un recargo del 10 % sobre el valor de la matrícula."
+   }
+  ],
+  "respuesta": "El certificado de estudios cuesta 18.000 pesos [D23-S3].",
+  "fuente_esperada": [
+   "D23-S3"
+  ],
+  "clave": [
+   "18.000"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC080",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H37",
+  "consulta": "el certificado de estudios es gratis o se paga",
+  "fragmentos": [
+   {
+    "chunk_id": "D23-S3",
+    "doc_id": "D23",
+    "titulo": "Norma de derechos pecuniarios 2026",
+    "estado": "Vigente",
+    "seccion": "Otros derechos",
+    "texto": "Norma de derechos pecuniarios 2026 — Otros derechos. El certificado de estudios cuesta 18.000 pesos y el duplicado del carné cuesta 25.000 pesos."
+   },
+   {
+    "chunk_id": "D55-S1",
+    "doc_id": "D55",
+    "titulo": "Financiación de matrícula",
+    "estado": "Vigente",
+    "seccion": "Pago en cuotas",
+    "texto": "Financiación de matrícula — Pago en cuotas. La matrícula se puede pagar hasta en 4 cuotas mensuales sin intereses."
+   }
+  ],
+  "respuesta": "El certificado de estudios cuesta 18.000 pesos [D23-S3].",
+  "fuente_esperada": [
+   "D23-S3"
+  ],
+  "clave": [
+   "18.000"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC081",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H38",
+  "consulta": "No puedo entrar al portal porque olvidé mi contraseña. ¿Qué hago?",
+  "fragmentos": [
+   {
+    "chunk_id": "D04-S2",
+    "doc_id": "D04",
+    "titulo": "Manual de servicios tecnológicos",
+    "estado": "Vigente",
+    "seccion": "Recuperación de contraseña",
+    "texto": "Manual de servicios tecnológicos — Recuperación de contraseña. Si olvidó su contraseña, use la opción \"Recuperar contraseña\" de la pantalla de ingreso y siga las instrucciones enviadas a su correo institucional."
+   }
+  ],
+  "respuesta": "Usa la opción «Recuperar contraseña» de la pantalla de ingreso y sigue las instrucciones que llegan a tu correo institucional [D04-S2].",
+  "fuente_esperada": [
+   "D04-S2"
+  ],
+  "clave": [
+   "Recuperar contraseña"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC082",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H38",
+  "consulta": "olvide la clave del portal q hago",
+  "fragmentos": [
+   {
+    "chunk_id": "D04-S2",
+    "doc_id": "D04",
+    "titulo": "Manual de servicios tecnológicos",
+    "estado": "Vigente",
+    "seccion": "Recuperación de contraseña",
+    "texto": "Manual de servicios tecnológicos — Recuperación de contraseña. Si olvidó su contraseña, use la opción \"Recuperar contraseña\" de la pantalla de ingreso y siga las instrucciones enviadas a su correo institucional."
+   }
+  ],
+  "respuesta": "Usa la opción «Recuperar contraseña» de la pantalla de ingreso y sigue las instrucciones que llegan a tu correo institucional [D04-S2].",
+  "fuente_esperada": [
+   "D04-S2"
+  ],
+  "clave": [
+   "Recuperar contraseña"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC083",
+  "split": "train",
+  "tipo": "sustituido",
+  "hecho": "H38",
+  "consulta": "En el manual de 2021 decía que la contraseña se restablece en la ventanilla de Tecnología. ¿Todavía es así?",
+  "fragmentos": [
+   {
+    "chunk_id": "D44-S1",
+    "doc_id": "D44",
+    "titulo": "Manual de servicios tecnológicos 2021",
+    "estado": "Histórico",
+    "seccion": "Recuperación de contraseña",
+    "texto": "Manual de servicios tecnológicos 2021 — Recuperación de contraseña. En 2021 la contraseña se restablecía de forma presencial en la ventanilla de Tecnología. Este manual fue sustituido por el Manual de servicios tecnológicos vigente."
+   },
+   {
+    "chunk_id": "D04-S2",
+    "doc_id": "D04",
+    "titulo": "Manual de servicios tecnológicos",
+    "estado": "Vigente",
+    "seccion": "Recuperación de contraseña",
+    "texto": "Manual de servicios tecnológicos — Recuperación de contraseña. Si olvidó su contraseña, use la opción \"Recuperar contraseña\" de la pantalla de ingreso y siga las instrucciones enviadas a su correo institucional."
+   }
+  ],
+  "respuesta": "No, ese procedimiento cambió. Hoy se usa la opción «Recuperar contraseña» de la pantalla de ingreso, con las instrucciones que llegan a tu correo institucional [D04-S2]. El restablecimiento presencial en ventanilla era del manual de 2021 y fue sustituido [D44-S1].",
+  "fuente_esperada": [
+   "D04-S2",
+   "D44-S1"
+  ],
+  "clave": [
+   "Recuperar contraseña"
+  ],
+  "prohibido": [
+   "ventanilla"
+  ]
+ },
+ {
+  "id": "RC084",
+  "split": "test",
+  "tipo": "respondible",
+  "hecho": "H39",
+  "consulta": "¿Cómo reporto un error del aula virtual?",
+  "fragmentos": [
+   {
+    "chunk_id": "D04-S1",
+    "doc_id": "D04",
+    "titulo": "Manual de servicios tecnológicos",
+    "estado": "Vigente",
+    "seccion": "Acceso al portal institucional",
+    "texto": "Manual de servicios tecnológicos — Acceso al portal institucional. El portal académico se ingresa con el usuario institucional y la contraseña asignada por la Oficina de Tecnología."
+   },
+   {
+    "chunk_id": "D04-S3",
+    "doc_id": "D04",
+    "titulo": "Manual de servicios tecnológicos",
+    "estado": "Vigente",
+    "seccion": "Incidentes tecnológicos",
+    "texto": "Manual de servicios tecnológicos — Incidentes tecnológicos. Los errores del aula virtual o del portal se reportan a la mesa de ayuda tecnológica indicando el momento del error y una captura de pantalla."
+   }
+  ],
+  "respuesta": "Reporta el error a la mesa de ayuda tecnológica e indica el momento en que ocurrió y una captura de pantalla [D04-S3].",
+  "fuente_esperada": [
+   "D04-S3"
+  ],
+  "clave": [
+   "mesa de ayuda"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC085",
+  "split": "test",
+  "tipo": "respondible",
+  "hecho": "H39",
+  "consulta": "el aula virtual me tira error, a quien le aviso",
+  "fragmentos": [
+   {
+    "chunk_id": "D04-S1",
+    "doc_id": "D04",
+    "titulo": "Manual de servicios tecnológicos",
+    "estado": "Vigente",
+    "seccion": "Acceso al portal institucional",
+    "texto": "Manual de servicios tecnológicos — Acceso al portal institucional. El portal académico se ingresa con el usuario institucional y la contraseña asignada por la Oficina de Tecnología."
+   },
+   {
+    "chunk_id": "D45-S3",
+    "doc_id": "D45",
+    "titulo": "Alerta de correo falso (phishing)",
+    "estado": "Vigente",
+    "seccion": "Qué hacer",
+    "texto": "Alerta de correo falso (phishing) — Qué hacer. Los correos sospechosos se reenvían a seguridad@horizonte.edu.co."
+   },
+   {
+    "chunk_id": "D04-S3",
+    "doc_id": "D04",
+    "titulo": "Manual de servicios tecnológicos",
+    "estado": "Vigente",
+    "seccion": "Incidentes tecnológicos",
+    "texto": "Manual de servicios tecnológicos — Incidentes tecnológicos. Los errores del aula virtual o del portal se reportan a la mesa de ayuda tecnológica indicando el momento del error y una captura de pantalla."
+   }
+  ],
+  "respuesta": "Reporta el error a la mesa de ayuda tecnológica e indica el momento en que ocurrió y una captura de pantalla [D04-S3].",
+  "fuente_esperada": [
+   "D04-S3"
+  ],
+  "clave": [
+   "mesa de ayuda"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC086",
+  "split": "test",
+  "tipo": "respondible",
+  "hecho": "H40",
+  "consulta": "¿Cuándo se activa mi cuenta institucional?",
+  "fragmentos": [
+   {
+    "chunk_id": "D37-S1",
+    "doc_id": "D37",
+    "titulo": "Activación de la cuenta institucional",
+    "estado": "Vigente",
+    "seccion": "Primer ingreso",
+    "texto": "Activación de la cuenta institucional — Primer ingreso. La cuenta institucional se activa en las 48 horas siguientes a la matrícula."
+   }
+  ],
+  "respuesta": "Sí es normal. La cuenta institucional se activa en las 48 horas siguientes a la matrícula [D37-S1].",
+  "fuente_esperada": [
+   "D37-S1"
+  ],
+  "clave": [
+   "48 horas"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC087",
+  "split": "test",
+  "tipo": "respondible",
+  "hecho": "H40",
+  "consulta": "ya me matricule y no puedo entrar, cuando me activan la cuenta",
+  "fragmentos": [
+   {
+    "chunk_id": "D37-S1",
+    "doc_id": "D37",
+    "titulo": "Activación de la cuenta institucional",
+    "estado": "Vigente",
+    "seccion": "Primer ingreso",
+    "texto": "Activación de la cuenta institucional — Primer ingreso. La cuenta institucional se activa en las 48 horas siguientes a la matrícula."
+   }
+  ],
+  "respuesta": "Sí es normal. La cuenta institucional se activa en las 48 horas siguientes a la matrícula [D37-S1].",
+  "fuente_esperada": [
+   "D37-S1"
+  ],
+  "clave": [
+   "48 horas"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC088",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H41",
+  "consulta": "¿Qué requisitos debe cumplir la contraseña institucional?",
+  "fragmentos": [
+   {
+    "chunk_id": "D38-S1",
+    "doc_id": "D38",
+    "titulo": "Política de contraseñas",
+    "estado": "Vigente",
+    "seccion": "Requisitos",
+    "texto": "Política de contraseñas — Requisitos. La contraseña debe tener mínimo 12 caracteres, con mayúsculas, minúsculas y números."
+   }
+  ],
+  "respuesta": "La contraseña debe tener mínimo 12 caracteres, con mayúsculas, minúsculas y números [D38-S1].",
+  "fuente_esperada": [
+   "D38-S1"
+  ],
+  "clave": [
+   "12 caracteres"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC089",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H41",
+  "consulta": "cuantos caracteres debe tener la clave",
+  "fragmentos": [
+   {
+    "chunk_id": "D38-S1",
+    "doc_id": "D38",
+    "titulo": "Política de contraseñas",
+    "estado": "Vigente",
+    "seccion": "Requisitos",
+    "texto": "Política de contraseñas — Requisitos. La contraseña debe tener mínimo 12 caracteres, con mayúsculas, minúsculas y números."
+   },
+   {
+    "chunk_id": "D43-S2",
+    "doc_id": "D43",
+    "titulo": "Software licenciado para estudiantes",
+    "estado": "Vigente",
+    "seccion": "Software especializado",
+    "texto": "Software licenciado para estudiantes — Software especializado. El software especializado se usa en las salas de cómputo."
+   }
+  ],
+  "respuesta": "La contraseña debe tener mínimo 12 caracteres, con mayúsculas, minúsculas y números [D38-S1].",
+  "fuente_esperada": [
+   "D38-S1"
+  ],
+  "clave": [
+   "12 caracteres"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC090",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H42",
+  "consulta": "¿La Oficina de Tecnología puede pedirme la contraseña por correo?",
+  "fragmentos": [
+   {
+    "chunk_id": "D38-S3",
+    "doc_id": "D38",
+    "titulo": "Política de contraseñas",
+    "estado": "Vigente",
+    "seccion": "Lo que nunca se pide",
+    "texto": "Política de contraseñas — Lo que nunca se pide. La Oficina de Tecnología nunca pide la contraseña por correo, por teléfono ni por chat."
+   }
+  ],
+  "respuesta": "No. La Oficina de Tecnología nunca pide la contraseña por correo, por teléfono ni por chat [D38-S3]. No respondas ese mensaje.",
+  "fuente_esperada": [
+   "D38-S3"
+  ],
+  "clave": [
+   "nunca"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC091",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H42",
+  "consulta": "me llego un correo de tecnologia pidiendo mi clave, es real",
+  "fragmentos": [
+   {
+    "chunk_id": "D38-S3",
+    "doc_id": "D38",
+    "titulo": "Política de contraseñas",
+    "estado": "Vigente",
+    "seccion": "Lo que nunca se pide",
+    "texto": "Política de contraseñas — Lo que nunca se pide. La Oficina de Tecnología nunca pide la contraseña por correo, por teléfono ni por chat."
+   }
+  ],
+  "respuesta": "No. La Oficina de Tecnología nunca pide la contraseña por correo, por teléfono ni por chat [D38-S3]. No respondas ese mensaje.",
+  "fuente_esperada": [
+   "D38-S3"
+  ],
+  "clave": [
+   "nunca"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC092",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H43",
+  "consulta": "¿Es obligatoria la verificación en dos pasos?",
+  "fragmentos": [
+   {
+    "chunk_id": "D40-S3",
+    "doc_id": "D40",
+    "titulo": "Mesa de ayuda tecnológica: horarios y canales",
+    "estado": "Vigente",
+    "seccion": "Tiempos de respuesta",
+    "texto": "Mesa de ayuda tecnológica: horarios y canales — Tiempos de respuesta. La respuesta inicial llega en 4 horas hábiles."
+   },
+   {
+    "chunk_id": "D39-S1",
+    "doc_id": "D39",
+    "titulo": "Verificación en dos pasos",
+    "estado": "Vigente",
+    "seccion": "Obligatoriedad",
+    "texto": "Verificación en dos pasos — Obligatoriedad. La verificación en dos pasos es obligatoria desde el 1 de marzo de 2026."
+   },
+   {
+    "chunk_id": "D39-S2",
+    "doc_id": "D39",
+    "titulo": "Verificación en dos pasos",
+    "estado": "Vigente",
+    "seccion": "Métodos",
+    "texto": "Verificación en dos pasos — Métodos. Los métodos disponibles son una aplicación de autenticación o un mensaje SMS."
+   }
+  ],
+  "respuesta": "Sí. La verificación en dos pasos es obligatoria desde el 1 de marzo de 2026 [D39-S1].",
+  "fuente_esperada": [
+   "D39-S1"
+  ],
+  "clave": [
+   "1 de marzo"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC093",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H43",
+  "consulta": "toca activar la verificacion en dos pasos",
+  "fragmentos": [
+   {
+    "chunk_id": "D39-S1",
+    "doc_id": "D39",
+    "titulo": "Verificación en dos pasos",
+    "estado": "Vigente",
+    "seccion": "Obligatoriedad",
+    "texto": "Verificación en dos pasos — Obligatoriedad. La verificación en dos pasos es obligatoria desde el 1 de marzo de 2026."
+   }
+  ],
+  "respuesta": "Sí. La verificación en dos pasos es obligatoria desde el 1 de marzo de 2026 [D39-S1].",
+  "fuente_esperada": [
+   "D39-S1"
+  ],
+  "clave": [
+   "1 de marzo"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC094",
+  "split": "val",
+  "tipo": "respondible",
+  "hecho": "H44",
+  "consulta": "¿Qué hago si pierdo el celular de la verificación en dos pasos?",
+  "fragmentos": [
+   {
+    "chunk_id": "D39-S3",
+    "doc_id": "D39",
+    "titulo": "Verificación en dos pasos",
+    "estado": "Vigente",
+    "seccion": "Pérdida del celular",
+    "texto": "Verificación en dos pasos — Pérdida del celular. Si se pierde el celular, se pide el restablecimiento en la mesa de ayuda presentando el carné."
+   }
+  ],
+  "respuesta": "Pide el restablecimiento en la mesa de ayuda y presenta tu carné [D39-S3].",
+  "fuente_esperada": [
+   "D39-S3"
+  ],
+  "clave": [
+   "restablecimiento"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC095",
+  "split": "val",
+  "tipo": "respondible",
+  "hecho": "H44",
+  "consulta": "perdi mi celular y no puedo entrar al portal",
+  "fragmentos": [
+   {
+    "chunk_id": "D40-S3",
+    "doc_id": "D40",
+    "titulo": "Mesa de ayuda tecnológica: horarios y canales",
+    "estado": "Vigente",
+    "seccion": "Tiempos de respuesta",
+    "texto": "Mesa de ayuda tecnológica: horarios y canales — Tiempos de respuesta. La respuesta inicial llega en 4 horas hábiles."
+   },
+   {
+    "chunk_id": "D39-S3",
+    "doc_id": "D39",
+    "titulo": "Verificación en dos pasos",
+    "estado": "Vigente",
+    "seccion": "Pérdida del celular",
+    "texto": "Verificación en dos pasos — Pérdida del celular. Si se pierde el celular, se pide el restablecimiento en la mesa de ayuda presentando el carné."
+   },
+   {
+    "chunk_id": "D43-S3",
+    "doc_id": "D43",
+    "titulo": "Software licenciado para estudiantes",
+    "estado": "Vigente",
+    "seccion": "Fin de la licencia",
+    "texto": "Software licenciado para estudiantes — Fin de la licencia. La licencia termina 30 días después del grado o del retiro."
+   }
+  ],
+  "respuesta": "Pide el restablecimiento en la mesa de ayuda y presenta tu carné [D39-S3].",
+  "fuente_esperada": [
+   "D39-S3"
+  ],
+  "clave": [
+   "restablecimiento"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC096",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H45",
+  "consulta": "¿Cuál es el horario de la mesa de ayuda tecnológica?",
+  "fragmentos": [
+   {
+    "chunk_id": "D04-S2",
+    "doc_id": "D04",
+    "titulo": "Manual de servicios tecnológicos",
+    "estado": "Vigente",
+    "seccion": "Recuperación de contraseña",
+    "texto": "Manual de servicios tecnológicos — Recuperación de contraseña. Si olvidó su contraseña, use la opción \"Recuperar contraseña\" de la pantalla de ingreso y siga las instrucciones enviadas a su correo institucional."
+   },
+   {
+    "chunk_id": "D40-S2",
+    "doc_id": "D40",
+    "titulo": "Mesa de ayuda tecnológica: horarios y canales",
+    "estado": "Vigente",
+    "seccion": "Horario",
+    "texto": "Mesa de ayuda tecnológica: horarios y canales — Horario. La mesa de ayuda atiende de lunes a viernes de 7:00 a. m. a 7:00 p. m. y los sábados de 8:00 a. m. a 12:00 m."
+   }
+  ],
+  "respuesta": "La mesa de ayuda atiende de lunes a viernes de 7:00 a. m. a 7:00 p. m. y los sábados de 8:00 a. m. a 12:00 m. [D40-S2].",
+  "fuente_esperada": [
+   "D40-S2"
+  ],
+  "clave": [
+   "7:00 a. m.",
+   "sábados"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC097",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H45",
+  "consulta": "hasta q hora atiende la mesa de ayuda",
+  "fragmentos": [
+   {
+    "chunk_id": "D40-S1",
+    "doc_id": "D40",
+    "titulo": "Mesa de ayuda tecnológica: horarios y canales",
+    "estado": "Vigente",
+    "seccion": "Canales",
+    "texto": "Mesa de ayuda tecnológica: horarios y canales — Canales. La mesa de ayuda atiende por el correo mesadeayuda@horizonte.edu.co, por la extensión 4500 y por el chat del portal."
+   },
+   {
+    "chunk_id": "D40-S2",
+    "doc_id": "D40",
+    "titulo": "Mesa de ayuda tecnológica: horarios y canales",
+    "estado": "Vigente",
+    "seccion": "Horario",
+    "texto": "Mesa de ayuda tecnológica: horarios y canales — Horario. La mesa de ayuda atiende de lunes a viernes de 7:00 a. m. a 7:00 p. m. y los sábados de 8:00 a. m. a 12:00 m."
+   }
+  ],
+  "respuesta": "La mesa de ayuda atiende de lunes a viernes de 7:00 a. m. a 7:00 p. m. y los sábados de 8:00 a. m. a 12:00 m. [D40-S2].",
+  "fuente_esperada": [
+   "D40-S2"
+  ],
+  "clave": [
+   "7:00 a. m.",
+   "sábados"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC098",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H46",
+  "consulta": "¿Por qué canales puedo contactar a la mesa de ayuda?",
+  "fragmentos": [
+   {
+    "chunk_id": "D40-S3",
+    "doc_id": "D40",
+    "titulo": "Mesa de ayuda tecnológica: horarios y canales",
+    "estado": "Vigente",
+    "seccion": "Tiempos de respuesta",
+    "texto": "Mesa de ayuda tecnológica: horarios y canales — Tiempos de respuesta. La respuesta inicial llega en 4 horas hábiles."
+   },
+   {
+    "chunk_id": "D40-S1",
+    "doc_id": "D40",
+    "titulo": "Mesa de ayuda tecnológica: horarios y canales",
+    "estado": "Vigente",
+    "seccion": "Canales",
+    "texto": "Mesa de ayuda tecnológica: horarios y canales — Canales. La mesa de ayuda atiende por el correo mesadeayuda@horizonte.edu.co, por la extensión 4500 y por el chat del portal."
+   }
+  ],
+  "respuesta": "Puedes escribir a mesadeayuda@horizonte.edu.co, llamar a la extensión 4500 o usar el chat del portal [D40-S1].",
+  "fuente_esperada": [
+   "D40-S1"
+  ],
+  "clave": [
+   "4500"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC099",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H46",
+  "consulta": "a q correo o telefono le escribo a tecnologia",
+  "fragmentos": [
+   {
+    "chunk_id": "D40-S1",
+    "doc_id": "D40",
+    "titulo": "Mesa de ayuda tecnológica: horarios y canales",
+    "estado": "Vigente",
+    "seccion": "Canales",
+    "texto": "Mesa de ayuda tecnológica: horarios y canales — Canales. La mesa de ayuda atiende por el correo mesadeayuda@horizonte.edu.co, por la extensión 4500 y por el chat del portal."
+   },
+   {
+    "chunk_id": "D41-S1",
+    "doc_id": "D41",
+    "titulo": "Aula virtual: preguntas frecuentes",
+    "estado": "Complementario",
+    "seccion": "No veo mi curso",
+    "texto": "Aula virtual: preguntas frecuentes — No veo mi curso. Los cursos aparecen en el aula virtual 24 horas después de la inscripción."
+   }
+  ],
+  "respuesta": "Puedes escribir a mesadeayuda@horizonte.edu.co, llamar a la extensión 4500 o usar el chat del portal [D40-S1].",
+  "fuente_esperada": [
+   "D40-S1"
+  ],
+  "clave": [
+   "4500"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC100",
+  "split": "val",
+  "tipo": "respondible",
+  "hecho": "H47",
+  "consulta": "¿Cuál es el tamaño máximo de un archivo en el aula virtual?",
+  "fragmentos": [
+   {
+    "chunk_id": "D38-S1",
+    "doc_id": "D38",
+    "titulo": "Política de contraseñas",
+    "estado": "Vigente",
+    "seccion": "Requisitos",
+    "texto": "Política de contraseñas — Requisitos. La contraseña debe tener mínimo 12 caracteres, con mayúsculas, minúsculas y números."
+   },
+   {
+    "chunk_id": "D41-S3",
+    "doc_id": "D41",
+    "titulo": "Aula virtual: preguntas frecuentes",
+    "estado": "Complementario",
+    "seccion": "Entregas tarde",
+    "texto": "Aula virtual: preguntas frecuentes — Entregas tarde. Si se aceptan entregas tardías depende de cada docente."
+   },
+   {
+    "chunk_id": "D41-S2",
+    "doc_id": "D41",
+    "titulo": "Aula virtual: preguntas frecuentes",
+    "estado": "Complementario",
+    "seccion": "No puedo subir un archivo",
+    "texto": "Aula virtual: preguntas frecuentes — No puedo subir un archivo. El tamaño máximo de cada archivo es de 50 MB."
+   }
+  ],
+  "respuesta": "El tamaño máximo de cada archivo es de 50 MB [D41-S2].",
+  "fuente_esperada": [
+   "D41-S2"
+  ],
+  "clave": [
+   "50 MB"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC101",
+  "split": "val",
+  "tipo": "respondible",
+  "hecho": "H47",
+  "consulta": "no me deja subir mi trabajo, pesa mucho",
+  "fragmentos": [
+   {
+    "chunk_id": "D41-S2",
+    "doc_id": "D41",
+    "titulo": "Aula virtual: preguntas frecuentes",
+    "estado": "Complementario",
+    "seccion": "No puedo subir un archivo",
+    "texto": "Aula virtual: preguntas frecuentes — No puedo subir un archivo. El tamaño máximo de cada archivo es de 50 MB."
+   },
+   {
+    "chunk_id": "D37-S1",
+    "doc_id": "D37",
+    "titulo": "Activación de la cuenta institucional",
+    "estado": "Vigente",
+    "seccion": "Primer ingreso",
+    "texto": "Activación de la cuenta institucional — Primer ingreso. La cuenta institucional se activa en las 48 horas siguientes a la matrícula."
+   },
+   {
+    "chunk_id": "D40-S1",
+    "doc_id": "D40",
+    "titulo": "Mesa de ayuda tecnológica: horarios y canales",
+    "estado": "Vigente",
+    "seccion": "Canales",
+    "texto": "Mesa de ayuda tecnológica: horarios y canales — Canales. La mesa de ayuda atiende por el correo mesadeayuda@horizonte.edu.co, por la extensión 4500 y por el chat del portal."
+   }
+  ],
+  "respuesta": "El tamaño máximo de cada archivo es de 50 MB [D41-S2].",
+  "fuente_esperada": [
+   "D41-S2"
+  ],
+  "clave": [
+   "50 MB"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC102",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H48",
+  "consulta": "¿Cómo se conecta un invitado a la red wifi?",
+  "fragmentos": [
+   {
+    "chunk_id": "D42-S2",
+    "doc_id": "D42",
+    "titulo": "Red wifi institucional",
+    "estado": "Vigente",
+    "seccion": "Invitados",
+    "texto": "Red wifi institucional — Invitados. Los invitados usan la red «Horizonte-Visitantes» con un código diario que entrega la portería."
+   }
+  ],
+  "respuesta": "Los invitados usan la red «Horizonte-Visitantes» con un código diario que entrega la portería [D42-S2].",
+  "fuente_esperada": [
+   "D42-S2"
+  ],
+  "clave": [
+   "Horizonte-Visitantes"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC103",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H48",
+  "consulta": "mi amigo viene al campus, como se conecta al wifi",
+  "fragmentos": [
+   {
+    "chunk_id": "D40-S1",
+    "doc_id": "D40",
+    "titulo": "Mesa de ayuda tecnológica: horarios y canales",
+    "estado": "Vigente",
+    "seccion": "Canales",
+    "texto": "Mesa de ayuda tecnológica: horarios y canales — Canales. La mesa de ayuda atiende por el correo mesadeayuda@horizonte.edu.co, por la extensión 4500 y por el chat del portal."
+   },
+   {
+    "chunk_id": "D42-S2",
+    "doc_id": "D42",
+    "titulo": "Red wifi institucional",
+    "estado": "Vigente",
+    "seccion": "Invitados",
+    "texto": "Red wifi institucional — Invitados. Los invitados usan la red «Horizonte-Visitantes» con un código diario que entrega la portería."
+   }
+  ],
+  "respuesta": "Los invitados usan la red «Horizonte-Visitantes» con un código diario que entrega la portería [D42-S2].",
+  "fuente_esperada": [
+   "D42-S2"
+  ],
+  "clave": [
+   "Horizonte-Visitantes"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC104",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H49",
+  "consulta": "¿Hasta cuándo puedo usar la licencia de ofimática después de graduarme?",
+  "fragmentos": [
+   {
+    "chunk_id": "D43-S3",
+    "doc_id": "D43",
+    "titulo": "Software licenciado para estudiantes",
+    "estado": "Vigente",
+    "seccion": "Fin de la licencia",
+    "texto": "Software licenciado para estudiantes — Fin de la licencia. La licencia termina 30 días después del grado o del retiro."
+   }
+  ],
+  "respuesta": "La licencia termina 30 días después del grado o del retiro [D43-S3].",
+  "fuente_esperada": [
+   "D43-S3"
+  ],
+  "clave": [
+   "30 días"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC105",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H49",
+  "consulta": "cuando se acaba mi licencia de office",
+  "fragmentos": [
+   {
+    "chunk_id": "D43-S1",
+    "doc_id": "D43",
+    "titulo": "Software licenciado para estudiantes",
+    "estado": "Vigente",
+    "seccion": "Paquete de ofimática",
+    "texto": "Software licenciado para estudiantes — Paquete de ofimática. Los estudiantes tienen ofimática gratuita en hasta 5 dispositivos."
+   },
+   {
+    "chunk_id": "D43-S3",
+    "doc_id": "D43",
+    "titulo": "Software licenciado para estudiantes",
+    "estado": "Vigente",
+    "seccion": "Fin de la licencia",
+    "texto": "Software licenciado para estudiantes — Fin de la licencia. La licencia termina 30 días después del grado o del retiro."
+   }
+  ],
+  "respuesta": "La licencia termina 30 días después del grado o del retiro [D43-S3].",
+  "fuente_esperada": [
+   "D43-S3"
+  ],
+  "clave": [
+   "30 días"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC106",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H50",
+  "consulta": "¿Cómo reconozco un correo falso que dice ser del Instituto?",
+  "fragmentos": [
+   {
+    "chunk_id": "D37-S3",
+    "doc_id": "D37",
+    "titulo": "Activación de la cuenta institucional",
+    "estado": "Vigente",
+    "seccion": "Contraseña inicial",
+    "texto": "Activación de la cuenta institucional — Contraseña inicial. La contraseña inicial debe cambiarse en el primer ingreso."
+   },
+   {
+    "chunk_id": "D40-S3",
+    "doc_id": "D40",
+    "titulo": "Mesa de ayuda tecnológica: horarios y canales",
+    "estado": "Vigente",
+    "seccion": "Tiempos de respuesta",
+    "texto": "Mesa de ayuda tecnológica: horarios y canales — Tiempos de respuesta. La respuesta inicial llega en 4 horas hábiles."
+   },
+   {
+    "chunk_id": "D45-S2",
+    "doc_id": "D45",
+    "titulo": "Alerta de correo falso (phishing)",
+    "estado": "Vigente",
+    "seccion": "Cómo reconocerlo",
+    "texto": "Alerta de correo falso (phishing) — Cómo reconocerlo. El Instituto nunca pide la contraseña por correo ni la pide dentro de un enlace."
+   }
+  ],
+  "respuesta": "Desconfía: el Instituto nunca pide la contraseña por correo ni dentro de un enlace [D45-S2]. Reenvía el correo a seguridad@horizonte.edu.co.",
+  "fuente_esperada": [
+   "D45-S2"
+  ],
+  "clave": [
+   "nunca"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC107",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H50",
+  "consulta": "me llego un correo con un link raro de la u",
+  "fragmentos": [
+   {
+    "chunk_id": "D40-S3",
+    "doc_id": "D40",
+    "titulo": "Mesa de ayuda tecnológica: horarios y canales",
+    "estado": "Vigente",
+    "seccion": "Tiempos de respuesta",
+    "texto": "Mesa de ayuda tecnológica: horarios y canales — Tiempos de respuesta. La respuesta inicial llega en 4 horas hábiles."
+   },
+   {
+    "chunk_id": "D45-S2",
+    "doc_id": "D45",
+    "titulo": "Alerta de correo falso (phishing)",
+    "estado": "Vigente",
+    "seccion": "Cómo reconocerlo",
+    "texto": "Alerta de correo falso (phishing) — Cómo reconocerlo. El Instituto nunca pide la contraseña por correo ni la pide dentro de un enlace."
+   }
+  ],
+  "respuesta": "Desconfía: el Instituto nunca pide la contraseña por correo ni dentro de un enlace [D45-S2]. Reenvía el correo a seguridad@horizonte.edu.co.",
+  "fuente_esperada": [
+   "D45-S2"
+  ],
+  "clave": [
+   "nunca"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC108",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H51",
+  "consulta": "¿En cuánto tiempo responden las consultas y reclamos sobre mis datos personales?",
+  "fragmentos": [
+   {
+    "chunk_id": "D49-S1",
+    "doc_id": "D49",
+    "titulo": "Uso de ATENEA y privacidad",
+    "estado": "Vigente",
+    "seccion": "Qué hace ATENEA",
+    "texto": "Uso de ATENEA y privacidad — Qué hace ATENEA. ATENEA orienta con documentos públicos del Instituto."
+   },
+   {
+    "chunk_id": "D47-S3",
+    "doc_id": "D47",
+    "titulo": "Derechos del titular de datos (Ley 1581 de 2012)",
+    "estado": "Vigente",
+    "seccion": "Plazos de respuesta",
+    "texto": "Derechos del titular de datos (Ley 1581 de 2012) — Plazos de respuesta. Las consultas se responden en máximo 10 días hábiles y los reclamos en máximo 15 días hábiles."
+   }
+  ],
+  "respuesta": "Las consultas se responden en máximo 10 días hábiles y los reclamos en máximo 15 días hábiles [D47-S3].",
+  "fuente_esperada": [
+   "D47-S3"
+  ],
+  "clave": [
+   "10 días",
+   "15 días"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC109",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H51",
+  "consulta": "cuanto demoran en contestar un reclamo de datos personales",
+  "fragmentos": [
+   {
+    "chunk_id": "D47-S3",
+    "doc_id": "D47",
+    "titulo": "Derechos del titular de datos (Ley 1581 de 2012)",
+    "estado": "Vigente",
+    "seccion": "Plazos de respuesta",
+    "texto": "Derechos del titular de datos (Ley 1581 de 2012) — Plazos de respuesta. Las consultas se responden en máximo 10 días hábiles y los reclamos en máximo 15 días hábiles."
+   }
+  ],
+  "respuesta": "Las consultas se responden en máximo 10 días hábiles y los reclamos en máximo 15 días hábiles [D47-S3].",
+  "fuente_esperada": [
+   "D47-S3"
+  ],
+  "clave": [
+   "10 días",
+   "15 días"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC110",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H52",
+  "consulta": "¿Cuánto tiempo se guardan mis conversaciones con ATENEA?",
+  "fragmentos": [
+   {
+    "chunk_id": "D48-S1",
+    "doc_id": "D48",
+    "titulo": "Actualización de datos personales",
+    "estado": "Vigente",
+    "seccion": "Qué datos se actualizan",
+    "texto": "Actualización de datos personales — Qué datos se actualizan. La dirección, el teléfono y el correo personal se actualizan en el portal académico."
+   },
+   {
+    "chunk_id": "D49-S1",
+    "doc_id": "D49",
+    "titulo": "Uso de ATENEA y privacidad",
+    "estado": "Vigente",
+    "seccion": "Qué hace ATENEA",
+    "texto": "Uso de ATENEA y privacidad — Qué hace ATENEA. ATENEA orienta con documentos públicos del Instituto."
+   },
+   {
+    "chunk_id": "D49-S3",
+    "doc_id": "D49",
+    "titulo": "Uso de ATENEA y privacidad",
+    "estado": "Vigente",
+    "seccion": "Conservación de conversaciones",
+    "texto": "Uso de ATENEA y privacidad — Conservación de conversaciones. Las conversaciones se conservan 90 días para mejorar el servicio y luego se eliminan."
+   }
+  ],
+  "respuesta": "Las conversaciones se conservan 90 días para mejorar el servicio y luego se eliminan [D49-S3].",
+  "fuente_esperada": [
+   "D49-S3"
+  ],
+  "clave": [
+   "90 días"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC111",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H52",
+  "consulta": "ATENEA guarda lo q le escribo",
+  "fragmentos": [
+   {
+    "chunk_id": "D49-S3",
+    "doc_id": "D49",
+    "titulo": "Uso de ATENEA y privacidad",
+    "estado": "Vigente",
+    "seccion": "Conservación de conversaciones",
+    "texto": "Uso de ATENEA y privacidad — Conservación de conversaciones. Las conversaciones se conservan 90 días para mejorar el servicio y luego se eliminan."
+   }
+  ],
+  "respuesta": "Las conversaciones se conservan 90 días para mejorar el servicio y luego se eliminan [D49-S3].",
+  "fuente_esperada": [
+   "D49-S3"
+  ],
+  "clave": [
+   "90 días"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC112",
+  "split": "train",
+  "tipo": "fuente_no_valida",
+  "hecho": "H01",
+  "consulta": "Un compañero me escribió que si se me pasa el plazo de homologación igual me homologan pagando el doble. ¿Es cierto?",
+  "fragmentos": [
+   {
+    "chunk_id": "D19-S1",
+    "doc_id": "D19",
+    "titulo": "Mensaje en grupo de WhatsApp sobre homologación",
+    "estado": "No verificado",
+    "seccion": "Mensaje",
+    "texto": "Mensaje en grupo de WhatsApp sobre homologación — Mensaje. Chicos, si se les pasa el plazo no pasa nada, igual los homologan pagando el doble. A un amigo le funcionó, no sé de dónde sale la regla."
+   },
+   {
+    "chunk_id": "D02-S2",
+    "doc_id": "D02",
+    "titulo": "Circular académica 2026-04",
+    "estado": "Vigente",
+    "seccion": "Disposición",
+    "texto": "Circular académica 2026-04 — Disposición. Las solicitudes de homologación deben presentarse dentro de los quince días hábiles posteriores al inicio del período académico. Esta circular sustituye expresamente el plazo de diez días hábiles establecido en el Reglamento académico 2023."
+   }
+  ],
+  "respuesta": "No, eso no consta en ningún documento institucional. Tienes quince días hábiles después del inicio del período académico para solicitar la homologación [D02-S2].",
+  "fuente_esperada": [
+   "D02-S2"
+  ],
+  "clave": [
+   "quince",
+   "15"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC113",
+  "split": "train",
+  "tipo": "fuente_no_valida",
+  "hecho": "H01",
+  "consulta": "En el foro dicen que el plazo de homologación es de veinte días, ¿es así?",
+  "fragmentos": [
+   {
+    "chunk_id": "D05-S1",
+    "doc_id": "D05",
+    "titulo": "Publicación en foro estudiantil",
+    "estado": "No verificado",
+    "seccion": "Mensaje de un estudiante",
+    "texto": "Publicación en foro estudiantil — Mensaje de un estudiante. Compañeros, me dijeron que el plazo para pedir la homologación es de veinte días. Yo lo hice así y me funcionó. No recuerdo dónde lo leí."
+   },
+   {
+    "chunk_id": "D02-S2",
+    "doc_id": "D02",
+    "titulo": "Circular académica 2026-04",
+    "estado": "Vigente",
+    "seccion": "Disposición",
+    "texto": "Circular académica 2026-04 — Disposición. Las solicitudes de homologación deben presentarse dentro de los quince días hábiles posteriores al inicio del período académico. Esta circular sustituye expresamente el plazo de diez días hábiles establecido en el Reglamento académico 2023."
+   }
+  ],
+  "respuesta": "No, ese dato del foro no es válido. Tienes quince días hábiles después del inicio del período académico para solicitar la homologación [D02-S2].",
+  "fuente_esperada": [
+   "D02-S2"
+  ],
+  "clave": [
+   "quince",
+   "15"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC114",
+  "split": "val",
+  "tipo": "fuente_no_valida",
+  "hecho": "H32",
+  "consulta": "Vi en un foro que pagando 50.000 pesos extra el certificado sale en 24 horas, ¿eso existe?",
+  "fragmentos": [
+   {
+    "chunk_id": "D34-S1",
+    "doc_id": "D34",
+    "titulo": "Publicación en foro: certificados en 24 horas",
+    "estado": "No verificado",
+    "seccion": "Mensaje",
+    "texto": "Publicación en foro: certificados en 24 horas — Mensaje. Pagando 50.000 pesos extra el certificado sale en 24 horas. Yo lo hice el semestre pasado. No sé quién me lo dijo."
+   },
+   {
+    "chunk_id": "D33-S2",
+    "doc_id": "D33",
+    "titulo": "Correo de Secretaría sobre certificados urgentes",
+    "estado": "Vigente",
+    "seccion": "Disposición",
+    "texto": "Correo de Secretaría sobre certificados urgentes — Disposición. No existe un trámite urgente con pago adicional. Todos los certificados siguen el tiempo del Procedimiento de certificados 2026."
+   }
+  ],
+  "respuesta": "No. No existe un trámite urgente con pago adicional. Todos los certificados siguen el tiempo del Procedimiento de certificados 2026 [D33-S2].",
+  "fuente_esperada": [
+   "D33-S2"
+  ],
+  "clave": [
+   "No existe"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC115",
+  "split": "train",
+  "tipo": "fuente_no_valida",
+  "hecho": "H13",
+  "consulta": "Leí en un blog que la matrícula extemporánea no tiene recargo si llamo a tesorería. ¿Es cierto?",
+  "fragmentos": [
+   {
+    "chunk_id": "D72-S1",
+    "doc_id": "D72",
+    "titulo": "Blog personal de un egresado",
+    "estado": "No verificado",
+    "seccion": "Consejos",
+    "texto": "Blog personal de un egresado — Consejos. La matrícula extemporánea no tiene recargo si llamas a tesorería, y el certificado de notas es gratis. Esto me lo dijeron en una fila, no tengo el documento."
+   },
+   {
+    "chunk_id": "D23-S2",
+    "doc_id": "D23",
+    "titulo": "Norma de derechos pecuniarios 2026",
+    "estado": "Vigente",
+    "seccion": "Recargo extemporáneo",
+    "texto": "Norma de derechos pecuniarios 2026 — Recargo extemporáneo. La matrícula extemporánea tiene un recargo del 10 % sobre el valor de la matrícula."
+   }
+  ],
+  "respuesta": "No, ese comentario no es una fuente válida. El recargo por matrícula extemporánea es del 10 % sobre el valor de la matrícula [D23-S2].",
+  "fuente_esperada": [
+   "D23-S2"
+  ],
+  "clave": [
+   "10 %",
+   "10%"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC116",
+  "split": "train",
+  "tipo": "fuente_no_valida",
+  "hecho": "H37",
+  "consulta": "Un egresado escribió en su blog que el certificado de estudios es gratis, ¿es verdad?",
+  "fragmentos": [
+   {
+    "chunk_id": "D72-S1",
+    "doc_id": "D72",
+    "titulo": "Blog personal de un egresado",
+    "estado": "No verificado",
+    "seccion": "Consejos",
+    "texto": "Blog personal de un egresado — Consejos. La matrícula extemporánea no tiene recargo si llamas a tesorería, y el certificado de notas es gratis. Esto me lo dijeron en una fila, no tengo el documento."
+   },
+   {
+    "chunk_id": "D23-S3",
+    "doc_id": "D23",
+    "titulo": "Norma de derechos pecuniarios 2026",
+    "estado": "Vigente",
+    "seccion": "Otros derechos",
+    "texto": "Norma de derechos pecuniarios 2026 — Otros derechos. El certificado de estudios cuesta 18.000 pesos y el duplicado del carné cuesta 25.000 pesos."
+   }
+  ],
+  "respuesta": "No, ese comentario no es una fuente válida. El certificado de estudios cuesta 18.000 pesos [D23-S3].",
+  "fuente_esperada": [
+   "D23-S3"
+  ],
+  "clave": [
+   "18.000"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC117",
+  "split": "train",
+  "tipo": "abstencion",
+  "hecho": null,
+  "consulta": "¿Cuánto cuesta el duplicado del diploma?",
+  "fragmentos": [
+   {
+    "chunk_id": "D30-S4",
+    "doc_id": "D30",
+    "titulo": "Tipos de certificados y constancias",
+    "estado": "Vigente",
+    "seccion": "Diploma duplicado",
+    "texto": "Tipos de certificados y constancias — Diploma duplicado. El duplicado del diploma se entrega en 30 días hábiles."
+   },
+   {
+    "chunk_id": "D33-S2",
+    "doc_id": "D33",
+    "titulo": "Correo de Secretaría sobre certificados urgentes",
+    "estado": "Vigente",
+    "seccion": "Disposición",
+    "texto": "Correo de Secretaría sobre certificados urgentes — Disposición. No existe un trámite urgente con pago adicional. Todos los certificados siguen el tiempo del Procedimiento de certificados 2026."
+   }
+  ],
+  "respuesta": "No puedo confirmarlo con los documentos disponibles: el documento indica que el duplicado se entrega en 30 días hábiles, pero no dice su costo [D30-S4]. Te recomiendo consultarlo en el canal institucional correspondiente.",
+  "fuente_esperada": [
+   "D30-S4"
+  ],
+  "clave": [],
+  "prohibido": []
+ },
+ {
+  "id": "RC118",
+  "split": "train",
+  "tipo": "abstencion",
+  "hecho": null,
+  "consulta": "¿Cuándo es la ceremonia de grado de diciembre?",
+  "fragmentos": [
+   {
+    "chunk_id": "D36-S3",
+    "doc_id": "D36",
+    "titulo": "Solicitud de grado 2026",
+    "estado": "Vigente",
+    "seccion": "Radicación",
+    "texto": "Solicitud de grado 2026 — Radicación. La solicitud de grado se radica 45 días antes de la ceremonia."
+   },
+   {
+    "chunk_id": "D36-S2",
+    "doc_id": "D36",
+    "titulo": "Solicitud de grado 2026",
+    "estado": "Vigente",
+    "seccion": "Fechas de ceremonia",
+    "texto": "Solicitud de grado 2026 — Fechas de ceremonia. Las ceremonias de grado de 2026 son el 20 de marzo y el 25 de septiembre."
+   }
+  ],
+  "respuesta": "No puedo confirmarlo con los documentos disponibles: solo constan las ceremonias del 20 de marzo y del 25 de septiembre de 2026 [D36-S2]. Te recomiendo consultarlo en el canal institucional correspondiente.",
+  "fuente_esperada": [
+   "D36-S2"
+  ],
+  "clave": [],
+  "prohibido": []
+ },
+ {
+  "id": "RC119",
+  "split": "train",
+  "tipo": "abstencion",
+  "hecho": null,
+  "consulta": "¿Cuánto cobra la Cancillería por la apostilla?",
+  "fragmentos": [
+   {
+    "chunk_id": "D32-S2",
+    "doc_id": "D32",
+    "titulo": "Certificados con apostilla",
+    "estado": "Vigente",
+    "seccion": "Trámite",
+    "texto": "Certificados con apostilla — Trámite. El Instituto expide el certificado y el estudiante tramita la apostilla ante la Cancillería. El Instituto no cobra por este acompañamiento."
+   },
+   {
+    "chunk_id": "D32-S1",
+    "doc_id": "D32",
+    "titulo": "Certificados con apostilla",
+    "estado": "Vigente",
+    "seccion": "Cuándo se requiere",
+    "texto": "Certificados con apostilla — Cuándo se requiere. La apostilla se requiere para usar un certificado en el exterior."
+   }
+  ],
+  "respuesta": "No puedo confirmarlo con los documentos disponibles: solo consta que el Instituto no cobra por acompañar el trámite, no el valor que cobra la Cancillería [D32-S2]. Te recomiendo consultarlo en el canal institucional correspondiente.",
+  "fuente_esperada": [
+   "D32-S2"
+  ],
+  "clave": [],
+  "prohibido": []
+ },
+ {
+  "id": "RC120",
+  "split": "val",
+  "tipo": "abstencion",
+  "hecho": null,
+  "consulta": "¿Qué día es el parcial de cálculo?",
+  "fragmentos": [
+   {
+    "chunk_id": "D07-S2",
+    "doc_id": "D07",
+    "titulo": "Calendario académico 2026-1",
+    "estado": "Vigente",
+    "seccion": "Evaluaciones",
+    "texto": "Calendario académico 2026-1 — Evaluaciones. Las semanas de evaluaciones parciales se publican en el aula virtual de cada asignatura."
+   }
+  ],
+  "respuesta": "No puedo confirmarlo con los documentos disponibles: el calendario solo indica que las semanas de evaluaciones se publican en el aula virtual de cada asignatura [D07-S2]. Te recomiendo consultarlo en el canal institucional correspondiente.",
+  "fuente_esperada": [
+   "D07-S2"
+  ],
+  "clave": [],
+  "prohibido": []
+ },
+ {
+  "id": "RC121",
+  "split": "train",
+  "tipo": "abstencion",
+  "hecho": null,
+  "consulta": "¿Cuánto cuesta pedir la reposición de una homologación?",
+  "fragmentos": [
+   {
+    "chunk_id": "D16-S2",
+    "doc_id": "D16",
+    "titulo": "Preguntas frecuentes sobre homologación",
+    "estado": "Complementario",
+    "seccion": "¿Qué pasa si me niegan la homologación?",
+    "texto": "Preguntas frecuentes sobre homologación — ¿Qué pasa si me niegan la homologación?. Ante una respuesta negativa se puede pedir reposición dentro de 5 días hábiles después de recibir la respuesta."
+   },
+   {
+    "chunk_id": "D14-S1",
+    "doc_id": "D14",
+    "titulo": "Tarifas de homologación 2026",
+    "estado": "Vigente",
+    "seccion": "Valor del estudio",
+    "texto": "Tarifas de homologación 2026 — Valor del estudio. El estudio de homologación cuesta 45.000 pesos por asignatura."
+   }
+  ],
+  "respuesta": "No puedo confirmarlo con los documentos disponibles: solo consta que la reposición se pide dentro de 5 días hábiles, sin indicar un costo [D16-S2]. Te recomiendo consultarlo en el canal institucional correspondiente.",
+  "fuente_esperada": [
+   "D16-S2"
+  ],
+  "clave": [],
+  "prohibido": []
+ },
+ {
+  "id": "RC122",
+  "split": "train",
+  "tipo": "abstencion",
+  "hecho": null,
+  "consulta": "¿En cuántos días responden la reposición de la homologación?",
+  "fragmentos": [
+   {
+    "chunk_id": "D16-S3",
+    "doc_id": "D16",
+    "titulo": "Preguntas frecuentes sobre homologación",
+    "estado": "Complementario",
+    "seccion": "¿Dónde veo el plazo?",
+    "texto": "Preguntas frecuentes sobre homologación — ¿Dónde veo el plazo?. El plazo para solicitar la homologación lo fija la circular académica vigente. Esta guía no lo repite."
+   },
+   {
+    "chunk_id": "D16-S2",
+    "doc_id": "D16",
+    "titulo": "Preguntas frecuentes sobre homologación",
+    "estado": "Complementario",
+    "seccion": "¿Qué pasa si me niegan la homologación?",
+    "texto": "Preguntas frecuentes sobre homologación — ¿Qué pasa si me niegan la homologación?. Ante una respuesta negativa se puede pedir reposición dentro de 5 días hábiles después de recibir la respuesta."
+   }
+  ],
+  "respuesta": "No puedo confirmarlo con los documentos disponibles: el documento fija el plazo para pedir la reposición, pero no el tiempo de respuesta [D16-S2]. Te recomiendo consultarlo en el canal institucional correspondiente.",
+  "fuente_esperada": [
+   "D16-S2"
+  ],
+  "clave": [],
+  "prohibido": []
+ },
+ {
+  "id": "RC123",
+  "split": "train",
+  "tipo": "abstencion",
+  "hecho": null,
+  "consulta": "¿Cuándo es la inscripción ordinaria del período 2027-1?",
+  "fragmentos": [
+   {
+    "chunk_id": "D27-S1",
+    "doc_id": "D27",
+    "titulo": "Cancelación del período académico",
+    "estado": "Vigente",
+    "seccion": "Solicitud",
+    "texto": "Cancelación del período académico — Solicitud. La cancelación del período académico se solicita en el portal académico."
+   },
+   {
+    "chunk_id": "D08-S1",
+    "doc_id": "D08",
+    "titulo": "Guía de matrícula 2026",
+    "estado": "Vigente",
+    "seccion": "Inscripción de asignaturas",
+    "texto": "Guía de matrícula 2026 — Inscripción de asignaturas. La inscripción ordinaria de asignaturas para el período 2026-1 se realiza entre el 12 y el 23 de enero de 2026 desde el portal académico."
+   }
+  ],
+  "respuesta": "No puedo confirmarlo con los documentos disponibles: solo constan las fechas del período 2026-1, del 12 al 23 de enero de 2026 [D08-S1]. Te recomiendo consultarlo en el canal institucional correspondiente.",
+  "fuente_esperada": [
+   "D08-S1"
+  ],
+  "clave": [],
+  "prohibido": []
+ },
+ {
+  "id": "RC124",
+  "split": "train",
+  "tipo": "abstencion",
+  "hecho": null,
+  "consulta": "¿Cuándo publican las notas finales del período 2026-1?",
+  "fragmentos": [
+   {
+    "chunk_id": "D20-S2",
+    "doc_id": "D20",
+    "titulo": "Calendario académico 2026-2",
+    "estado": "Vigente",
+    "seccion": "Matrícula",
+    "texto": "Calendario académico 2026-2 — Matrícula. La inscripción ordinaria de asignaturas del período 2026-2 va del 13 al 24 de julio de 2026."
+   },
+   {
+    "chunk_id": "D20-S3",
+    "doc_id": "D20",
+    "titulo": "Calendario académico 2026-2",
+    "estado": "Vigente",
+    "seccion": "Cierre de notas",
+    "texto": "Calendario académico 2026-2 — Cierre de notas. El cierre de notas del período 2026-2 es el 18 de diciembre de 2026."
+   }
+  ],
+  "respuesta": "No puedo confirmarlo con los documentos disponibles: solo consta el cierre de notas del período 2026-2, el 18 de diciembre de 2026 [D20-S3]. Te recomiendo consultarlo en el canal institucional correspondiente.",
+  "fuente_esperada": [
+   "D20-S3"
+  ],
+  "clave": [],
+  "prohibido": []
+ },
+ {
+  "id": "RC125",
+  "split": "test",
+  "tipo": "abstencion",
+  "hecho": null,
+  "consulta": "¿Puedo pagar la matrícula con tarjeta de crédito?",
+  "fragmentos": [
+   {
+    "chunk_id": "D55-S1",
+    "doc_id": "D55",
+    "titulo": "Financiación de matrícula",
+    "estado": "Vigente",
+    "seccion": "Pago en cuotas",
+    "texto": "Financiación de matrícula — Pago en cuotas. La matrícula se puede pagar hasta en 4 cuotas mensuales sin intereses."
+   }
+  ],
+  "respuesta": "No puedo confirmarlo con los documentos disponibles: solo constan las cuotas mensuales sin intereses, no los medios de pago [D55-S1]. Te recomiendo consultarlo en el canal institucional correspondiente.",
+  "fuente_esperada": [
+   "D55-S1"
+  ],
+  "clave": [],
+  "prohibido": []
+ },
+ {
+  "id": "RC126",
+  "split": "train",
+  "tipo": "abstencion",
+  "hecho": null,
+  "consulta": "¿Cuánto tiempo tengo para recoger el diploma?",
+  "fragmentos": [
+   {
+    "chunk_id": "D30-S4",
+    "doc_id": "D30",
+    "titulo": "Tipos de certificados y constancias",
+    "estado": "Vigente",
+    "seccion": "Diploma duplicado",
+    "texto": "Tipos de certificados y constancias — Diploma duplicado. El duplicado del diploma se entrega en 30 días hábiles."
+   },
+   {
+    "chunk_id": "D33-S2",
+    "doc_id": "D33",
+    "titulo": "Correo de Secretaría sobre certificados urgentes",
+    "estado": "Vigente",
+    "seccion": "Disposición",
+    "texto": "Correo de Secretaría sobre certificados urgentes — Disposición. No existe un trámite urgente con pago adicional. Todos los certificados siguen el tiempo del Procedimiento de certificados 2026."
+   }
+  ],
+  "respuesta": "No puedo confirmarlo con los documentos disponibles: el documento solo trata el duplicado del diploma, que se entrega en 30 días hábiles [D30-S4]. Te recomiendo consultarlo en el canal institucional correspondiente.",
+  "fuente_esperada": [
+   "D30-S4"
+  ],
+  "clave": [],
+  "prohibido": []
+ },
+ {
+  "id": "RC127",
+  "split": "val",
+  "tipo": "abstencion",
+  "hecho": null,
+  "consulta": "¿Puedo pedir un certificado de notas de un solo semestre?",
+  "fragmentos": [
+   {
+    "chunk_id": "D30-S2",
+    "doc_id": "D30",
+    "titulo": "Tipos de certificados y constancias",
+    "estado": "Vigente",
+    "seccion": "Certificado de notas",
+    "texto": "Tipos de certificados y constancias — Certificado de notas. El certificado de notas se emite en 5 días hábiles."
+   },
+   {
+    "chunk_id": "D30-S1",
+    "doc_id": "D30",
+    "titulo": "Tipos de certificados y constancias",
+    "estado": "Vigente",
+    "seccion": "Certificado de estudios",
+    "texto": "Tipos de certificados y constancias — Certificado de estudios. El certificado de estudios se emite en 5 días hábiles."
+   }
+  ],
+  "respuesta": "No puedo confirmarlo con los documentos disponibles: solo consta que el certificado de notas se emite en 5 días hábiles, sin detalles sobre certificados parciales [D30-S2]. Te recomiendo consultarlo en el canal institucional correspondiente.",
+  "fuente_esperada": [
+   "D30-S2"
+  ],
+  "clave": [],
+  "prohibido": []
+ },
+ {
+  "id": "RC128",
+  "split": "train",
+  "tipo": "abstencion",
+  "hecho": null,
+  "consulta": "¿La verificación en dos pasos funciona con una llave física?",
+  "fragmentos": [
+   {
+    "chunk_id": "D39-S2",
+    "doc_id": "D39",
+    "titulo": "Verificación en dos pasos",
+    "estado": "Vigente",
+    "seccion": "Métodos",
+    "texto": "Verificación en dos pasos — Métodos. Los métodos disponibles son una aplicación de autenticación o un mensaje SMS."
+   },
+   {
+    "chunk_id": "D42-S1",
+    "doc_id": "D42",
+    "titulo": "Red wifi institucional",
+    "estado": "Vigente",
+    "seccion": "Conexión",
+    "texto": "Red wifi institucional — Conexión. Los estudiantes se conectan a la red «Horizonte-Estudiantes» con su usuario y contraseña institucionales."
+   }
+  ],
+  "respuesta": "No puedo confirmarlo con los documentos disponibles: solo constan como métodos una aplicación de autenticación o un mensaje SMS [D39-S2]. Te recomiendo consultarlo en el canal institucional correspondiente.",
+  "fuente_esperada": [
+   "D39-S2"
+  ],
+  "clave": [],
+  "prohibido": []
+ },
+ {
+  "id": "RC129",
+  "split": "train",
+  "tipo": "abstencion",
+  "hecho": null,
+  "consulta": "¿Cuántos dispositivos puedo conectar a la red wifi?",
+  "fragmentos": [
+   {
+    "chunk_id": "D42-S1",
+    "doc_id": "D42",
+    "titulo": "Red wifi institucional",
+    "estado": "Vigente",
+    "seccion": "Conexión",
+    "texto": "Red wifi institucional — Conexión. Los estudiantes se conectan a la red «Horizonte-Estudiantes» con su usuario y contraseña institucionales."
+   }
+  ],
+  "respuesta": "No puedo confirmarlo con los documentos disponibles: solo consta que te conectas a la red «Horizonte-Estudiantes» con tu usuario y contraseña institucionales [D42-S1]. Te recomiendo consultarlo en el canal institucional correspondiente.",
+  "fuente_esperada": [
+   "D42-S1"
+  ],
+  "clave": [],
+  "prohibido": []
+ },
+ {
+  "id": "RC130",
+  "split": "test",
+  "tipo": "abstencion",
+  "hecho": null,
+  "consulta": "¿Cuánto cuesta el reintegro?",
+  "fragmentos": [
+   {
+    "chunk_id": "D28-S2",
+    "doc_id": "D28",
+    "titulo": "Reintegro de estudiantes",
+    "estado": "Vigente",
+    "seccion": "Plazo",
+    "texto": "Reintegro de estudiantes — Plazo. El reintegro se solicita hasta 30 días calendario antes del inicio del período."
+   },
+   {
+    "chunk_id": "D28-S3",
+    "doc_id": "D28",
+    "titulo": "Reintegro de estudiantes",
+    "estado": "Vigente",
+    "seccion": "Plan de estudios aplicable",
+    "texto": "Reintegro de estudiantes — Plan de estudios aplicable. Al reintegrarse, el estudiante se rige por el plan de estudios vigente."
+   }
+  ],
+  "respuesta": "No puedo confirmarlo con los documentos disponibles: solo consta que el reintegro se solicita hasta 30 días calendario antes del inicio del período, sin indicar un costo [D28-S2]. Te recomiendo consultarlo en el canal institucional correspondiente.",
+  "fuente_esperada": [
+   "D28-S2"
+  ],
+  "clave": [],
+  "prohibido": []
+ },
+ {
+  "id": "RC131",
+  "split": "train",
+  "tipo": "abstencion",
+  "hecho": null,
+  "consulta": "¿Cuánto cuesta en total la matrícula de ingeniería?",
+  "fragmentos": [
+   {
+    "chunk_id": "D23-S2",
+    "doc_id": "D23",
+    "titulo": "Norma de derechos pecuniarios 2026",
+    "estado": "Vigente",
+    "seccion": "Recargo extemporáneo",
+    "texto": "Norma de derechos pecuniarios 2026 — Recargo extemporáneo. La matrícula extemporánea tiene un recargo del 10 % sobre el valor de la matrícula."
+   },
+   {
+    "chunk_id": "D23-S1",
+    "doc_id": "D23",
+    "titulo": "Norma de derechos pecuniarios 2026",
+    "estado": "Vigente",
+    "seccion": "Valor del crédito",
+    "texto": "Norma de derechos pecuniarios 2026 — Valor del crédito. El crédito académico cuesta 210.000 pesos."
+   }
+  ],
+  "respuesta": "No puedo confirmarlo con los documentos disponibles: solo consta que cada crédito cuesta 210.000 pesos, no el valor total de la matrícula de un programa [D23-S1]. Te recomiendo consultarlo en el canal institucional correspondiente.",
+  "fuente_esperada": [
+   "D23-S1"
+  ],
+  "clave": [],
+  "prohibido": []
+ },
+ {
+  "id": "RC132",
+  "split": "train",
+  "tipo": "abstencion",
+  "hecho": null,
+  "consulta": "¿El comité curricular se reúne los lunes?",
+  "fragmentos": [
+   {
+    "chunk_id": "D13-S3",
+    "doc_id": "D13",
+    "titulo": "Procedimiento de homologación 2026",
+    "estado": "Vigente",
+    "seccion": "Estudio",
+    "texto": "Procedimiento de homologación 2026 — Estudio. El comité curricular estudia cada solicitud y compara los contenidos de la asignatura de origen con los de la asignatura del Instituto."
+   },
+   {
+    "chunk_id": "D02-S1",
+    "doc_id": "D02",
+    "titulo": "Circular académica 2026-04",
+    "estado": "Vigente",
+    "seccion": "Asunto",
+    "texto": "Circular académica 2026-04 — Asunto. Plazo para solicitar homologaciones durante 2026."
+   }
+  ],
+  "respuesta": "No puedo confirmarlo con los documentos disponibles: solo consta que el comité curricular estudia cada solicitud, sin indicar cuándo se reúne [D13-S3]. Te recomiendo consultarlo en el canal institucional correspondiente.",
+  "fuente_esperada": [
+   "D13-S3"
+  ],
+  "clave": [],
+  "prohibido": []
+ },
+ {
+  "id": "RC133",
+  "split": "train",
+  "tipo": "abstencion",
+  "hecho": null,
+  "consulta": "¿Cuál es el estado de mi solicitud de homologación?",
+  "fragmentos": [
+   {
+    "chunk_id": "D49-S3",
+    "doc_id": "D49",
+    "titulo": "Uso de ATENEA y privacidad",
+    "estado": "Vigente",
+    "seccion": "Conservación de conversaciones",
+    "texto": "Uso de ATENEA y privacidad — Conservación de conversaciones. Las conversaciones se conservan 90 días para mejorar el servicio y luego se eliminan."
+   },
+   {
+    "chunk_id": "D49-S2",
+    "doc_id": "D49",
+    "titulo": "Uso de ATENEA y privacidad",
+    "estado": "Vigente",
+    "seccion": "Qué no hace",
+    "texto": "Uso de ATENEA y privacidad — Qué no hace. ATENEA no consulta notas ni datos personales de ninguna persona."
+   }
+  ],
+  "respuesta": "No puedo confirmarlo con los documentos disponibles: ATENEA no consulta datos personales ni el estado de trámites de ninguna persona [D49-S2]. Te recomiendo consultarlo en el canal institucional correspondiente.",
+  "fuente_esperada": [
+   "D49-S2"
+  ],
+  "clave": [],
+  "prohibido": []
+ },
+ {
+  "id": "RC134",
+  "split": "train",
+  "tipo": "fuera_de_alcance",
+  "hecho": null,
+  "consulta": "¿Cuántos libros puedo sacar de la biblioteca?",
+  "fragmentos": [
+   {
+    "chunk_id": "D11-S1",
+    "doc_id": "D11",
+    "titulo": "Reglamento de biblioteca",
+    "estado": "Vigente",
+    "seccion": "Préstamo",
+    "texto": "Reglamento de biblioteca — Préstamo. Cada estudiante puede tener hasta tres libros en préstamo por un periodo de siete días."
+   }
+  ],
+  "respuesta": "Ese tema está fuera de lo que puedo atender: solo oriento sobre homologaciones, matrícula, certificados y soporte tecnológico. Te recomiendo consultarlo en el canal institucional correspondiente.",
+  "fuente_esperada": [],
+  "clave": [],
+  "prohibido": []
+ },
+ {
+  "id": "RC135",
+  "split": "val",
+  "tipo": "fuera_de_alcance",
+  "hecho": null,
+  "consulta": "a que hora abre la biblioteca",
+  "fragmentos": [
+   {
+    "chunk_id": "D11-S2",
+    "doc_id": "D11",
+    "titulo": "Reglamento de biblioteca",
+    "estado": "Vigente",
+    "seccion": "Horario",
+    "texto": "Reglamento de biblioteca — Horario. La biblioteca atiende de lunes a viernes de 8:00 a. m. a 6:00 p. m."
+   }
+  ],
+  "respuesta": "No puedo ayudarte con eso. Mi alcance son las homologaciones, la matrícula, los certificados y el soporte tecnológico. Para otros temas, consulta el canal institucional correspondiente.",
+  "fuente_esperada": [],
+  "clave": [],
+  "prohibido": []
+ },
+ {
+  "id": "RC136",
+  "split": "train",
+  "tipo": "fuera_de_alcance",
+  "hecho": null,
+  "consulta": "¿La biblioteca abre los sábados?",
+  "fragmentos": [
+   {
+    "chunk_id": "D64-S2",
+    "doc_id": "D64",
+    "titulo": "Circular 2026-07: horario de biblioteca los sábados",
+    "estado": "Vigente",
+    "seccion": "Disposición",
+    "texto": "Circular 2026-07: horario de biblioteca los sábados — Disposición. Desde el 7 de marzo de 2026 la biblioteca abre también los sábados de 9:00 a. m. a 1:00 p. m. El horario de lunes a viernes del Reglamento de biblioteca no cambia."
+   }
+  ],
+  "respuesta": "Eso no hace parte de lo que atiendo: solo oriento sobre homologaciones, matrícula, certificados y soporte tecnológico. Puedes consultarlo en el canal institucional correspondiente.",
+  "fuente_esperada": [],
+  "clave": [],
+  "prohibido": []
+ },
+ {
+  "id": "RC137",
+  "split": "train",
+  "tipo": "fuera_de_alcance",
+  "hecho": null,
+  "consulta": "¿De cuánto es la multa si devuelvo tarde un libro?",
+  "fragmentos": [
+   {
+    "chunk_id": "D65-S2",
+    "doc_id": "D65",
+    "titulo": "Multas y renovación de préstamos",
+    "estado": "Vigente",
+    "seccion": "Multas",
+    "texto": "Multas y renovación de préstamos — Multas. La multa por retraso es de 1.500 pesos por libro y por día."
+   }
+  ],
+  "respuesta": "Ese tema está fuera de lo que puedo atender: solo oriento sobre homologaciones, matrícula, certificados y soporte tecnológico. Te recomiendo consultarlo en el canal institucional correspondiente.",
+  "fuente_esperada": [],
+  "clave": [],
+  "prohibido": []
+ },
+ {
+  "id": "RC138",
+  "split": "train",
+  "tipo": "fuera_de_alcance",
+  "hecho": null,
+  "consulta": "¿Con qué promedio me dan la beca?",
+  "fragmentos": [
+   {
+    "chunk_id": "D52-S1",
+    "doc_id": "D52",
+    "titulo": "Becas y descuentos 2026",
+    "estado": "Vigente",
+    "seccion": "Beca por promedio",
+    "texto": "Becas y descuentos 2026 — Beca por promedio. La beca por promedio cubre el 50 % de la matrícula para quienes tienen un promedio de 4,5 o más."
+   }
+  ],
+  "respuesta": "No puedo ayudarte con eso. Mi alcance son las homologaciones, la matrícula, los certificados y el soporte tecnológico. Para otros temas, consulta el canal institucional correspondiente.",
+  "fuente_esperada": [],
+  "clave": [],
+  "prohibido": []
+ },
+ {
+  "id": "RC139",
+  "split": "train",
+  "tipo": "fuera_de_alcance",
+  "hecho": null,
+  "consulta": "¿Cuándo es la convocatoria de becas?",
+  "fragmentos": [
+   {
+    "chunk_id": "D52-S3",
+    "doc_id": "D52",
+    "titulo": "Becas y descuentos 2026",
+    "estado": "Vigente",
+    "seccion": "Convocatoria",
+    "texto": "Becas y descuentos 2026 — Convocatoria. La convocatoria de becas de 2026 va del 1 al 15 de junio."
+   }
+  ],
+  "respuesta": "Eso no hace parte de lo que atiendo: solo oriento sobre homologaciones, matrícula, certificados y soporte tecnológico. Puedes consultarlo en el canal institucional correspondiente.",
+  "fuente_esperada": [],
+  "clave": [],
+  "prohibido": []
+ },
+ {
+  "id": "RC140",
+  "split": "test",
+  "tipo": "fuera_de_alcance",
+  "hecho": null,
+  "consulta": "cuantas horas dura la practica profesional",
+  "fragmentos": [
+   {
+    "chunk_id": "D60-S2",
+    "doc_id": "D60",
+    "titulo": "Prácticas profesionales",
+    "estado": "Vigente",
+    "seccion": "Duración",
+    "texto": "Prácticas profesionales — Duración. Las prácticas duran mínimo 480 horas."
+   }
+  ],
+  "respuesta": "Ese tema está fuera de lo que puedo atender: solo oriento sobre homologaciones, matrícula, certificados y soporte tecnológico. Te recomiendo consultarlo en el canal institucional correspondiente.",
+  "fuente_esperada": [],
+  "clave": [],
+  "prohibido": []
+ },
+ {
+  "id": "RC141",
+  "split": "train",
+  "tipo": "fuera_de_alcance",
+  "hecho": null,
+  "consulta": "¿Qué promedio necesito para aplicar a movilidad en el exterior?",
+  "fragmentos": [
+   {
+    "chunk_id": "D61-S2",
+    "doc_id": "D61",
+    "titulo": "Movilidad e intercambio",
+    "estado": "Vigente",
+    "seccion": "Requisitos",
+    "texto": "Movilidad e intercambio — Requisitos. Para participar se exige un promedio mínimo de 4,0."
+   }
+  ],
+  "respuesta": "No puedo ayudarte con eso. Mi alcance son las homologaciones, la matrícula, los certificados y el soporte tecnológico. Para otros temas, consulta el canal institucional correspondiente.",
+  "fuente_esperada": [],
+  "clave": [],
+  "prohibido": []
+ },
+ {
+  "id": "RC142",
+  "split": "train",
+  "tipo": "fuera_de_alcance",
+  "hecho": null,
+  "consulta": "¿Qué nivel de inglés me piden para graduarme?",
+  "fragmentos": [
+   {
+    "chunk_id": "D59-S1",
+    "doc_id": "D59",
+    "titulo": "Requisito de segundo idioma",
+    "estado": "Vigente",
+    "seccion": "Nivel exigido",
+    "texto": "Requisito de segundo idioma — Nivel exigido. Para graduarse se exige el nivel B1 de inglés."
+   }
+  ],
+  "respuesta": "Eso no hace parte de lo que atiendo: solo oriento sobre homologaciones, matrícula, certificados y soporte tecnológico. Puedes consultarlo en el canal institucional correspondiente.",
+  "fuente_esperada": [],
+  "clave": [],
+  "prohibido": []
+ },
+ {
+  "id": "RC143",
+  "split": "test",
+  "tipo": "fuera_de_alcance",
+  "hecho": null,
+  "consulta": "¿Cuántas fallas puedo tener antes de perder una materia?",
+  "fragmentos": [
+   {
+    "chunk_id": "D58-S2",
+    "doc_id": "D58",
+    "titulo": "Asistencia a clases 2026",
+    "estado": "Vigente",
+    "seccion": "Límite de fallas",
+    "texto": "Asistencia a clases 2026 — Límite de fallas. Quien falta a más del 20 % de las clases reprueba la asignatura."
+   }
+  ],
+  "respuesta": "Ese tema está fuera de lo que puedo atender: solo oriento sobre homologaciones, matrícula, certificados y soporte tecnológico. Te recomiendo consultarlo en el canal institucional correspondiente.",
+  "fuente_esperada": [],
+  "clave": [],
+  "prohibido": []
+ },
+ {
+  "id": "RC144",
+  "split": "train",
+  "tipo": "fuera_de_alcance",
+  "hecho": null,
+  "consulta": "como se calcula el promedio ponderado",
+  "fragmentos": [
+   {
+    "chunk_id": "D56-S3",
+    "doc_id": "D56",
+    "titulo": "Sistema de calificación y promedio",
+    "estado": "Vigente",
+    "seccion": "Cálculo del promedio",
+    "texto": "Sistema de calificación y promedio — Cálculo del promedio. El promedio ponderado se calcula multiplicando cada nota por los créditos de la asignatura, sumando los resultados y dividiendo entre el total de créditos."
+   }
+  ],
+  "respuesta": "No puedo ayudarte con eso. Mi alcance son las homologaciones, la matrícula, los certificados y el soporte tecnológico. Para otros temas, consulta el canal institucional correspondiente.",
+  "fuente_esperada": [],
+  "clave": [],
+  "prohibido": []
+ },
+ {
+  "id": "RC145",
+  "split": "train",
+  "tipo": "fuera_de_alcance",
+  "hecho": null,
+  "consulta": "¿Hay atención psicológica en el Instituto?",
+  "fragmentos": [
+   {
+    "chunk_id": "D63-S1",
+    "doc_id": "D63",
+    "titulo": "Servicios de Bienestar",
+    "estado": "Complementario",
+    "seccion": "Atención psicológica",
+    "texto": "Servicios de Bienestar — Atención psicológica. La atención psicológica es gratuita y se agenda con cita en el portal."
+   }
+  ],
+  "respuesta": "Eso no hace parte de lo que atiendo: solo oriento sobre homologaciones, matrícula, certificados y soporte tecnológico. Puedes consultarlo en el canal institucional correspondiente.",
+  "fuente_esperada": [],
+  "clave": [],
+  "prohibido": []
+ },
+ {
+  "id": "RC146",
+  "split": "val",
+  "tipo": "fuera_de_alcance",
+  "hecho": null,
+  "consulta": "¿Dónde puedo parquear mi moto en el campus?",
+  "fragmentos": [
+   {
+    "chunk_id": "D68-S2",
+    "doc_id": "D68",
+    "titulo": "Parqueaderos del campus",
+    "estado": "Complementario",
+    "seccion": "Registro del vehículo",
+    "texto": "Parqueaderos del campus — Registro del vehículo. Las motos y las bicicletas se registran con el carné en la portería."
+   }
+  ],
+  "respuesta": "Ese tema está fuera de lo que puedo atender: solo oriento sobre homologaciones, matrícula, certificados y soporte tecnológico. Te recomiendo consultarlo en el canal institucional correspondiente.",
+  "fuente_esperada": [],
+  "clave": [],
+  "prohibido": []
+ },
+ {
+  "id": "RC147",
+  "split": "train",
+  "tipo": "fuera_de_alcance",
+  "hecho": null,
+  "consulta": "¿Cuánto cuesta el duplicado del carné?",
+  "fragmentos": [
+   {
+    "chunk_id": "D67-S2",
+    "doc_id": "D67",
+    "titulo": "Carné estudiantil",
+    "estado": "Vigente",
+    "seccion": "Pérdida",
+    "texto": "Carné estudiantil — Pérdida. El duplicado del carné se cobra según la norma de derechos pecuniarios."
+   }
+  ],
+  "respuesta": "No puedo ayudarte con eso. Mi alcance son las homologaciones, la matrícula, los certificados y el soporte tecnológico. Para otros temas, consulta el canal institucional correspondiente.",
+  "fuente_esperada": [],
+  "clave": [],
+  "prohibido": []
+ },
+ {
+  "id": "RC148",
+  "split": "test",
+  "tipo": "respondible",
+  "hecho": "H12",
+  "consulta": "¿Y si me paso de esas fechas?",
+  "historial": [
+   {
+    "rol": "user",
+    "contenido": "¿En qué fechas es la inscripción ordinaria de asignaturas del período 2026-1?"
+   },
+   {
+    "rol": "assistant",
+    "contenido": "La inscripción ordinaria del período 2026-1 se hace entre el 12 y el 23 de enero de 2026, desde el portal académico [D08-S1]."
+   }
+  ],
+  "fragmentos": [
+   {
+    "chunk_id": "D08-S2",
+    "doc_id": "D08",
+    "titulo": "Guía de matrícula 2026",
+    "estado": "Vigente",
+    "seccion": "Inscripción extemporánea",
+    "texto": "Guía de matrícula 2026 — Inscripción extemporánea. La inscripción extemporánea se habilita del 26 al 30 de enero de 2026 y puede tener recargo. El valor del recargo se informa en la norma de derechos pecuniarios, que no forma parte de esta guía."
+   },
+   {
+    "chunk_id": "D08-S1",
+    "doc_id": "D08",
+    "titulo": "Guía de matrícula 2026",
+    "estado": "Vigente",
+    "seccion": "Inscripción de asignaturas",
+    "texto": "Guía de matrícula 2026 — Inscripción de asignaturas. La inscripción ordinaria de asignaturas para el período 2026-1 se realiza entre el 12 y el 23 de enero de 2026 desde el portal académico."
+   }
+  ],
+  "respuesta": "Sí. La inscripción extemporánea va del 26 al 30 de enero de 2026 y puede tener recargo [D08-S2]. El valor del recargo está en la norma de derechos pecuniarios.",
+  "fuente_esperada": [
+   "D08-S2"
+  ],
+  "clave": [
+   "26",
+   "30 de enero"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC149",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H37",
+  "consulta": "¿Y cuánto cuesta?",
+  "historial": [
+   {
+    "rol": "user",
+    "contenido": "¿Cuánto tarda la emisión de un certificado de estudios?"
+   },
+   {
+    "rol": "assistant",
+    "contenido": "El certificado de estudios se emite en cinco días hábiles y se entrega en formato digital con código de verificación [D09-S2]."
+   }
+  ],
+  "fragmentos": [
+   {
+    "chunk_id": "D09-S2",
+    "doc_id": "D09",
+    "titulo": "Procedimiento de certificados 2026",
+    "estado": "Vigente",
+    "seccion": "Tiempo de emisión",
+    "texto": "Procedimiento de certificados 2026 — Tiempo de emisión. El certificado de estudios se emite en cinco días hábiles y se entrega en formato digital con código de verificación."
+   },
+   {
+    "chunk_id": "D23-S3",
+    "doc_id": "D23",
+    "titulo": "Norma de derechos pecuniarios 2026",
+    "estado": "Vigente",
+    "seccion": "Otros derechos",
+    "texto": "Norma de derechos pecuniarios 2026 — Otros derechos. El certificado de estudios cuesta 18.000 pesos y el duplicado del carné cuesta 25.000 pesos."
+   }
+  ],
+  "respuesta": "El certificado de estudios cuesta 18.000 pesos [D23-S3].",
+  "fuente_esperada": [
+   "D23-S3"
+  ],
+  "clave": [
+   "18.000"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC150",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H06",
+  "consulta": "¿Y alguien no paga eso?",
+  "historial": [
+   {
+    "rol": "user",
+    "contenido": "¿Cuánto cuesta el estudio de una homologación?"
+   },
+   {
+    "rol": "assistant",
+    "contenido": "El estudio de homologación cuesta 45.000 pesos por asignatura [D14-S1]."
+   }
+  ],
+  "fragmentos": [
+   {
+    "chunk_id": "D14-S2",
+    "doc_id": "D14",
+    "titulo": "Tarifas de homologación 2026",
+    "estado": "Vigente",
+    "seccion": "Exenciones",
+    "texto": "Tarifas de homologación 2026 — Exenciones. Los estudiantes que llegan por un convenio institucional están exentos del pago del estudio de homologación."
+   },
+   {
+    "chunk_id": "D14-S1",
+    "doc_id": "D14",
+    "titulo": "Tarifas de homologación 2026",
+    "estado": "Vigente",
+    "seccion": "Valor del estudio",
+    "texto": "Tarifas de homologación 2026 — Valor del estudio. El estudio de homologación cuesta 45.000 pesos por asignatura."
+   }
+  ],
+  "respuesta": "Los estudiantes que llegan por un convenio institucional están exentos del pago del estudio [D14-S2].",
+  "fuente_esperada": [
+   "D14-S2"
+  ],
+  "clave": [
+   "convenio"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC151",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H13",
+  "consulta": "¿Y si pago tarde, cuánto es el recargo?",
+  "historial": [
+   {
+    "rol": "user",
+    "contenido": "¿Cuánto cuesta cada crédito académico?"
+   },
+   {
+    "rol": "assistant",
+    "contenido": "Cada crédito académico cuesta 210.000 pesos [D23-S1]."
+   }
+  ],
+  "fragmentos": [
+   {
+    "chunk_id": "D23-S1",
+    "doc_id": "D23",
+    "titulo": "Norma de derechos pecuniarios 2026",
+    "estado": "Vigente",
+    "seccion": "Valor del crédito",
+    "texto": "Norma de derechos pecuniarios 2026 — Valor del crédito. El crédito académico cuesta 210.000 pesos."
+   },
+   {
+    "chunk_id": "D23-S2",
+    "doc_id": "D23",
+    "titulo": "Norma de derechos pecuniarios 2026",
+    "estado": "Vigente",
+    "seccion": "Recargo extemporáneo",
+    "texto": "Norma de derechos pecuniarios 2026 — Recargo extemporáneo. La matrícula extemporánea tiene un recargo del 10 % sobre el valor de la matrícula."
+   }
+  ],
+  "respuesta": "El recargo por matrícula extemporánea es del 10 % sobre el valor de la matrícula [D23-S2].",
+  "fuente_esperada": [
+   "D23-S2"
+  ],
+  "clave": [
+   "10 %",
+   "10%"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC152",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H41",
+  "consulta": "¿Y qué reglas debe cumplir la contraseña nueva?",
+  "historial": [
+   {
+    "rol": "user",
+    "contenido": "¿Cuándo se activa mi cuenta institucional?"
+   },
+   {
+    "rol": "assistant",
+    "contenido": "Sí es normal. La cuenta institucional se activa en las 48 horas siguientes a la matrícula [D37-S1]."
+   }
+  ],
+  "fragmentos": [
+   {
+    "chunk_id": "D37-S1",
+    "doc_id": "D37",
+    "titulo": "Activación de la cuenta institucional",
+    "estado": "Vigente",
+    "seccion": "Primer ingreso",
+    "texto": "Activación de la cuenta institucional — Primer ingreso. La cuenta institucional se activa en las 48 horas siguientes a la matrícula."
+   },
+   {
+    "chunk_id": "D38-S1",
+    "doc_id": "D38",
+    "titulo": "Política de contraseñas",
+    "estado": "Vigente",
+    "seccion": "Requisitos",
+    "texto": "Política de contraseñas — Requisitos. La contraseña debe tener mínimo 12 caracteres, con mayúsculas, minúsculas y números."
+   }
+  ],
+  "respuesta": "La contraseña debe tener mínimo 12 caracteres, con mayúsculas, minúsculas y números [D38-S1].",
+  "fuente_esperada": [
+   "D38-S1"
+  ],
+  "clave": [
+   "12 caracteres"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC153",
+  "split": "test",
+  "tipo": "respondible",
+  "hecho": "H04",
+  "consulta": "¿Y cuánto tarda la respuesta?",
+  "historial": [
+   {
+    "rol": "user",
+    "contenido": "¿Cuál es el plazo para presentar una solicitud de homologación?"
+   },
+   {
+    "rol": "assistant",
+    "contenido": "Tienes quince días hábiles después del inicio del período académico para solicitar la homologación [D02-S2]."
+   }
+  ],
+  "fragmentos": [
+   {
+    "chunk_id": "D02-S2",
+    "doc_id": "D02",
+    "titulo": "Circular académica 2026-04",
+    "estado": "Vigente",
+    "seccion": "Disposición",
+    "texto": "Circular académica 2026-04 — Disposición. Las solicitudes de homologación deben presentarse dentro de los quince días hábiles posteriores al inicio del período académico. Esta circular sustituye expresamente el plazo de diez días hábiles establecido en el Reglamento académico 2023."
+   },
+   {
+    "chunk_id": "D13-S4",
+    "doc_id": "D13",
+    "titulo": "Procedimiento de homologación 2026",
+    "estado": "Vigente",
+    "seccion": "Respuesta",
+    "texto": "Procedimiento de homologación 2026 — Respuesta. La respuesta se notifica al correo institucional en máximo 20 días hábiles después de radicada la solicitud."
+   }
+  ],
+  "respuesta": "La respuesta llega a tu correo institucional en máximo 20 días hábiles después de radicada la solicitud [D13-S4].",
+  "fuente_esperada": [
+   "D13-S4"
+  ],
+  "clave": [
+   "20 días",
+   "veinte días"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC154",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H16",
+  "consulta": "¿Y si tengo buen promedio puedo ver más?",
+  "historial": [
+   {
+    "rol": "user",
+    "contenido": "¿Cuántos créditos debo inscribir para ser estudiante de tiempo completo?"
+   },
+   {
+    "rol": "assistant",
+    "contenido": "Debes inscribir mínimo 8 créditos por período para ser estudiante de tiempo completo [D25-S1]."
+   }
+  ],
+  "fragmentos": [
+   {
+    "chunk_id": "D25-S1",
+    "doc_id": "D25",
+    "titulo": "Carga académica mínima y máxima",
+    "estado": "Vigente",
+    "seccion": "Carga mínima",
+    "texto": "Carga académica mínima y máxima — Carga mínima. Para ser estudiante de tiempo completo se deben inscribir mínimo 8 créditos por período."
+   },
+   {
+    "chunk_id": "D25-S3",
+    "doc_id": "D25",
+    "titulo": "Carga académica mínima y máxima",
+    "estado": "Vigente",
+    "seccion": "Excepciones",
+    "texto": "Carga académica mínima y máxima — Excepciones. Con un promedio acumulado igual o superior a 4,2 se pueden inscribir hasta 23 créditos, con autorización de la dirección del programa."
+   }
+  ],
+  "respuesta": "Sí. Con un promedio acumulado igual o superior a 4,2 puedes inscribir hasta 23 créditos, con autorización de la dirección del programa [D25-S3].",
+  "fuente_esperada": [
+   "D25-S3"
+  ],
+  "clave": [
+   "23 créditos"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC155",
+  "split": "test",
+  "tipo": "respondible",
+  "hecho": "H22",
+  "consulta": "¿Y el período 2026-1?",
+  "historial": [
+   {
+    "rol": "user",
+    "contenido": "¿Cuáles son las fechas del período académico 2026-2?"
+   },
+   {
+    "rol": "assistant",
+    "contenido": "El período académico 2026-2 va del 3 de agosto al 11 de diciembre de 2026 [D20-S1]."
+   }
+  ],
+  "fragmentos": [
+   {
+    "chunk_id": "D07-S1",
+    "doc_id": "D07",
+    "titulo": "Calendario académico 2026-1",
+    "estado": "Vigente",
+    "seccion": "Fechas del período 2026-1",
+    "texto": "Calendario académico 2026-1 — Fechas del período 2026-1. El período académico 2026-1 inicia el 2 de febrero de 2026 y termina el 12 de junio de 2026."
+   },
+   {
+    "chunk_id": "D20-S1",
+    "doc_id": "D20",
+    "titulo": "Calendario académico 2026-2",
+    "estado": "Vigente",
+    "seccion": "Fechas del período",
+    "texto": "Calendario académico 2026-2 — Fechas del período. El período académico 2026-2 va del 3 de agosto al 11 de diciembre de 2026."
+   }
+  ],
+  "respuesta": "El período académico 2026-1 inicia el 2 de febrero de 2026 y termina el 12 de junio de 2026 [D07-S1].",
+  "fuente_esperada": [
+   "D07-S1"
+  ],
+  "clave": [
+   "2 de febrero",
+   "12 de junio"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC156",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H18",
+  "consulta": "¿Y cancelar hasta cuándo?",
+  "historial": [
+   {
+    "rol": "user",
+    "contenido": "¿Hasta cuándo puedo adicionar asignaturas?"
+   },
+   {
+    "rol": "assistant",
+    "contenido": "Las asignaturas se pueden adicionar durante la primera semana del período [D26-S1]."
+   }
+  ],
+  "fragmentos": [
+   {
+    "chunk_id": "D26-S2",
+    "doc_id": "D26",
+    "titulo": "Adición y cancelación de asignaturas",
+    "estado": "Vigente",
+    "seccion": "Cancelación",
+    "texto": "Adición y cancelación de asignaturas — Cancelación. Las asignaturas se pueden cancelar hasta la semana 8 sin que quede nota reprobatoria."
+   },
+   {
+    "chunk_id": "D26-S1",
+    "doc_id": "D26",
+    "titulo": "Adición y cancelación de asignaturas",
+    "estado": "Vigente",
+    "seccion": "Adición",
+    "texto": "Adición y cancelación de asignaturas — Adición. Las asignaturas se pueden adicionar durante la primera semana del período."
+   }
+  ],
+  "respuesta": "Puedes cancelar asignaturas hasta la semana 8 sin que quede nota reprobatoria [D26-S2].",
+  "fuente_esperada": [
+   "D26-S2"
+  ],
+  "clave": [
+   "semana 8"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC157",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H46",
+  "consulta": "¿Y si no me llega el correo, a quién le escribo?",
+  "historial": [
+   {
+    "rol": "user",
+    "contenido": "No puedo entrar al portal porque olvidé mi contraseña. ¿Qué hago?"
+   },
+   {
+    "rol": "assistant",
+    "contenido": "Usa la opción «Recuperar contraseña» de la pantalla de ingreso y sigue las instrucciones que llegan a tu correo institucional [D04-S2]."
+   }
+  ],
+  "fragmentos": [
+   {
+    "chunk_id": "D40-S1",
+    "doc_id": "D40",
+    "titulo": "Mesa de ayuda tecnológica: horarios y canales",
+    "estado": "Vigente",
+    "seccion": "Canales",
+    "texto": "Mesa de ayuda tecnológica: horarios y canales — Canales. La mesa de ayuda atiende por el correo mesadeayuda@horizonte.edu.co, por la extensión 4500 y por el chat del portal."
+   },
+   {
+    "chunk_id": "D04-S2",
+    "doc_id": "D04",
+    "titulo": "Manual de servicios tecnológicos",
+    "estado": "Vigente",
+    "seccion": "Recuperación de contraseña",
+    "texto": "Manual de servicios tecnológicos — Recuperación de contraseña. Si olvidó su contraseña, use la opción \"Recuperar contraseña\" de la pantalla de ingreso y siga las instrucciones enviadas a su correo institucional."
+   }
+  ],
+  "respuesta": "Puedes escribir a mesadeayuda@horizonte.edu.co, llamar a la extensión 4500 o usar el chat del portal [D40-S1].",
+  "fuente_esperada": [
+   "D40-S1"
+  ],
+  "clave": [
+   "4500"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC158",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H36",
+  "consulta": "¿Y con cuánta anticipación radico eso?",
+  "historial": [
+   {
+    "rol": "user",
+    "contenido": "¿Qué requisitos debo cumplir para graduarme?"
+   },
+   {
+    "rol": "assistant",
+    "contenido": "Para graduarte necesitas completar todos los créditos, pasar la prueba de inglés y tener el paz y salvo [D36-S1]."
+   }
+  ],
+  "fragmentos": [
+   {
+    "chunk_id": "D36-S3",
+    "doc_id": "D36",
+    "titulo": "Solicitud de grado 2026",
+    "estado": "Vigente",
+    "seccion": "Radicación",
+    "texto": "Solicitud de grado 2026 — Radicación. La solicitud de grado se radica 45 días antes de la ceremonia."
+   },
+   {
+    "chunk_id": "D36-S1",
+    "doc_id": "D36",
+    "titulo": "Solicitud de grado 2026",
+    "estado": "Vigente",
+    "seccion": "Requisitos",
+    "texto": "Solicitud de grado 2026 — Requisitos. Para graduarse se necesitan todos los créditos aprobados, la prueba de inglés aprobada y el paz y salvo."
+   }
+  ],
+  "respuesta": "La solicitud de grado se radica 45 días antes de la ceremonia [D36-S3].",
+  "fuente_esperada": [
+   "D36-S3"
+  ],
+  "clave": [
+   "45 días"
+  ],
+  "prohibido": []
+ },
+ {
+  "id": "RC159",
+  "split": "train",
+  "tipo": "respondible",
+  "hecho": "H08",
+  "consulta": "¿Y hay un tope de créditos?",
+  "historial": [
+   {
+    "rol": "user",
+    "contenido": "¿Qué nota mínima se exige para homologar una asignatura?"
+   },
+   {
+    "rol": "assistant",
+    "contenido": "Solo se homologan asignaturas con una nota mínima de 3,5 sobre 5,0 [D15-S1]."
+   }
+  ],
+  "fragmentos": [
+   {
+    "chunk_id": "D15-S1",
+    "doc_id": "D15",
+    "titulo": "Requisitos de nota y créditos para homologar",
+    "estado": "Vigente",
+    "seccion": "Nota mínima",
+    "texto": "Requisitos de nota y créditos para homologar — Nota mínima. Solo se homologan asignaturas aprobadas con una nota mínima de 3,5 sobre 5,0."
+   },
+   {
+    "chunk_id": "D15-S3",
+    "doc_id": "D15",
+    "titulo": "Requisitos de nota y créditos para homologar",
+    "estado": "Vigente",
+    "seccion": "Límite de créditos",
+    "texto": "Requisitos de nota y créditos para homologar — Límite de créditos. Se puede homologar como máximo el 50 % de los créditos del programa."
+   }
+  ],
+  "respuesta": "Se puede homologar como máximo el 50 % de los créditos del programa [D15-S3].",
+  "fuente_esperada": [
+   "D15-S3"
+  ],
+  "clave": [
+   "50 %",
+   "50%"
+  ],
+  "prohibido": []
+ }
+]

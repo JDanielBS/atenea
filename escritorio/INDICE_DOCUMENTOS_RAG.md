@@ -1,5 +1,9 @@
 # Índice de documentos para ampliar el RAG de ATENEA
 
+> **Estado: ya generado.** Los datos de este índice los produjo `datos_ajuste/` y están en `data/ampliado/` (ver `PROMPT_ESCRITORIO.md`). Este archivo queda como especificación. Cantidades finales y diferencias con lo planeado: `data/ampliado/RESUMEN.json`.
+>
+> **Corrección sobre las citas:** el prompt V3 real cita con el id del fragmento entre corchetes, por ejemplo `[D07-S1]`, no con «Fuente: [título]». Los datos generados usan el formato real.
+
 ## Prompt para el modelo generador
 
 > Copia esta sección completa en el modelo que va a escribir los documentos. Adjunta `data/documentos.json`.
