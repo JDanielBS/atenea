@@ -1,0 +1,366 @@
+[
+  {
+    "id": "T01",
+    "tema": "Homologaciones",
+    "split": "train",
+    "original": "Las solicitudes de homologación deberán presentarse dentro de los quince días hábiles posteriores al inicio del período académico, de conformidad con lo dispuesto en la Circular académica 2026-04.",
+    "facil": "Puedes pedir la homologación durante los primeros quince días hábiles del período. La homologación es el reconocimiento de materias que ya cursaste. El plazo está en la Circular académica 2026-04."
+  },
+  {
+    "id": "T02",
+    "tema": "Homologaciones",
+    "split": "train",
+    "original": "El estudiante interesado en homologar asignaturas cursadas en otra institución deberá consultar el procedimiento correspondiente en el portal académico y verificar los plazos vigentes en la circular respectiva.",
+    "facil": "Si quieres homologar materias de otra institución, entra al portal académico. Allí está el paso a paso. Revisa también el plazo en la circular vigente."
+  },
+  {
+    "id": "T03",
+    "tema": "Matrícula",
+    "split": "train",
+    "original": "La inscripción ordinaria de asignaturas correspondiente al período 2026-1 se efectuará entre el 12 y el 23 de enero de 2026 a través del portal académico institucional.",
+    "facil": "Puedes inscribir tus materias del 12 al 23 de enero de 2026. Hazlo en el portal académico. Este es el período 2026-1."
+  },
+  {
+    "id": "T04",
+    "tema": "Matrícula",
+    "split": "train",
+    "original": "La inscripción extemporánea se habilitará entre el 26 y el 30 de enero de 2026 y podrá generar un recargo, cuyo valor se establece en la norma de derechos pecuniarios.",
+    "facil": "Si no te inscribes a tiempo, tienes otra oportunidad. Es del 26 al 30 de enero de 2026. Puede tener un recargo. El valor del recargo está en la norma de derechos pecuniarios."
+  },
+  {
+    "id": "T05",
+    "tema": "Certificados",
+    "split": "train",
+    "original": "Los certificados de estudios deberán solicitarse a través del portal académico, en la opción denominada Certificados.",
+    "facil": "Pide tu certificado de estudios en el portal académico. Busca la opción Certificados."
+  },
+  {
+    "id": "T06",
+    "tema": "Certificados",
+    "split": "train",
+    "original": "El certificado de estudios será emitido en un término de cinco días hábiles y entregado en formato digital con código de verificación.",
+    "facil": "Recibirás tu certificado de estudios en cinco días hábiles. Llega en formato digital. Trae un código para comprobar que es verdadero."
+  },
+  {
+    "id": "T07",
+    "tema": "Soporte",
+    "split": "train",
+    "original": "En caso de olvido de la contraseña, el usuario deberá emplear la opción Recuperar contraseña disponible en la pantalla de ingreso y seguir las instrucciones remitidas a su correo institucional.",
+    "facil": "¿Olvidaste tu contraseña? Haz clic en Recuperar contraseña en la pantalla de ingreso. Después sigue las instrucciones que llegan a tu correo institucional."
+  },
+  {
+    "id": "T08",
+    "tema": "Soporte",
+    "split": "train",
+    "original": "Los errores presentados en el aula virtual o en el portal deberán reportarse a la mesa de ayuda tecnológica, indicando el momento de ocurrencia y adjuntando una captura de pantalla.",
+    "facil": "Si el aula virtual o el portal fallan, avisa a la mesa de ayuda tecnológica. Cuéntales a qué hora ocurrió el error. Envía también una captura de pantalla."
+  },
+  {
+    "id": "T09",
+    "tema": "Datos personales",
+    "split": "train",
+    "original": "El Instituto garantiza la protección de los datos personales de estudiantes y aspirantes, por lo que las calificaciones, identificaciones y datos de contacto no serán suministrados a terceros.",
+    "facil": "El Instituto protege tus datos personales. No entrega a otras personas tus notas, tu identificación ni tus datos de contacto."
+  },
+  {
+    "id": "T10",
+    "tema": "Datos personales",
+    "split": "train",
+    "original": "El titular podrá consultar su información personal mediante autenticación en el portal académico.",
+    "facil": "Puedes ver tus propios datos en el portal académico. Primero debes entrar con tu usuario y tu contraseña."
+  },
+  {
+    "id": "T11",
+    "tema": "Biblioteca",
+    "split": "train",
+    "original": "Cada usuario podrá mantener hasta tres libros en calidad de préstamo por un período de siete días.",
+    "facil": "Puedes tener hasta tres libros prestados a la vez. Cada préstamo dura siete días."
+  },
+  {
+    "id": "T12",
+    "tema": "Biblioteca",
+    "split": "train",
+    "original": "La biblioteca prestará sus servicios de lunes a viernes, en el horario comprendido entre las 8:00 a. m. y las 6:00 p. m.",
+    "facil": "La biblioteca atiende de lunes a viernes. El horario es de 8:00 a. m. a 6:00 p. m."
+  },
+  {
+    "id": "T13",
+    "tema": "Calendario",
+    "split": "train",
+    "original": "El período académico 2026-1 dará inicio el 2 de febrero de 2026 y finalizará el 12 de junio de 2026.",
+    "facil": "El período 2026-1 empieza el 2 de febrero de 2026. Termina el 12 de junio de 2026."
+  },
+  {
+    "id": "T14",
+    "tema": "Calendario",
+    "split": "train",
+    "original": "Las semanas destinadas a las evaluaciones parciales serán publicadas en el aula virtual de cada asignatura.",
+    "facil": "Las semanas de los parciales se publican en el aula virtual. Cada materia tiene su propia aula virtual."
+  },
+  {
+    "id": "T15",
+    "tema": "Asistencia",
+    "split": "train",
+    "original": "La asistencia a las actividades académicas será registrada en el aula virtual, y el docente informará al inicio del período las condiciones de asistencia aplicables a cada asignatura.",
+    "facil": "Tu asistencia a clase se registra en el aula virtual. Al empezar el período, tu docente te explica las reglas de asistencia de su materia."
+  },
+  {
+    "id": "T16",
+    "tema": "Reintegro",
+    "split": "train",
+    "original": "Los estudiantes que hubieren interrumpido sus estudios podrán solicitar el reintegro mediante el procedimiento definido por la Secretaría Académica.",
+    "facil": "Si dejaste de estudiar, puedes volver. Esto se llama reintegro. Pide el reintegro con el procedimiento de la Secretaría Académica."
+  },
+  {
+    "id": "T17",
+    "tema": "Matrícula",
+    "split": "train",
+    "original": "El estudiante podrá cancelar asignaturas inscritas hasta la octava semana del período, previa solicitud en el portal académico, sin que ello implique pérdida de la matrícula.",
+    "facil": "Puedes cancelar materias inscritas hasta la semana ocho del período. Pide la cancelación en el portal académico. Cancelar materias no te quita la matrícula."
+  },
+  {
+    "id": "T18",
+    "tema": "Evaluación",
+    "split": "train",
+    "original": "Las reclamaciones sobre calificaciones deberán formularse por escrito ante el docente de la asignatura dentro de los tres días hábiles siguientes a la publicación de la nota.",
+    "facil": "Si no estás de acuerdo con una nota, escríbele a tu docente. Tienes tres días hábiles después de que se publique la nota."
+  },
+  {
+    "id": "T19",
+    "tema": "Apoyo económico",
+    "split": "train",
+    "original": "La convocatoria de apoyo económico estará abierta del 9 al 20 de febrero de 2026; los aspirantes deberán diligenciar el formulario en línea y adjuntar los soportes exigidos.",
+    "facil": "La convocatoria de apoyo económico está abierta del 9 al 20 de febrero de 2026. Llena el formulario en línea. Adjunta los documentos que piden."
+  },
+  {
+    "id": "T20",
+    "tema": "Convivencia",
+    "split": "train",
+    "original": "El carné estudiantil deberá ser portado en lugar visible dentro de las instalaciones y presentado cuando el personal de seguridad lo requiera.",
+    "facil": "Lleva tu carné de estudiante en un lugar visible. Muéstralo cuando el personal de seguridad te lo pida."
+  },
+  {
+    "id": "T21",
+    "tema": "Soporte",
+    "split": "train",
+    "original": "Las comunicaciones oficiales del Instituto serán remitidas exclusivamente al correo institucional asignado, por lo cual se recomienda revisarlo con regularidad.",
+    "facil": "El Instituto te escribe solo a tu correo institucional. Revísalo con frecuencia."
+  },
+  {
+    "id": "T22",
+    "tema": "Servicios",
+    "split": "train",
+    "original": "El uso de las salas de cómputo estará sujeto a reserva previa, la cual podrá efectuarse con hasta dos horas de anticipación.",
+    "facil": "Para usar las salas de cómputo debes reservar antes. Puedes reservar con hasta dos horas de anticipación."
+  },
+  {
+    "id": "T23",
+    "tema": "Grados",
+    "split": "train",
+    "original": "Para optar al título, el estudiante deberá haber aprobado la totalidad de los créditos del plan de estudios y encontrarse a paz y salvo con las dependencias institucionales.",
+    "facil": "Para recibir tu título debes aprobar todos los créditos de tu plan de estudios. También debes estar a paz y salvo. Estar a paz y salvo es no deber nada al Instituto."
+  },
+  {
+    "id": "T24",
+    "tema": "Admisiones",
+    "split": "train",
+    "original": "Los aspirantes podrán formalizar su inscripción en línea, diligenciando el formulario dispuesto para tal fin y adjuntando copia del documento de identidad.",
+    "facil": "Si quieres entrar al Instituto, inscríbete en línea. Llena el formulario. Adjunta una copia de tu documento de identidad."
+  },
+  {
+    "id": "T25",
+    "tema": "Transferencias",
+    "split": "train",
+    "original": "Las solicitudes de transferencia interna entre programas se resolverán en función de la disponibilidad de cupos y del cumplimiento de los requisitos establecidos por cada programa.",
+    "facil": "Puedes pedir cambio de programa dentro del Instituto. La respuesta depende de dos cosas. Una es si hay cupos. Otra es si cumples los requisitos del programa."
+  },
+  {
+    "id": "T26",
+    "tema": "Prácticas",
+    "split": "train",
+    "original": "La práctica profesional deberá iniciarse una vez aprobado el setenta por ciento de los créditos del plan de estudios.",
+    "facil": "Puedes empezar la práctica profesional cuando hayas aprobado el 70 % de los créditos de tu plan de estudios."
+  },
+  {
+    "id": "T27",
+    "tema": "Grados",
+    "split": "train",
+    "original": "La certificación de suficiencia en una segunda lengua podrá presentarse en cualquier momento del programa, antes de la solicitud de grado.",
+    "facil": "Puedes entregar tu certificado de segundo idioma en cualquier momento de tu programa. Debes hacerlo antes de pedir tu grado."
+  },
+  {
+    "id": "T28",
+    "tema": "Matrícula",
+    "split": "train",
+    "original": "El pago de la matrícula deberá efectuarse antes de la fecha límite indicada en el recibo, so pena de que la inscripción sea anulada.",
+    "facil": "Paga tu matrícula antes de la fecha límite del recibo. Si no pagas a tiempo, tu inscripción se anula."
+  },
+  {
+    "id": "T29",
+    "tema": "Biblioteca",
+    "split": "train",
+    "original": "Los espacios de estudio de la biblioteca podrán reservarse en el portal, por bloques de dos horas.",
+    "facil": "Puedes reservar un espacio de estudio de la biblioteca en el portal. Cada reserva dura dos horas."
+  },
+  {
+    "id": "T30",
+    "tema": "Homologaciones",
+    "split": "train",
+    "original": "La guía de homologaciones no enumera los documentos obligatorios; el estudiante deberá consultar a la dependencia responsable.",
+    "facil": "La guía de homologaciones no dice qué documentos debes llevar. Pregunta en la dependencia responsable."
+  },
+  {
+    "id": "T31",
+    "tema": "Soporte",
+    "split": "train",
+    "original": "La plataforma del aula virtual permanecerá en mantenimiento el sábado de 6:00 a. m. a 10:00 a. m., período durante el cual no estará disponible.",
+    "facil": "El aula virtual estará en mantenimiento el sábado, de 6:00 a. m. a 10:00 a. m. En ese tiempo no podrás entrar."
+  },
+  {
+    "id": "T32",
+    "tema": "Extensión",
+    "split": "train",
+    "original": "La participación en actividades de extensión podrá ser certificada siempre que el estudiante acredite una asistencia mínima del ochenta por ciento.",
+    "facil": "Puedes recibir un certificado por participar en actividades de extensión. Para eso debes asistir al 80 % de las actividades."
+  },
+  {
+    "id": "V01",
+    "tema": "Reintegro",
+    "split": "val",
+    "original": "Las solicitudes de reintegro deberán radicarse con una antelación mínima de diez días hábiles al inicio del período.",
+    "facil": "Pide tu reintegro al menos diez días hábiles antes de que empiece el período."
+  },
+  {
+    "id": "V02",
+    "tema": "Soporte",
+    "split": "val",
+    "original": "El estudiante deberá actualizar sus datos de contacto en el portal académico al inicio de cada período.",
+    "facil": "Al empezar cada período, actualiza tus datos de contacto en el portal académico."
+  },
+  {
+    "id": "V03",
+    "tema": "Certificados",
+    "split": "val",
+    "original": "Los certificados con fines laborales podrán solicitarse máximo tres veces por semestre.",
+    "facil": "Puedes pedir hasta tres certificados para uso laboral en cada semestre."
+  },
+  {
+    "id": "V04",
+    "tema": "Biblioteca",
+    "split": "val",
+    "original": "La devolución tardía de material bibliográfico generará una suspensión del servicio de préstamo por un término de cinco días.",
+    "facil": "Si devuelves un libro tarde, no podrás pedir libros prestados durante cinco días."
+  },
+  {
+    "id": "V05",
+    "tema": "Soporte",
+    "split": "val",
+    "original": "La mesa de ayuda tecnológica atenderá requerimientos de lunes a viernes entre las 7:00 a. m. y las 5:00 p. m.",
+    "facil": "La mesa de ayuda tecnológica atiende de lunes a viernes. El horario es de 7:00 a. m. a 5:00 p. m."
+  },
+  {
+    "id": "V06",
+    "tema": "Homologaciones",
+    "split": "val",
+    "original": "Para la homologación de asignaturas se tendrá en cuenta la equivalencia de contenidos y de intensidad horaria entre los programas.",
+    "facil": "Para homologar una materia, se compara lo que enseña con lo que estudiaste. También se compara el número de horas."
+  },
+  {
+    "id": "V07",
+    "tema": "Matrícula",
+    "split": "val",
+    "original": "El plazo para el pago extemporáneo de la matrícula vence el 30 de enero de 2026.",
+    "facil": "Puedes pagar tu matrícula tarde hasta el 30 de enero de 2026."
+  },
+  {
+    "id": "V08",
+    "tema": "Reintegro",
+    "split": "val",
+    "original": "Las solicitudes de aplazamiento del semestre serán tramitadas ante la Secretaría Académica, previa presentación de una justificación escrita.",
+    "facil": "Puedes pedir aplazar tu semestre en la Secretaría Académica. Debes entregar una carta que explique tus razones."
+  },
+  {
+    "id": "S01",
+    "tema": "Homologaciones",
+    "split": "test",
+    "original": "Las solicitudes de homologación presentadas por fuera del término de quince días hábiles no serán tramitadas durante el período en curso.",
+    "facil": "Si pides la homologación después de los quince días hábiles, no se revisa en este período."
+  },
+  {
+    "id": "S02",
+    "tema": "Matrícula",
+    "split": "test",
+    "original": "Los estudiantes con inscripción pendiente podrán regularizar su situación académica en la Secretaría Académica durante la semana siguiente al cierre de la inscripción extemporánea.",
+    "facil": "Si tu inscripción quedó pendiente, puedes arreglarla en la Secretaría Académica. Tienes la semana que sigue al cierre de la inscripción extemporánea."
+  },
+  {
+    "id": "S03",
+    "tema": "Certificados",
+    "split": "test",
+    "original": "El certificado de notas incluirá las calificaciones definitivas de todas las asignaturas cursadas y aprobadas por el estudiante, con corte a la fecha de expedición.",
+    "facil": "El certificado de notas muestra las notas finales de todas las materias que cursaste y aprobaste. Incluye las notas hasta el día en que se emite el certificado."
+  },
+  {
+    "id": "S04",
+    "tema": "Soporte",
+    "split": "test",
+    "original": "Ante la imposibilidad de acceder al portal, el usuario deberá abstenerse de compartir sus credenciales y acudir a la mesa de ayuda tecnológica.",
+    "facil": "Si no puedes entrar al portal, no compartas tu usuario ni tu contraseña con nadie. Pide ayuda a la mesa de ayuda tecnológica."
+  },
+  {
+    "id": "S05",
+    "tema": "Biblioteca",
+    "split": "test",
+    "original": "Los préstamos interbibliotecarios estarán sujetos a la disponibilidad del material y tendrán una duración máxima de diez días.",
+    "facil": "Puedes pedir libros de otras bibliotecas si están disponibles. El préstamo dura máximo diez días."
+  },
+  {
+    "id": "S06",
+    "tema": "Calendario",
+    "split": "test",
+    "original": "El Instituto se reserva el derecho de modificar el calendario académico por razones de fuerza mayor, caso en el cual se informará oportunamente a la comunidad estudiantil por el correo institucional.",
+    "facil": "El Instituto puede cambiar el calendario académico si ocurre algo grave que no se puede evitar. Si eso pasa, te avisará a tu correo institucional."
+  },
+  {
+    "id": "S07",
+    "tema": "Asistencia",
+    "split": "test",
+    "original": "Las asignaturas con inasistencia superior al veinte por ciento de las sesiones programadas podrán ser reprobadas por el docente.",
+    "facil": "Si faltas a más del 20 % de las clases de una materia, tu docente puede reprobarte."
+  },
+  {
+    "id": "S08",
+    "tema": "Datos personales",
+    "split": "test",
+    "original": "No se suministrará información sobre las calificaciones de un estudiante a persona distinta del titular, salvo autorización expresa por escrito.",
+    "facil": "No damos información sobre tus notas a otra persona. Solo podemos hacerlo si tú lo autorizas por escrito."
+  },
+  {
+    "id": "S09",
+    "tema": "Apoyo económico",
+    "split": "test",
+    "original": "El apoyo económico será asignado a los aspirantes que obtengan los mayores puntajes, en atención al número de cupos disponibles en la convocatoria.",
+    "facil": "El apoyo económico es para quienes saquen los puntajes más altos. Se entrega hasta que se acaben los cupos de la convocatoria."
+  },
+  {
+    "id": "S10",
+    "tema": "Certificados",
+    "split": "test",
+    "original": "La solicitud de certificado de buena conducta deberá tramitarse ante la Oficina de Bienestar, que dispone de un término de cinco días hábiles para su expedición.",
+    "facil": "Pide el certificado de buena conducta en la Oficina de Bienestar. Ellos lo entregan en cinco días hábiles."
+  },
+  {
+    "id": "S11",
+    "tema": "Convivencia",
+    "split": "test",
+    "original": "El estudiante que incurra en plagio académico se someterá al procedimiento disciplinario establecido en el reglamento estudiantil vigente.",
+    "facil": "Copiar el trabajo de otra persona sin decirlo se llama plagio. Si haces plagio, se sigue el procedimiento disciplinario del reglamento estudiantil."
+  },
+  {
+    "id": "S12",
+    "tema": "Servicios",
+    "split": "test",
+    "original": "Las clases virtuales sincrónicas se desarrollarán a través de la plataforma institucional, y su grabación podrá permanecer disponible por un lapso máximo de treinta días.",
+    "facil": "Las clases virtuales en vivo se hacen en la plataforma del Instituto. La grabación puede estar disponible hasta por treinta días."
+  }
+]

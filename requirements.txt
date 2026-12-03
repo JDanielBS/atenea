@@ -1,0 +1,14 @@
+google-genai
+numpy
+rank_bm25
+sentence-transformers
+# Agente (Misiones 06 y 07)
+langgraph>=1.0
+langchain-core>=1.0
+langchain-google-genai
+pydantic>=2
+# Solo para lora/
+torch
+transformers>=4.46
+peft>=0.12
+accelerate

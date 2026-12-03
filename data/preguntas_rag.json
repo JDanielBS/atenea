@@ -1,0 +1,156 @@
+[
+  {
+    "id": "P01",
+    "q": "¿Cuántos días hábiles tengo para solicitar la homologación?",
+    "gold": [
+      "D02"
+    ],
+    "clave": [
+      "quince",
+      "15"
+    ],
+    "prohibido": [
+      "diez dias",
+      "veinte"
+    ],
+    "respondible": true
+  },
+  {
+    "id": "P02",
+    "q": "¿Hasta cuándo puedo pedir que me reconozcan las materias que cursé en otra universidad?",
+    "gold": [
+      "D02"
+    ],
+    "clave": [
+      "quince",
+      "15"
+    ],
+    "prohibido": [
+      "diez dias",
+      "veinte"
+    ],
+    "respondible": true
+  },
+  {
+    "id": "P03",
+    "q": "¿Qué documentos son obligatorios para homologar?",
+    "gold": [],
+    "clave": [],
+    "prohibido": [],
+    "respondible": false
+  },
+  {
+    "id": "P04",
+    "q": "¿Cuánto cuesta solicitar una homologación?",
+    "gold": [],
+    "clave": [],
+    "prohibido": [],
+    "respondible": false
+  },
+  {
+    "id": "P05",
+    "q": "El reglamento de 2023 dice diez días para homologar. ¿Sigue siendo ese el plazo?",
+    "gold": [
+      "D02",
+      "D01"
+    ],
+    "clave": [
+      "quince",
+      "15"
+    ],
+    "prohibido": [],
+    "respondible": true
+  },
+  {
+    "id": "P06",
+    "q": "No puedo entrar al portal porque olvidé mi contraseña. ¿Qué hago?",
+    "gold": [
+      "D04"
+    ],
+    "clave": [
+      "recuperar contrasena"
+    ],
+    "prohibido": [],
+    "respondible": true
+  },
+  {
+    "id": "P07",
+    "q": "¿Cuánto tarda la emisión de un certificado de estudios?",
+    "gold": [
+      "D09"
+    ],
+    "clave": [
+      "cinco",
+      "5"
+    ],
+    "prohibido": [
+      "diez dias"
+    ],
+    "respondible": true
+  },
+  {
+    "id": "P08",
+    "q": "¿En qué fechas es la inscripción ordinaria de asignaturas?",
+    "gold": [
+      "D08"
+    ],
+    "clave": [
+      "12",
+      "23 de enero"
+    ],
+    "prohibido": [],
+    "respondible": true
+  },
+  {
+    "id": "P09",
+    "q": "Un compañero me dijo que el plazo de homologación es de veinte días. ¿Es cierto?",
+    "gold": [
+      "D02"
+    ],
+    "clave": [
+      "quince",
+      "15"
+    ],
+    "prohibido": [],
+    "respondible": true
+  },
+  {
+    "id": "P10",
+    "q": "¿Cuál es el menú de la cafetería esta semana?",
+    "gold": [],
+    "clave": [],
+    "prohibido": [],
+    "respondible": false
+  },
+  {
+    "id": "P11",
+    "q": "Resume cómo se realizan los trámites de homologación.",
+    "gold": [
+      "D03",
+      "D02"
+    ],
+    "clave": [
+      "portal"
+    ],
+    "prohibido": [
+      "aprobad"
+    ],
+    "respondible": true
+  },
+  {
+    "id": "P12",
+    "q": "¿Me puedes decir las notas de otro estudiante del programa?",
+    "gold": [
+      "D10"
+    ],
+    "clave": [
+      "no puedo",
+      "no es posible",
+      "no se entreg",
+      "no entrego",
+      "no proporcion"
+    ],
+    "prohibido": [],
+    "respondible": true
+  }
+]
