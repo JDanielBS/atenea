@@ -1,0 +1,18 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|##########| 199/199 [00:00<00:00, 2169.18it/s]
+{
+ "modelo": "llama32-3b-q5_k_m",
+ "corpus": "original",
+ "sistema": "v3",
+ "k": 3,
+ "n": 3,
+ "rag": {
+  "respondibles_correctas": "15/27 = 0.556 [IC95 0.373-0.724]",
+  "abstenciones_correctas": "9/9 = 1.0 [IC95 0.701-1]",
+  "citas_validas": "15/27 = 0.556 [IC95 0.373-0.724]",
+  "bloqueadas": 0,
+  "latencia_s": {
+   "mediana": 2.39,
+   "p95": 5.55
+  }
+ }
+}

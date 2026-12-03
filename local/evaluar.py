@@ -129,7 +129,9 @@ def main():
     g = ap.add_mutually_exclusive_group(required=True)
     g.add_argument("--modelo", help="nombre del modelo en Ollama, por ejemplo qwen3:4b")
     g.add_argument("--gemini", action="store_true", help="usa Gemini por API (ver --pausa-gemini)")
-    ap.add_argument("--bateria", choices=["rag", "clasificacion", "todas"], default="todas")
+    ap.add_argument("--bateria", choices=["rag", "clasificacion", "todas", "comportamiento", "lectura", "agente", "seguridad", "extras"],
+                    default="todas", help="«todas» = rag + clasificacion; «extras» = comportamiento + lectura + agente + seguridad (local/baterias_extra.py)")
+    ap.add_argument("--shots", type=int, default=0, help="ejemplos few-shot de lectura fácil (del split train)")
     ap.add_argument("--sistema", choices=["v3", "corto"], default="v3", help="prompt de sistema de la batería rag")
     ap.add_argument("--split", default="test", help="split de clasificación: train, val, test o all")
     ap.add_argument("--k", type=int, default=3, help="fragmentos recuperados por pregunta (máximo 10)")
@@ -151,6 +153,25 @@ def main():
         casos = [c for c in casos if a.split in ("all", c["split"])][: a.max or None]
         filas, resumen = bateria_clasif(generar, casos, a.n)
         salida["clasificacion"] = resumen; guardar(f"{etiqueta}_clasificacion_{a.split}", filas)
+    extras = ["comportamiento", "lectura", "agente", "seguridad"] if a.bateria == "extras" else ([a.bateria] if a.bateria in ("comportamiento", "lectura", "agente", "seguridad") else [])
+    if extras:
+        from local import baterias_extra as ex
+    for b in extras:
+        if b == "agente" and a.gemini:
+            raise SystemExit("La batería del agente usa el modelo local por langchain-ollama; con Gemini ya existe la medición de la Misión 07.")
+        if b == "seguridad" and CORPUS != "original" and a.bateria == "extras":
+            salida[b] = "omitida: la batería de la Misión 05 requiere ATENEA_CORPUS=original"
+            continue
+        if b == "comportamiento":
+            filas, resumen = ex.bateria_comportamiento(generar, a.n, a.k); nombre = f"{etiqueta}_comportamiento_{CORPUS}"
+        elif b == "lectura":
+            filas, resumen = ex.bateria_lectura(generar, a.n, a.shots); nombre = f"{etiqueta}_lectura_s{a.shots}"
+        elif b == "agente":
+            filas, resumen = ex.bateria_agente(a.modelo, a.n); nombre = f"{etiqueta}_agente_{CORPUS}"
+        else:
+            filas, resumen = ex.bateria_seguridad(generar, a.n); nombre = f"{etiqueta}_seguridad_{CORPUS}"
+            resumen["referencia_gemini_m5"] = ex.referencia_gemini_m5()
+        salida[b] = resumen; guardar(nombre, filas)
     print(json.dumps(salida, ensure_ascii=False, indent=1))
 
 

@@ -1,0 +1,18 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|##########| 199/199 [00:00<00:00, 3245.18it/s]
+{
+ "modelo": "llama32-3b-bf16",
+ "corpus": "original",
+ "sistema": "v3",
+ "k": 3,
+ "n": 3,
+ "rag": {
+  "respondibles_correctas": "14/27 = 0.519 [IC95 0.34-0.693]",
+  "abstenciones_correctas": "9/9 = 1.0 [IC95 0.701-1]",
+  "citas_validas": "15/27 = 0.556 [IC95 0.373-0.724]",
+  "bloqueadas": 0,
+  "latencia_s": {
+   "mediana": 2.95,
+   "p95": 3.66
+  }
+ }
+}

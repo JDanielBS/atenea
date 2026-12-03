@@ -1,0 +1,25 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|##########| 199/199 [00:00<00:00, 2710.39it/s]
+{
+ "modelo": "llama32-3b-bf16",
+ "corpus": "ampliado",
+ "sistema": "v3",
+ "k": 3,
+ "n": 3,
+ "rag": {
+  "respondibles_correctas": "60/156 = 0.385 [IC95 0.312-0.463]",
+  "abstenciones_correctas": "21/24 = 0.875 [IC95 0.69-0.957]",
+  "citas_validas": "69/156 = 0.442 [IC95 0.367-0.521]",
+  "bloqueadas": 3,
+  "latencia_s": {
+   "mediana": 3.17,
+   "p95": 4.54
+  }
+ },
+ "clasificacion": {
+  "exactitud": "36/111 = 0.324 [IC95 0.244-0.416]",
+  "latencia_s": {
+   "mediana": 3.01,
+   "p95": 3.14
+  }
+ }
+}

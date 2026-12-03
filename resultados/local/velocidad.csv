@@ -1,0 +1,9 @@
+modelo,sistema,n,carga_fria_s,tokens_prompt,tokens_salida_mediana,tok_por_s,latencia_mediana_s,latencia_p95_s,vram_mib,ollama_size_mib,ollama_size_vram_mib
+llama32-3b:q4_k_m,v3,5,2.36,2194,36,107.9,2.41,2.47,2640,2442,2442
+llama32-3b:q4_k_m,corto,5,2.36,381,49,126.0,2.49,2.51,2640,2442,2442
+llama32-3b:q5_k_m,v3,5,3.09,2194,48,100.4,2.56,2.61,2871,2731,2731
+llama32-3b:q5_k_m,corto,5,3.09,381,49,107.5,2.54,2.56,2871,2731,2731
+llama32-3b:q8_0,v3,5,3.36,2194,36,76.3,2.58,2.64,3980,3780,3780
+llama32-3b:q8_0,corto,5,3.36,381,50,96.4,2.62,2.72,3980,3780,3780
+llama32-3b:bf16,v3,5,20.41,2194,48,61.0,2.9,2.96,6857,6652,6652
+llama32-3b:bf16,corto,5,20.41,381,49,60.8,2.91,2.94,6857,6652,6652

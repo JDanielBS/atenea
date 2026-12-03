@@ -1,0 +1,2 @@
+{"modelo": "llama32-3b:q8_0", "sistema": "v3", "n": 5, "carga_fria_s": 3.36, "tokens_prompt": 2194, "tokens_salida_mediana": 36, "tok_por_s": 76.3, "latencia_mediana_s": 2.58, "latencia_p95_s": 2.64, "vram_mib": 3980, "ollama_size_mib": 3780, "ollama_size_vram_mib": 3780}
+{"modelo": "llama32-3b:q8_0", "sistema": "corto", "n": 5, "carga_fria_s": 3.36, "tokens_prompt": 381, "tokens_salida_mediana": 50, "tok_por_s": 96.4, "latencia_mediana_s": 2.62, "latencia_p95_s": 2.72, "vram_mib": 3980, "ollama_size_mib": 3780, "ollama_size_vram_mib": 3780}
