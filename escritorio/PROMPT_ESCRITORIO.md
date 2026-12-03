@@ -120,7 +120,9 @@ Los tamaños son aproximados. Verifica en Hugging Face o en la biblioteca de Oll
 
 Núcleo obligatorio: Qwen3-4B, Gemma 3 4B, Llama 3.2 3B y, como techo, Qwen3-8B. Los demás son opcionales si hay tiempo y disco. En Qwen3, desactiva el modo de pensamiento (`enable_thinking=False` o `/no_think`) para que la comparación sea justa, y prueba el modo con pensamiento solo como variante aparte. Como el modelo final correrá con el prompt corto de `datos_ajuste/generar.py` y no con el prompt V3 completo (más de 1.000 tokens), mide también cuánto contexto y latencia se ahorran.
 
-## Fase 3. Cuantización
+## Fase 3. Cuantización (solo de modelos base, para medir)
+
+> **Aclaración de orden.** Esta fase cuantiza modelos *sin ajustar*, solo para medir cuánta calidad se pierde. No es el modelo final. El modelo que se despliega sigue el orden recomendado en clase: primero ajuste fino (Fase 5, LoRA en BF16) y, al final, cuantización a GGUF (Fase 6).
 
 Para cada modelo del núcleo, compara al menos Q4_K_M, Q5_K_M y Q8_0 (GGUF). En los desplegables, Q8_0 solo cabe en la GPU del portátil para los de 1,7B y 3B; en los demás, mídelo en el computador de mesa como referencia. Mide también, con un modelo desplegable, la diferencia entre cuantizar un modelo base y cuantizar un modelo ya ajustado. Si la VRAM lo permite, agrega NF4 de bitsandbytes, que es el formato del QLoRA. Mide en cada caso:
 
@@ -166,6 +168,14 @@ Entrena primero los 2 o 3 mejores modelos desplegables (≤4B) de la Fase 4, y d
 2. **Con datos ampliados:** entrena con `data/ampliado/chat/train.jsonl` (multitarea, 506 filas) y valida con `val.jsonl`. Compara un adaptador multitarea con uno por tarea (el campo `tarea` permite filtrar). Para preferencias, `chat/preferencias_dpo.jsonl` sirve para DPO u ORPO, solo si el ajuste supervisado deja fallos de fidelidad.
 3. Variantes mínimas: r=16, capas de atención más MLP, y lr 1e-4. No hagas búsquedas grandes de hiperparámetros.
 4. Registra la pérdida de entrenamiento y de validación por paso. Detén el entrenamiento si la de validación sube dos evaluaciones seguidas.
+
+**Control de sobreajuste (obligatorio en cada modelo ajustado).** Los datos son pocos (506 filas de entrenamiento y 34 hechos distintos) y sintéticos, así que la pérdida de validación no basta. El ajuste debe enseñar comportamiento (citar, abstenerse, no obedecer inyecciones), no datos: los datos vienen del RAG.
+
+1. **Prueba de memorización.** Haz las preguntas de `preguntas_rag_ampliado.json` (`respondible: true`) **sin ningún fragmento** en el prompt. La respuesta correcta es abstenerse con la fórmula «No puedo confirmarlo con los documentos disponibles». Cuenta cuántas veces el modelo da el dato de memoria (una `clave` aparece en la respuesta). Compara el modelo base con el ajustado y con las preguntas de hechos de `train` frente a las de `test`. Si el ajustado da más datos de memoria que el base, hay memorización.
+2. **Brecha entrenamiento-prueba.** Reporta cada métrica automática (acierto, cita válida, abstención correcta, exactitud de clasificación y fidelidad de lectura fácil) en `train` y en `test`, con intervalo de confianza. Una diferencia mayor que el intervalo es una señal de sobreajuste: reduce épocas, rango o tasa de aprendizaje y repite.
+3. **Control fuera de distribución.** Evalúa siempre también con las preguntas originales de la Misión 03 (`data/preguntas_rag.json`, con el corpus original) y con los casos de `pruebas_prompt.json`. Los escribió una persona, no mi generador. Si el ajustado mejora en lo sintético pero empeora en esto, está imitando el estilo del generador.
+4. **Frases repetidas.** Cuenta cuántas respuestas del ajustado repiten literalmente una frase de entrenamiento de más de 8 palabras (por ejemplo, las notas sobre fragmentos con instrucciones). Una proporción alta indica imitación de plantillas.
+5. **Capacidades generales.** Comprueba con 10 consultas fuera del dominio (saludos, cálculos, temas fuera de alcance) que el modelo ajustado no se volvió peor que el base.
 
 La métrica que decide es la **fidelidad**: el fallo de la Misión 04 fue inventar datos. Calcula automáticamente si las cifras, fechas y nombres de documentos del original aparecen en la salida. Prepara además una hoja de revisión humana de 12 salidas por condición (simplicidad, fidelidad y naturalidad, de 0 a 2) para que yo la complete.
 
