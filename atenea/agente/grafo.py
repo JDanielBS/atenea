@@ -163,22 +163,29 @@ def construir_grafo(llm, herramientas, checkpointer=None):
     return g.compile(checkpointer=checkpointer)
 
 
-def crear_agente():
-    """Grafo listo con Gemini, el índice híbrido y memoria en RAM."""
-    from langchain_google_genai import ChatGoogleGenerativeAI
+MODELO_LOCAL = os.environ.get("ATENEA_MODELO_LOCAL", "qwen3:4b-instruct-2507-q4_K_M")  # nombre en Ollama del respaldo local
+
+
+def crear_agente(modelo=GEMINI_MODEL):
+    """Grafo listo con Gemini (o un modelo de Ollama si se pasa otro nombre), el índice híbrido y memoria en RAM."""
     from langgraph.checkpoint.memory import InMemorySaver
 
     from atenea.agente.herramientas import crear_herramientas
     from atenea.rag.recuperacion import Indice
 
     herramientas = crear_herramientas(Indice())
-    llm = ChatGoogleGenerativeAI(model=GEMINI_MODEL, temperature=TEMPERATURE, max_output_tokens=MAX_OUTPUT_TOKENS,
-                                 google_api_key=os.environ["GEMINI_API_KEY"], max_retries=2)
+    if modelo != GEMINI_MODEL:  # mismos parámetros que la batería del agente (local/baterias_extra.py)
+        from langchain_ollama import ChatOllama
+        llm = ChatOllama(model=modelo, temperature=TEMPERATURE, num_ctx=4096, num_predict=MAX_OUTPUT_TOKENS, seed=42)
+    else:
+        from langchain_google_genai import ChatGoogleGenerativeAI
+        llm = ChatGoogleGenerativeAI(model=GEMINI_MODEL, temperature=TEMPERATURE, max_output_tokens=MAX_OUTPUT_TOKENS,
+                                     google_api_key=os.environ["GEMINI_API_KEY"], max_retries=2)
     # ponytail: InMemorySaver pierde las conversaciones al reiniciar; SqliteSaver si deben persistir.
     return construir_grafo(llm.bind_tools(list(herramientas.values())), herramientas, InMemorySaver())
 
 
-def ejecutar(grafo, hilo, entrada, estudiante=None):
+def ejecutar(grafo, hilo, entrada, estudiante=None, modelo=GEMINI_MODEL):
     """Corre un turno (entrada = nuevo_turno(...) o Command(resume=...)) y produce eventos para la interfaz.
     estudiante: código autenticado por el servidor; las herramientas lo leen de aquí, nunca de los argumentos del modelo."""
     cfg = {"configurable": {"thread_id": hilo, "estudiante": estudiante}}
@@ -191,12 +198,12 @@ def ejecutar(grafo, hilo, entrada, estudiante=None):
         yield dict(tipo="aprobacion", propuesta=st.interrupts[0].value)
         return
     v = st.values
-    _auditar(hilo, estudiante, v)
+    _auditar(hilo, estudiante, v, modelo)
     yield dict(tipo="fin", respuesta=v["messages"][-1].text, fuentes=v.get("fuentes", []), herramientas=v.get("herramientas", []),
-               traza=v.get("traza", []), revision=v.get("revision", {}), modelo=GEMINI_MODEL)
+               traza=v.get("traza", []), revision=v.get("revision", {}), modelo=modelo)
 
 
-def _auditar(hilo, estudiante, v):
+def _auditar(hilo, estudiante, v, modelo):
     """Rastro del turno para explicarlo después. La pregunta ya llega enmascarada; la respuesta y los argumentos se enmascaran aquí."""
     pregunta = next((m.text for m in reversed(v["messages"]) if isinstance(m, HumanMessage)), "")
     usos = v.get("herramientas", [])
@@ -206,4 +213,4 @@ def _auditar(hilo, estudiante, v):
         sim_maxima=max((u["detalle"].get("sim_maxima", 0) for u in usos if isinstance(u.get("detalle"), dict)), default=None),
         herramientas=[dict(nombre=u["nombre"], argumentos=json.loads(enmascarar(json.dumps(u["argumentos"], ensure_ascii=False))[0]),
                            ok=u["ok"], aprobado=u.get("aprobado")) for u in usos],
-        revision=v.get("revision", {}), modelo=GEMINI_MODEL, prompt="V4+herramientas"))
+        revision=v.get("revision", {}), modelo=modelo, prompt="V4+herramientas"))

@@ -1,7 +1,7 @@
 """Servidor del prototipo: sirve esta carpeta y expone el agente y la voz.
 
-POST /chat     {"texto", "hilo"}      -> eventos NDJSON del grafo (pasos, aprobación o fin)
-POST /aprobar  {"hilo", "aprobado"}   -> reanuda el grafo pausado, mismos eventos
+POST /chat     {"texto", "hilo", "modelo"}      -> eventos NDJSON del grafo (pasos, aprobación o fin); modelo: "api" o "local"
+POST /aprobar  {"hilo", "aprobado", "modelo"}   -> reanuda el grafo pausado, mismos eventos
 POST /login    {"codigo", "pin"}      -> {"ok", "nombre", "token"} (autenticación simulada)
 POST /tts      {"texto"}              -> audio de Gemini
 
@@ -20,13 +20,20 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from atenea import config  # noqa: E402,F401  carga .env
 from atenea.agente import simulado  # noqa: E402
-from atenea.agente.grafo import crear_agente, ejecutar, nuevo_turno  # noqa: E402
+from atenea.agente.grafo import GEMINI_MODEL, MODELO_LOCAL, crear_agente, ejecutar, nuevo_turno  # noqa: E402
 
 MODELO_TTS = "gemini-3.1-flash-tts"
 VOZ = "Kore"
 _cliente = None
-AGENTE = None
+MODELOS = {"api": GEMINI_MODEL, "local": MODELO_LOCAL}  # botón «API / Local» de la interfaz
+AGENTES = {}  # ponytail: el agente local se crea al primer uso (carga otro índice); compartir el índice si la memoria aprieta
 SESIONES = {}  # token -> código del estudiante; en memoria, se pierde al reiniciar
+
+
+def agente(clave):
+    if clave not in AGENTES:
+        AGENTES[clave] = crear_agente(MODELOS[clave])
+    return AGENTES[clave]
 
 
 @lru_cache(maxsize=64)  # ponytail: caché en memoria por texto; basta para un prototipo local
@@ -66,13 +73,14 @@ class Manejador(SimpleHTTPRequestHandler):
                 return self.login(str(datos["codigo"])[:20], str(datos["pin"])[:20])
             hilo = str(datos["hilo"])[:64]
             est = SESIONES.get(str(datos.get("token", "")))  # sin token válido: anónimo, y las herramientas de cuenta responden NO_AUTENTICADO
+            clave = "local" if datos.get("modelo") == "local" else "api"
             if self.path == "/chat":
                 texto = str(datos["texto"]).strip()[:1000]
                 if not texto:
                     return self.send_error(400, "texto vacío")
-                return self.eventos(ejecutar(AGENTE, hilo, nuevo_turno(texto), est))
+                return self.eventos(ejecutar(agente(clave), hilo, nuevo_turno(texto), est, MODELOS[clave]))
             if self.path == "/aprobar":
-                return self.eventos(ejecutar(AGENTE, hilo, Command(resume=datos["aprobado"] is True), est))
+                return self.eventos(ejecutar(agente(clave), hilo, Command(resume=datos["aprobado"] is True), est, MODELOS[clave]))
         except (KeyError, ValueError, TypeError):
             return self.send_error(400, "petición inválida")
         self.send_error(404)
@@ -120,7 +128,7 @@ class Manejador(SimpleHTTPRequestHandler):
 
 if __name__ == "__main__":
     print("Cargando índice y modelo de embeddings…")
-    AGENTE = crear_agente()
+    agente("api")
     carpeta = Path(__file__).resolve().parent
     print("Listo: http://127.0.0.1:8765/orbe.html")
     ThreadingHTTPServer(("127.0.0.1", 8765), partial(Manejador, directory=str(carpeta))).serve_forever()

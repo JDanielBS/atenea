@@ -6,6 +6,7 @@ sentence-transformers
 langgraph>=1.0
 langchain-core>=1.0
 langchain-google-genai
+langchain-ollama  # solo con ATENEA_MODELO_LOCAL
 pydantic>=2
 # Solo para lora/
 torch

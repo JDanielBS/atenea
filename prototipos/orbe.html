@@ -460,7 +460,7 @@ function avisar(txt) {
 }
 
 // El agente (servidor.py) responde con eventos NDJSON: paso, aprobacion, fin o error.
-let hiloId = crypto.randomUUID(), ocupado = false, pendiente = false, token = '';
+let hiloId = crypto.randomUUID(), ocupado = false, pendiente = false, token = '', modelo = 'api';
 const ESTADO_HERRAMIENTA = {consultar_documento: 'consultando', calcular: 'calculando', redactar_correo: 'redactando', consultar_estado_tramite: 'consultando', escalar_a_humano: 'redactando'};
 const segundos = ms => (ms / 1000).toFixed(1).replace('.', ',') + ' s';
 const fragmentos = {};  // id -> fragmento visto en este hilo, para el panel «¿Por qué?»
@@ -477,7 +477,7 @@ async function enviar(q) {
   agregar('yo', escapar(q));
   setEstado('pensando');
   contexto().resume();  // dentro del gesto del usuario, para que el audio pueda sonar
-  await recorrer('/chat', {texto: q, hilo: hiloId, token});
+  await recorrer('/chat', {texto: q, hilo: hiloId, token, modelo});
 }
 
 async function recorrer(ruta, cuerpo) {
@@ -545,7 +545,7 @@ function tarjetaAprobacion(p) {
     const b = e.target.closest('button'); if (!b || b.disabled) return;
     d.querySelectorAll('button').forEach(x => x.disabled = true); b.classList.add('elegido');
     pendiente = false; setEstado('pensando'); contexto().resume();
-    await recorrer('/aprobar', {hilo: hiloId, token, aprobado: b.hasAttribute('data-si')});
+    await recorrer('/aprobar', {hilo: hiloId, token, modelo, aprobado: b.hasAttribute('data-si')});
   };
 }
 
@@ -596,9 +596,15 @@ document.getElementById('sesion').onsubmit = async e => {
 
 document.getElementById('form').onsubmit = e => { e.preventDefault(); enviar(); };
 document.querySelectorAll('.chip').forEach(c => c.onclick = () => enviar(c.textContent));
+// Cada modelo tiene su propio agente y memoria en el servidor: cambiar empieza una conversación nueva.
 document.querySelectorAll('.modelo button').forEach(b => b.onclick = () => {
+  if (ocupado || pendiente) return avisar('Termina la respuesta o el borrador antes de cambiar de modelo');
+  const nuevo = b.textContent === 'Local' ? 'local' : 'api';
+  if (nuevo === modelo) return;
+  modelo = nuevo;
   document.querySelectorAll('.modelo button').forEach(x => x.classList.toggle('on', x === b));
-  avisar('Cambio de modelo: disponible en la siguiente fase');
+  document.getElementById('nueva').click();
+  avisar(modelo === 'local' ? 'Modelo local (Ollama): conversación nueva' : 'Gemini por API: conversación nueva');
 });
 </script>
 </body>

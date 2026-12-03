@@ -33,17 +33,18 @@ flowchart TD
 
 ## Cómo ejecutarlo
 
-Se necesita Python con conda y una clave de Gemini en `Atenea/.env`, en la variable `GEMINI_API_KEY`.
+Se necesita Python con conda y un archivo `Atenea/.env` copiado de `.env.example`, con la clave de Gemini en `GEMINI_API_KEY` y el corpus en `ATENEA_CORPUS` (`ampliado`, 72 documentos, u `original`, 12). Una variable definida en la terminal tiene prioridad sobre `.env`; las pruebas siempre usan el corpus original.
 
 ```powershell
 conda activate ATENEA
 pip install -r requirements.txt
-$env:ATENEA_CORPUS = "ampliado"        # 72 documentos; sin la variable se usan los 12 originales
 python prototipos/servidor.py          # abrir http://127.0.0.1:8765/orbe.html
 python -m pytest tests -q              # pruebas sin red (requiere pytest)
 ```
 
 Cuentas de prueba: `E2026001` con PIN `1234` y `E2026002` con PIN `5678`.
+
+El botón «API / Local» de la interfaz cambia entre Gemini y un modelo de Ollama, y empieza una conversación nueva. El modelo local es `qwen3:4b-instruct-2507-q4_K_M` salvo que se defina `$env:ATENEA_MODELO_LOCAL` antes de iniciar el servidor; requiere `langchain-ollama` y Ollama abierto. El RAG y las herramientas son los mismos; la voz sigue usando Gemini.
 
 ## Resultados principales
 
